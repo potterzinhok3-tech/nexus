@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "v": 1,
+  "versao": "1.0.1",
+  "url": "https://github.com/potterzinhok3-tech/nexus/releases/download/v1.0.1/NexusMIR4-1.0.1.exe",
+  "sha256": "e399368cd78f4dacbfc1b231e07a5d448c513fea15fc53705f6be4041cfe4f35",
+  "tamanho": 80223736,
+  "notas": "Correção: licença obrigatória para usar as automações.\r\n\r\nmin-version: 1.0.1",
+  "publicado": "2026-12-10T16:35:33+00:00",
+  "versao_minima": "1.0.1"
+ },
+ "signature": "8zSbsNkbpo4IPoy9VmAfIOZX-CAUnvIi-6TC9IcCcjgtR1ZHuctE1Cfr9LACsaKTM9-yUOxwhtgTNHhzh5_8DQ"
+}
