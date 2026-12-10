@@ -1,13 +1,13 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.9",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.9.exe",
-  "sha256": "7ffa848f54bf1a044c4afe71d408a8f0ba12b33c74fd3a25ebdd74f5eddff1e4",
-  "tamanho": 80230276,
-  "notas": "Raides: entrada tenta a acao do grupo e a da raide; HOOK-RAIDE para comparar com o jogo.",
-  "publicado": "2026-12-10T19:47:12+00:00",
-  "versao_minima": "1.0.9"
+  "versao": "1.0.10",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.10.exe",
+  "sha256": "c291f1195164f38e9413db45d339913b23f6e5fc45027f2a4997edf5fb684fde",
+  "tamanho": 80233985,
+  "notas": "Raides: entrada corrigida (acao da janela da raide) e confirmacao automatica desligada por seguranca.",
+  "publicado": "2026-12-10T19:58:39+00:00",
+  "versao_minima": "1.0.10"
  },
- "signature": "kff4Z1oDLzkzOnj6e3UgbHiuk3FTIXW7jEcW4SwQo1GZ0aiN_ewIcU5NnDPovy4WJ8WqWkRarNpN2KALm83lCQ"
+ "signature": "3bFnPqhW8r1u_J0w_V8Bd5SikQCY1DoSgFVD-pMOQ7dSdzwgWDaKZgT1PYIH1W5Form9A3-__VXxQmk4GbfNBw"
 }
