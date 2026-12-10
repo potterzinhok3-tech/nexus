@@ -1,13 +1,13 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.15",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.15.exe",
-  "sha256": "d2ec95a5bae21bcf6029436afc66be18730d9b3317675d848185258e2b54a49d",
-  "tamanho": 80231629,
-  "notas": "Raides: app espera o OK manual antes de responder ao nucleo; mensagens de progresso corrigidas.",
-  "publicado": "2026-12-10T20:49:23+00:00",
-  "versao_minima": "1.0.15"
+  "versao": "1.0.16",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.16.exe",
+  "sha256": "f1370444c298f24040e520ed2f783cfe17c8b1b0c9258d73e22d24a0f2aef97c",
+  "tamanho": 80239479,
+  "notas": "Invocacoes: no limite, para, revalida bilhetes e reinicia sozinho (espera crescente); bolsa no log.",
+  "publicado": "2026-12-10T23:26:49+00:00",
+  "versao_minima": "1.0.16"
  },
- "signature": "zn1EJbzd6488CsIe4e25-VJwC9JCyNizvMeAaRzyrLlbMSZvUu95vjpp7QVEkYRxQ6qgU3SRyfCjlfbPrDGSCQ"
+ "signature": "mlhDeJzGuX0OztthK-02A1L9J81APbvKxnJWXJHPU9XjHke4vauNsRtTSI7NEnv0uur2WZcVMlcI1QITr15hAg"
 }
