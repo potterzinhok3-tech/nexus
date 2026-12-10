@@ -4,8 +4,9 @@ name: licencas
 # do licencas.csv do repositório, e publica no GitHub Pages.
 #
 # Secrets necessários:
-#   NEXUS_PRIVATE_KEY  conteúdo do PEM da chave privada (nunca comita!)
-#   SHEET_CSV_URL      URL do CSV publicado da planilha (opcional)
+#   NEXUS_PRIVATE_KEY_B64  PEM da chave privada em base64, uma linha (recomendado)
+#   NEXUS_PRIVATE_KEY      PEM multilinha (alternativa)
+#   SHEET_CSV_URL          URL do CSV publicado da planilha (opcional)
 #
 # Disparos: manual, push no licencas.csv e repository_dispatch (webhook do
 # Apps Script da planilha, tipo "licencas").
