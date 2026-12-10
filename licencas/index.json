@@ -1,33 +1,26 @@
 {
- "atualizado": "2026-12-10T16:17:14+00:00",
+ "atualizado": "2026-12-10T16:18:51+00:00",
  "licencas": [
   {
    "hwid": "72C84530E47414CA7BE6",
    "chave": "",
    "cliente": "Eliezio",
    "plano": "pro",
-   "expira": "2027-12-10T16:17:14+00:00"
+   "expira": "2027-12-10T16:18:51+00:00"
   },
   {
    "hwid": "",
    "chave": "NX4K-EVWQ-QE6N-QE7P",
    "cliente": "Cliente Teste",
    "plano": "pro",
-   "expira": "2027-01-09T16:17:14+00:00"
+   "expira": "2027-01-09T16:18:51+00:00"
   },
   {
    "hwid": "",
    "chave": "NX4K-YRT4-X6CR-7587",
    "cliente": "Amigo Teste",
    "plano": "pro",
-   "expira": "2027-01-09T16:17:14+00:00"
-  },
-  {
-   "hwid": "",
-   "chave": "NX4K-RT9M-9GPH-BRP8",
-   "cliente": "Amigo Bat",
-   "plano": "pro",
-   "expira": "2026-12-11T16:17:14+00:00"
+   "expira": "2027-01-09T16:18:51+00:00"
   }
  ]
 }
