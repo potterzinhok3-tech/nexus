@@ -1,13 +1,13 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.14",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.14.exe",
-  "sha256": "d5783f576bec782894d19345b5470b055337baf236e0ff49fbbc3b1618bb10e0",
-  "tamanho": 80234170,
-  "notas": "Raides: OK manual sem confirmationSent e diagnostico dos campos do nucleo.",
-  "publicado": "2026-12-10T20:39:55+00:00",
-  "versao_minima": "1.0.14"
+  "versao": "1.0.15",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.15.exe",
+  "sha256": "d2ec95a5bae21bcf6029436afc66be18730d9b3317675d848185258e2b54a49d",
+  "tamanho": 80231629,
+  "notas": "Raides: app espera o OK manual antes de responder ao nucleo; mensagens de progresso corrigidas.",
+  "publicado": "2026-12-10T20:49:23+00:00",
+  "versao_minima": "1.0.15"
  },
- "signature": "XnlMHTdRfGs_91aWUL3jsam0PvWwReIdCxKHlnoXU_eT-oUzV9SgNWk1ZPeYngIpb-0p7R3hL6XNFN4QlZ0LAg"
+ "signature": "zn1EJbzd6488CsIe4e25-VJwC9JCyNizvMeAaRzyrLlbMSZvUu95vjpp7QVEkYRxQ6qgU3SRyfCjlfbPrDGSCQ"
 }
