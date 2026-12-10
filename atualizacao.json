@@ -1,13 +1,13 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.5",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.5.exe",
-  "sha256": "58c79ad51ac5b0e8f6771f9e9ffb09c359fcf330d45d2ec92aea9c3d2547b668",
-  "tamanho": 80226776,
-  "notas": "Fabricacao por classe (1.0.4) + invocacoes com recusa informada (1.0.5).",
-  "publicado": "2026-12-10T18:44:13+00:00",
-  "versao_minima": "1.0.5"
+  "versao": "1.0.6",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.6.exe",
+  "sha256": "9dd99547edaa5460656a043947f0f9d4029243e170b2eae3f48b6415eb050680",
+  "tamanho": 80228951,
+  "notas": "Raides infernais (5 novas), coluna Tipo e filtro por tipo.",
+  "publicado": "2026-12-10T18:55:52+00:00",
+  "versao_minima": "1.0.6"
  },
- "signature": "ipkFsQ-yl9WMgR4HxUybvbVDjgRqFfcAQSYn8dTSDSKCrGs5IQq_kKWIOwvPk8PUiOnX2mGIDyl1pwoxUuyEDw"
+ "signature": "6vOZKVymsAtiwJ3dRaSYs-IzYWHfG-qdiEw0BIKfmSoSHnS35KMRAjPsARzQmsHJ_MzmwfbSqPwPLqFIA-pkBA"
 }
