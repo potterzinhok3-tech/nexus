@@ -1,13 +1,13 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.6",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.6.exe",
-  "sha256": "9dd99547edaa5460656a043947f0f9d4029243e170b2eae3f48b6415eb050680",
-  "tamanho": 80228951,
-  "notas": "Raides infernais (5 novas), coluna Tipo e filtro por tipo.",
-  "publicado": "2026-12-10T18:55:52+00:00",
-  "versao_minima": "1.0.6"
+  "versao": "1.0.7",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.7.exe",
+  "sha256": "154ea6d8c407d9c63adf3b4335de1e2784853f7e6f86d7db691c046762320cef",
+  "tamanho": 80222403,
+  "notas": "Diagnostico das raides (passo que falhou), confirmacao antes da infernal e stageType 120.",
+  "publicado": "2026-12-10T19:09:04+00:00",
+  "versao_minima": "1.0.7"
  },
- "signature": "6vOZKVymsAtiwJ3dRaSYs-IzYWHfG-qdiEw0BIKfmSoSHnS35KMRAjPsARzQmsHJ_MzmwfbSqPwPLqFIA-pkBA"
+ "signature": "kwTsvFki23NT647yDkEKCvaiPLvvfh1-QCCG-2j6lviL968JQjKQp7vLFs4Z0q34XMJeNwk3kCBj5QPPDU4iAA"
 }
