@@ -1,4 +1,4 @@
-cliente,plano,chave,hwid,dias,expira,revogada,features,nota
+﻿cliente,plano,chave,hwid,dias,expira,revogada,features,nota
 Eliezio,pro,,72C84530E47414CA7BE6,365,,nao,all,
 Cliente Teste,pro,NX4K-EVWQ-QE6N-QE7P,,30,,nao,all,exemplo de chave
 Amigo Teste,pro,NX4K-YRT4-X6CR-7587,,30,,nao,all,teste de instalacao
