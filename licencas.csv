@@ -1,2 +1,3 @@
-cliente,plano,hwid,dias,expira,revogada,features,nota
-Eliezio,pro,72C84530E47414CA7BE6,365,,nao,all,
+cliente,plano,chave,hwid,dias,expira,revogada,features,nota
+Eliezio,pro,,72C84530E47414CA7BE6,365,,nao,all,
+Cliente Teste,pro,NX4K-EVWQ-QE6N-QE7P,,30,,nao,all,exemplo de chave
