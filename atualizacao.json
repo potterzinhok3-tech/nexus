@@ -1,13 +1,13 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.12",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.12.exe",
-  "sha256": "f097ca445d912f6905dbb59204c2d8be4036a3511d275f9f0171597434de4bd5",
-  "tamanho": 80236713,
-  "notas": "Raides: entrada nao exige bilhete de novo (grupo ja reservou) e aviso de grupo aberto.",
-  "publicado": "2026-12-10T20:18:45+00:00",
-  "versao_minima": "1.0.12"
+  "versao": "1.0.13",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.13.exe",
+  "sha256": "c1d3c0e87ff8711881031a9de57453449e319cdc3a0b09579241dde408ffb975",
+  "tamanho": 80235619,
+  "notas": "Raides: OK manual aceito pelo nucleo (skipped/confirmationSent).",
+  "publicado": "2026-12-10T20:31:18+00:00",
+  "versao_minima": "1.0.13"
  },
- "signature": "B7tzW0NOtLN15P6Qap8i3e4Ku9dNKycyWRnBUV4YMHJJAstCMIM221rBVqBadykzoi-8DXQA2vC4e0HA-WzJBQ"
+ "signature": "rawl2icM9ziPOt4Hb8Lo_U7Cs_YzrLTTwoPy7FoNXjJh1SWUinbvvhFUjXZn2tjSuMP-wsS43i0MGVsyjP2TBw"
 }
