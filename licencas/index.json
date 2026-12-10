@@ -1,11 +1,19 @@
 {
- "atualizado": "2026-12-10T14:29:06+00:00",
+ "atualizado": "2026-12-10T15:32:46+00:00",
  "licencas": [
   {
    "hwid": "72C84530E47414CA7BE6",
+   "chave": "",
    "cliente": "Eliezio",
    "plano": "pro",
-   "expira": "2027-12-10T14:29:06+00:00"
+   "expira": "2027-12-10T15:32:46+00:00"
+  },
+  {
+   "hwid": "",
+   "chave": "NX4K-EVWQ-QE6N-QE7P",
+   "cliente": "Cliente Teste",
+   "plano": "pro",
+   "expira": "2027-01-09T15:32:46+00:00"
   }
  ]
 }
