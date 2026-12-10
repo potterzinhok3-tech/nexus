@@ -33,6 +33,20 @@ from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
 PREFIX = "NX4"
 SCHEMA = 2
 REVOGADA = {"sim", "s", "1", "true", "yes", "y", "x"}
+import re
+
+CHAVE_RE = re.compile(r"^NX4K(?:-[A-Z0-9]{4}){3}$")
+
+
+def normalizar_chave(valor: str) -> str:
+    """``nx4k abcd efgh jklm`` -> ``NX4K-ABCD-EFGH-JKLM`` (ou '')."""
+    bruto = re.sub(r"[^A-Za-z0-9]", "", str(valor or "")).upper()
+    if not bruto.startswith("NX4K"):
+        return ""
+    corpo = bruto[4:]
+    if len(corpo) != 12:
+        return ""
+    return "NX4K-" + "-".join(corpo[i:i + 4] for i in range(0, 12, 4))
 
 
 def normalizar(texto: str) -> str:
@@ -88,13 +102,15 @@ def carregar_privada() -> Ed25519PrivateKey:
 
 
 def assinar(privada: Ed25519PrivateKey, *, hwid: str, cliente: str, plano: str,
-            expira: datetime | None, features: list[str], nota: str = "") -> str:
+            expira: datetime | None, features: list[str], nota: str = "",
+            chave: str = "") -> str:
     payload = {
         "v": SCHEMA,
-        "id": hwid[-12:],
+        "id": (chave.replace("-", "")[-12:] if chave else hwid[-12:]),
         "plan": plano or "pro",
         "customer": cliente,
         "hwid": hwid.upper(),
+        "key": chave,
         "issued": datetime.now(timezone.utc).replace(microsecond=0).isoformat(),
         "expires": expira.replace(microsecond=0).isoformat() if expira else "",
         "features": features or ["all"],
@@ -114,9 +130,13 @@ def main(argv: list[str] | None = None) -> int:
     linhas = ler_csv(args.csv)
     destino = Path(args.out) / "licencas"
     destino.mkdir(parents=True, exist_ok=True)
+    chaves_dir = destino / "chaves"
+    chaves_dir.mkdir(parents=True, exist_ok=True)
 
     # limpa as licenças antigas para refletir revogações/remoções
     for antigo in destino.glob("*.lic"):
+        antigo.unlink()
+    for antigo in chaves_dir.glob("*.lic"):
         antigo.unlink()
 
     hoje = datetime.now(timezone.utc).replace(microsecond=0)
@@ -124,18 +144,23 @@ def main(argv: list[str] | None = None) -> int:
     ignoradas = []
     for linha in linhas:
         hwid = "".join(linha.get("hwid", "").split()).upper()
-        if not hwid:
-            ignoradas.append((linha.get("cliente") or "?", "sem HWID"))
+        chave = normalizar_chave(linha.get("chave", ""))
+        if linha.get("chave") and not chave:
+            ignoradas.append((linha.get("cliente") or "?", "chave inválida"))
             continue
+        if not hwid and not chave:
+            ignoradas.append((linha.get("cliente") or "?", "sem HWID nem chave"))
+            continue
+        rotulo = linha.get("cliente") or chave or hwid
         if normalizar(linha.get("revogada", "")) in REVOGADA:
-            ignoradas.append((linha.get("cliente") or hwid, "revogada"))
+            ignoradas.append((rotulo, "revogada"))
             continue
         expira = None
         if linha.get("expira"):
             try:
                 expira = datetime.fromisoformat(linha["expira"]).replace(tzinfo=timezone.utc)
             except ValueError:
-                ignoradas.append((linha.get("cliente") or hwid, "data inválida"))
+                ignoradas.append((rotulo, "data inválida"))
                 continue
         else:
             try:
@@ -145,15 +170,19 @@ def main(argv: list[str] | None = None) -> int:
             if dias > 0:
                 expira = hoje + timedelta(days=dias)
         if expira and expira < hoje:
-            ignoradas.append((linha.get("cliente") or hwid, "expirada"))
+            ignoradas.append((rotulo, "expirada"))
             continue
         recursos = [item.strip() for item in (linha.get("features") or "all").split(",")
                     if item.strip()] or ["all"]
         licenca = assinar(privada, hwid=hwid, cliente=linha.get("cliente", ""),
                           plano=linha.get("plano", ""), expira=expira,
-                          features=recursos, nota=linha.get("nota", ""))
-        (destino / f"{hwid}.lic").write_text(licenca + "\n", encoding="utf-8")
-        indice.append({"hwid": hwid, "cliente": linha.get("cliente", ""),
+                          features=recursos, nota=linha.get("nota", ""), chave=chave)
+        if hwid:
+            (destino / f"{hwid}.lic").write_text(licenca + "\n", encoding="utf-8")
+        if chave:
+            (chaves_dir / f"{chave}.lic").write_text(licenca + "\n", encoding="utf-8")
+        indice.append({"hwid": hwid, "chave": chave,
+                       "cliente": linha.get("cliente", ""),
                        "plano": linha.get("plano", ""),
                        "expira": expira.isoformat() if expira else ""})
 
