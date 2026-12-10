@@ -41,15 +41,19 @@ jobs:
       - name: Preparar chave privada
         env:
           CHAVE: ${{ secrets.NEXUS_PRIVATE_KEY }}
+          CHAVE_B64: ${{ secrets.NEXUS_PRIVATE_KEY_B64 }}
         run: |
-          if [ -z "$CHAVE" ]; then
-            echo "::error::secret NEXUS_PRIVATE_KEY vazio"; exit 1
+          if [ -n "$CHAVE_B64" ]; then
+            printf '%s' "$CHAVE_B64" | tr -d '\r\n ' | base64 -d > "$RUNNER_TEMP/priv.pem"
+          elif [ -n "$CHAVE" ]; then
+            printf '%s\n' "$CHAVE" | sed 's/\\n/\n/g' > "$RUNNER_TEMP/priv.pem"
+          else
+            echo "::error::configure NEXUS_PRIVATE_KEY_B64 (recomendado) ou NEXUS_PRIVATE_KEY"
+            exit 1
           fi
-          # aceita PEM com quebras reais ou com "\n" literais
-          printf '%s\n' "$CHAVE" | sed 's/\\n/\n/g' > "$RUNNER_TEMP/priv.pem"
           if ! grep -q "BEGIN .*PRIVATE KEY" "$RUNNER_TEMP/priv.pem"; then
-            echo "::error::o secret não parece um PEM (falta 'BEGIN ... PRIVATE KEY')"
-            head -c 40 "$RUNNER_TEMP/priv.pem"; echo; exit 1
+            echo "::error::o secret não é um PEM válido (falta 'BEGIN ... PRIVATE KEY')"
+            head -c 30 "$RUNNER_TEMP/priv.pem"; echo; exit 1
           fi
           echo "chave preparada: $(wc -l < "$RUNNER_TEMP/priv.pem") linha(s)"
 
