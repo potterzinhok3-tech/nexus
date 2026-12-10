@@ -1,0 +1,61 @@
+name: licencas
+
+# Assina as licenças a partir da planilha (CSV publicado do Google Sheets) ou
+# do licencas.csv do repositório, e publica no GitHub Pages.
+#
+# Secrets necessários:
+#   NEXUS_PRIVATE_KEY  conteúdo do PEM da chave privada (nunca comita!)
+#   SHEET_CSV_URL      URL do CSV publicado da planilha (opcional)
+#
+# Disparos: manual, push no licencas.csv e repository_dispatch (webhook do
+# Apps Script da planilha, tipo "licencas").
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "licencas.csv"
+  repository_dispatch:
+    types: [licencas]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: licencas
+  cancel-in-progress: true
+
+jobs:
+  assinar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Dependências
+        run: pip install --quiet cryptography
+
+      - name: Preparar chave privada
+        env:
+          CHAVE: ${{ secrets.NEXUS_PRIVATE_KEY }}
+        run: |
+          printf '%s\n' "$CHAVE" > "$RUNNER_TEMP/priv.pem"
+          test -s "$RUNNER_TEMP/priv.pem" || { echo "secret NEXUS_PRIVATE_KEY vazio"; exit 1; }
+
+      - name: Assinar planilha
+        env:
+          NEXUS_PRIVATE_KEY: ${{ runner.temp }}/priv.pem
+          SHEET_CSV_URL: ${{ secrets.SHEET_CSV_URL }}
+        run: |
+          python tools/assinar-planilha.py --csv "${SHEET_CSV_URL:-licencas.csv}" --out site
+
+      - name: Publicar no Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+          publish_branch: gh-pages
+          commit_message: "licenças: ${{ github.run_id }}"

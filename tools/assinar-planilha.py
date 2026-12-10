@@ -1,0 +1,166 @@
+"""Assina as licenças a partir de uma planilha CSV (GitHub Action).
+
+Entrada: CSV com as colunas
+    cliente, plano, hwid, assentos, dias, expira, revogada, features
+
+- ``expira`` (AAAA-MM-DD) tem prioridade sobre ``dias``;
+- ``revogada`` = sim/1/true remove a licença da publicação;
+- linha sem ``hwid`` é ignorada (licença presa a uma máquina);
+- saída: ``site/licencas/<HWID>.lic`` + ``site/licencas/index.json``.
+
+Chave privada: variável ``NEXUS_PRIVATE_KEY`` (caminho do PEM).
+
+Uso:
+    python tools/assinar-planilha.py --csv licencas.csv --out site
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import io
+import json
+import os
+import sys
+import unicodedata
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+from cryptography.hazmat.primitives import serialization
+from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+
+PREFIX = "NX4"
+SCHEMA = 2
+REVOGADA = {"sim", "s", "1", "true", "yes", "y", "x"}
+
+
+def normalizar(texto: str) -> str:
+    sem_acento = unicodedata.normalize("NFKD", str(texto or ""))
+    return "".join(c for c in sem_acento if not unicodedata.combining(c)).strip().lower()
+
+
+def ler_csv(origem: str) -> list[dict]:
+    if origem.startswith(("http://", "https://")):
+        with urllib.request.urlopen(origem, timeout=30) as resposta:
+            bruto = resposta.read()
+    else:
+        bruto = Path(origem).read_bytes()
+    for codificacao in ("utf-8-sig", "utf-8", "latin-1"):
+        try:
+            texto = bruto.decode(codificacao)
+            break
+        except UnicodeDecodeError:
+            continue
+    else:
+        raise SystemExit("não foi possível decodificar o CSV")
+    leitor = csv.DictReader(io.StringIO(texto))
+    linhas = []
+    for bruta in leitor:
+        linha = {normalizar(k): (v or "").strip() for k, v in bruta.items() if k}
+        if any(linha.values()):
+            linhas.append(linha)
+    return linhas
+
+
+def b64url(data: bytes) -> str:
+    import base64
+
+    return base64.urlsafe_b64encode(data).decode("ascii").rstrip("=")
+
+
+def carregar_privada() -> Ed25519PrivateKey:
+    caminho = os.environ.get("NEXUS_PRIVATE_KEY") or ""
+    if not caminho or not Path(caminho).is_file():
+        raise SystemExit("NEXUS_PRIVATE_KEY não aponta para um PEM válido")
+    with open(caminho, "rb") as fh:
+        return serialization.load_pem_private_key(fh.read(), password=None)
+
+
+def assinar(privada: Ed25519PrivateKey, *, hwid: str, cliente: str, plano: str,
+            expira: datetime | None, features: list[str], nota: str = "") -> str:
+    payload = {
+        "v": SCHEMA,
+        "id": hwid[-12:],
+        "plan": plano or "pro",
+        "customer": cliente,
+        "hwid": hwid.upper(),
+        "issued": datetime.now(timezone.utc).replace(microsecond=0).isoformat(),
+        "expires": expira.replace(microsecond=0).isoformat() if expira else "",
+        "features": features or ["all"],
+        "note": nota,
+    }
+    dados = json.dumps(payload, separators=(",", ":"), sort_keys=True).encode("utf-8")
+    return f"{PREFIX}-{b64url(dados)}.{b64url(privada.sign(dados))}"
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Assina licenças de uma planilha CSV")
+    parser.add_argument("--csv", required=True, help="arquivo ou URL do CSV")
+    parser.add_argument("--out", default="site", help="pasta de saída (Pages)")
+    args = parser.parse_args(argv)
+
+    privada = carregar_privada()
+    linhas = ler_csv(args.csv)
+    destino = Path(args.out) / "licencas"
+    destino.mkdir(parents=True, exist_ok=True)
+
+    # limpa as licenças antigas para refletir revogações/remoções
+    for antigo in destino.glob("*.lic"):
+        antigo.unlink()
+
+    hoje = datetime.now(timezone.utc).replace(microsecond=0)
+    indice = []
+    ignoradas = []
+    for linha in linhas:
+        hwid = "".join(linha.get("hwid", "").split()).upper()
+        if not hwid:
+            ignoradas.append((linha.get("cliente") or "?", "sem HWID"))
+            continue
+        if normalizar(linha.get("revogada", "")) in REVOGADA:
+            ignoradas.append((linha.get("cliente") or hwid, "revogada"))
+            continue
+        expira = None
+        if linha.get("expira"):
+            try:
+                expira = datetime.fromisoformat(linha["expira"]).replace(tzinfo=timezone.utc)
+            except ValueError:
+                ignoradas.append((linha.get("cliente") or hwid, "data inválida"))
+                continue
+        else:
+            try:
+                dias = int(linha.get("dias") or 365)
+            except ValueError:
+                dias = 365
+            if dias > 0:
+                expira = hoje + timedelta(days=dias)
+        if expira and expira < hoje:
+            ignoradas.append((linha.get("cliente") or hwid, "expirada"))
+            continue
+        recursos = [item.strip() for item in (linha.get("features") or "all").split(",")
+                    if item.strip()] or ["all"]
+        licenca = assinar(privada, hwid=hwid, cliente=linha.get("cliente", ""),
+                          plano=linha.get("plano", ""), expira=expira,
+                          features=recursos, nota=linha.get("nota", ""))
+        (destino / f"{hwid}.lic").write_text(licenca + "\n", encoding="utf-8")
+        indice.append({"hwid": hwid, "cliente": linha.get("cliente", ""),
+                       "plano": linha.get("plano", ""),
+                       "expira": expira.isoformat() if expira else ""})
+
+    (destino / "index.json").write_text(
+        json.dumps({"atualizado": hoje.isoformat(), "licencas": indice},
+                   ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    # página inicial simples (Pages exige index.html)
+    (Path(args.out) / "index.html").write_text(
+        "<!doctype html><meta charset='utf-8'><title>Nexus MIR4 — licenças</title>"
+        "<h1>Nexus MIR4</h1><p>Servidor de licenças ativo.</p>"
+        f"<p>{len(indice)} licença(s) publicada(s).</p>\n", encoding="utf-8")
+
+    print(f"publicadas: {len(indice)} · ignoradas: {len(ignoradas)}")
+    for nome, motivo in ignoradas:
+        print(f"  - {nome}: {motivo}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
