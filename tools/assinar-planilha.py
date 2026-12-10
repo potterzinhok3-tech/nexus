@@ -70,11 +70,21 @@ def b64url(data: bytes) -> str:
 
 
 def carregar_privada() -> Ed25519PrivateKey:
-    caminho = os.environ.get("NEXUS_PRIVATE_KEY") or ""
-    if not caminho or not Path(caminho).is_file():
-        raise SystemExit("NEXUS_PRIVATE_KEY não aponta para um PEM válido")
-    with open(caminho, "rb") as fh:
-        return serialization.load_pem_private_key(fh.read(), password=None)
+    """Aceita caminho de arquivo ou o próprio PEM (útil em GitHub Actions)."""
+    valor = os.environ.get("NEXUS_PRIVATE_KEY") or ""
+    if not valor.strip():
+        raise SystemExit("NEXUS_PRIVATE_KEY vazio (secret não configurado?)")
+    if "BEGIN" in valor:
+        dados = valor.replace("\\n", "\n").encode("utf-8")
+    else:
+        caminho = Path(valor)
+        if not caminho.is_file():
+            raise SystemExit(f"NEXUS_PRIVATE_KEY não aponta para um PEM válido: {valor}")
+        dados = caminho.read_bytes()
+    try:
+        return serialization.load_pem_private_key(dados, password=None)
+    except (ValueError, TypeError) as exc:
+        raise SystemExit(f"chave privada inválida no NEXUS_PRIVATE_KEY: {exc}") from exc
 
 
 def assinar(privada: Ed25519PrivateKey, *, hwid: str, cliente: str, plano: str,

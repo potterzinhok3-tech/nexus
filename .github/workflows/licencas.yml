@@ -42,14 +42,23 @@ jobs:
         env:
           CHAVE: ${{ secrets.NEXUS_PRIVATE_KEY }}
         run: |
-          printf '%s\n' "$CHAVE" > "$RUNNER_TEMP/priv.pem"
-          test -s "$RUNNER_TEMP/priv.pem" || { echo "secret NEXUS_PRIVATE_KEY vazio"; exit 1; }
+          if [ -z "$CHAVE" ]; then
+            echo "::error::secret NEXUS_PRIVATE_KEY vazio"; exit 1
+          fi
+          # aceita PEM com quebras reais ou com "\n" literais
+          printf '%s\n' "$CHAVE" | sed 's/\\n/\n/g' > "$RUNNER_TEMP/priv.pem"
+          if ! grep -q "BEGIN .*PRIVATE KEY" "$RUNNER_TEMP/priv.pem"; then
+            echo "::error::o secret não parece um PEM (falta 'BEGIN ... PRIVATE KEY')"
+            head -c 40 "$RUNNER_TEMP/priv.pem"; echo; exit 1
+          fi
+          echo "chave preparada: $(wc -l < "$RUNNER_TEMP/priv.pem") linha(s)"
 
       - name: Assinar planilha
         env:
           NEXUS_PRIVATE_KEY: ${{ runner.temp }}/priv.pem
           SHEET_CSV_URL: ${{ secrets.SHEET_CSV_URL }}
         run: |
+          echo "fonte: ${SHEET_CSV_URL:-licencas.csv}"
           python tools/assinar-planilha.py --csv "${SHEET_CSV_URL:-licencas.csv}" --out site
 
       - name: Publicar no Pages
