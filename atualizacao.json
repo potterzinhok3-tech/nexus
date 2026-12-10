@@ -1,13 +1,13 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.4",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.4.exe",
-  "sha256": "c7648673f04e775233fca89e4dd7ce5803c8bdc2902467167f86afd9c54025af",
-  "tamanho": 80226564,
-  "notas": "Fabricacao por classe (nao tenta item de outra classe), faltantes com nome e diagnostico separado.",
-  "publicado": "2026-12-10T18:24:53+00:00",
-  "versao_minima": "1.0.4"
+  "versao": "1.0.5",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.5.exe",
+  "sha256": "58c79ad51ac5b0e8f6771f9e9ffb09c359fcf330d45d2ec92aea9c3d2547b668",
+  "tamanho": 80226776,
+  "notas": "Invocacoes: recusa codigo 1 para em 2 tentativas e mostra categoria/lote/saldo. Fabricacao por classe (1.0.4).",
+  "publicado": "2026-12-10T18:32:55+00:00",
+  "versao_minima": "1.0.5"
  },
- "signature": "3b4SK3ff01Ic27bQAxhaFmYv5UIft2ZgqOP4cq7CmRbHE3jazhUzmpro1eARlroaeto7ThxozZKAb28z5AqBAQ"
+ "signature": "pM7l1olByTZz4wXWXeDxfEMRS_5fp_qL4EYM1GYQW9Q5Vh_yeAgmIZf5Vn8XVRBJmMvmGj7Jtt7IQjA-VgYODQ"
 }
