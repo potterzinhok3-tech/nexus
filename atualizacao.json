@@ -5,9 +5,9 @@
   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.5.exe",
   "sha256": "58c79ad51ac5b0e8f6771f9e9ffb09c359fcf330d45d2ec92aea9c3d2547b668",
   "tamanho": 80226776,
-  "notas": "Invocacoes: recusa codigo 1 para em 2 tentativas e mostra categoria/lote/saldo. Fabricacao por classe (1.0.4).",
-  "publicado": "2026-12-10T18:32:55+00:00",
+  "notas": "Fabricacao por classe (1.0.4) + invocacoes com recusa informada (1.0.5).",
+  "publicado": "2026-12-10T18:44:13+00:00",
   "versao_minima": "1.0.5"
  },
- "signature": "pM7l1olByTZz4wXWXeDxfEMRS_5fp_qL4EYM1GYQW9Q5Vh_yeAgmIZf5Vn8XVRBJmMvmGj7Jtt7IQjA-VgYODQ"
+ "signature": "ipkFsQ-yl9WMgR4HxUybvbVDjgRqFfcAQSYn8dTSDSKCrGs5IQq_kKWIOwvPk8PUiOnX2mGIDyl1pwoxUuyEDw"
 }
