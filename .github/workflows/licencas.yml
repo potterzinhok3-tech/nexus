@@ -39,6 +39,13 @@ jobs:
       - name: Dependências
         run: pip install --quiet cryptography
 
+      - name: Preservar conteúdo publicado
+        run: |
+          mkdir -p site
+          if git fetch --depth=1 origin gh-pages 2>/dev/null; then
+            git archive FETCH_HEAD | tar -x -C site || true
+          fi
+
       - name: Preparar chave privada
         env:
           CHAVE: ${{ secrets.NEXUS_PRIVATE_KEY }}

@@ -1,0 +1,110 @@
+name: atualizacao
+
+# Publica o manifesto assinado de atualização (atualizacao.json) junto com o
+# instalador, no mesmo GitHub Pages das licenças.
+#
+# Disparos:
+#   - release publicada: usa o .exe anexado à release (tag = versão, com ou sem "v")
+#   - manual: informe versão e caminho do instalador
+#
+# Secret necessário: NEXUS_PRIVATE_KEY_B64 (ou NEXUS_PRIVATE_KEY)
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      versao:
+        description: "Versão (ex.: 1.1.0)"
+        required: true
+      arquivo:
+        description: "Caminho do instalador no repositório"
+        required: true
+        default: "dist/NexusMIR4-1.1.0.exe"
+      notas:
+        description: "Notas da versão"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizacao
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Dependências
+        run: pip install --quiet cryptography
+
+      - name: Preservar conteúdo publicado
+        run: |
+          mkdir -p site
+          if git fetch --depth=1 origin gh-pages 2>/dev/null; then
+            git archive FETCH_HEAD | tar -x -C site || true
+          fi
+
+      - name: Baixar o instalador da release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p entradas
+          gh release download "${{ github.event.release.tag_name }}" --pattern "*.exe" --dir entradas
+          ls -lh entradas
+
+      - name: Preparar chave privada
+        env:
+          CHAVE: ${{ secrets.NEXUS_PRIVATE_KEY }}
+          CHAVE_B64: ${{ secrets.NEXUS_PRIVATE_KEY_B64 }}
+        run: |
+          if [ -n "$CHAVE_B64" ]; then
+            printf '%s' "$CHAVE_B64" | tr -d '\r\n ' | base64 -d > "$RUNNER_TEMP/priv.pem"
+          elif [ -n "$CHAVE" ]; then
+            printf '%s\n' "$CHAVE" | sed 's/\\n/\n/g' > "$RUNNER_TEMP/priv.pem"
+          else
+            echo "::error::configure NEXUS_PRIVATE_KEY_B64 ou NEXUS_PRIVATE_KEY"; exit 1
+          fi
+          grep -q "BEGIN .*PRIVATE KEY" "$RUNNER_TEMP/priv.pem" || {
+            echo "::error::chave não é um PEM válido"; exit 1; }
+
+      - name: Assinar manifesto
+        env:
+          NEXUS_PRIVATE_KEY: ${{ runner.temp }}/priv.pem
+          NOTAS_RELEASE: ${{ github.event.release.body }}
+        run: |
+          REPO_NAME="${GITHUB_REPOSITORY#*/}"
+          BASE="https://${GITHUB_REPOSITORY_OWNER}.github.io/${REPO_NAME}"
+          if [ "${GITHUB_EVENT_NAME}" = "release" ]; then
+            ARQUIVO="$(ls entradas/*.exe | head -n1)"
+            NOME="$(basename "$ARQUIVO")"
+            URL_EXE="https://github.com/${GITHUB_REPOSITORY}/releases/download/${GITHUB_REF_NAME}/${NOME}"
+            VERSAO="${GITHUB_REF_NAME#v}"
+            NOTAS="$NOTAS_RELEASE"
+            EXTRA="--url-exe ${URL_EXE}"
+          else
+            ARQUIVO="${{ inputs.arquivo }}"
+            VERSAO="${{ inputs.versao }}"
+            NOTAS="${{ inputs.notas }}"
+            EXTRA=""
+          fi
+          echo "versão: $VERSAO · arquivo: $ARQUIVO"
+          python tools/assinar-atualizacao.py --exe "$ARQUIVO" --versao "$VERSAO" \
+            --base "$BASE" --notas "$NOTAS" --out site $EXTRA
+
+      - name: Publicar no Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+          publish_branch: gh-pages
+          commit_message: "atualização: ${{ github.run_id }}"
