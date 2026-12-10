@@ -40,6 +40,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--versao", required=True)
     parser.add_argument("--base", required=True, help="URL do GitHub Pages")
     parser.add_argument("--notas", default="")
+    parser.add_argument("--versao-minima", default="",
+                        help="versão mínima exigida (trava as anteriores)")
     parser.add_argument("--arquivo", default="", help="nome publicado do instalador")
     parser.add_argument("--url-exe", default="",
                         help="URL direta do instalador (ex.: asset da release)")
@@ -61,6 +63,8 @@ def main(argv: list[str] | None = None) -> int:
         "notas": args.notas,
         "publicado": datetime.now(timezone.utc).replace(microsecond=0).isoformat(),
     }
+    if args.versao_minima:
+        payload["versao_minima"] = args.versao_minima
     canonic = json.dumps(payload, sort_keys=True, separators=(",", ":")).encode("utf-8")
     assinatura = carregar_privada().sign(canonic)
 

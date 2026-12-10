@@ -25,6 +25,10 @@ on:
         description: "Notas da versão"
         required: false
         default: ""
+      versao_minima:
+        description: "Versão mínima exigida (trava versões anteriores)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -91,15 +95,20 @@ jobs:
             VERSAO="${GITHUB_REF_NAME#v}"
             NOTAS="$NOTAS_RELEASE"
             EXTRA="--url-exe ${URL_EXE}"
+            # "min-version: 1.0.1" no corpo da release exige essa versão mínima
+            MINIMA="$(printf '%s' "$NOTAS_RELEASE" | sed -n 's/.*min-version:[[:space:]]*\([0-9][0-9.]*\).*/\1/p' | head -n1)"
           else
             ARQUIVO="${{ inputs.arquivo }}"
             VERSAO="${{ inputs.versao }}"
             NOTAS="${{ inputs.notas }}"
+            MINIMA="${{ inputs.versao_minima }}"
             EXTRA=""
           fi
-          echo "versão: $VERSAO · arquivo: $ARQUIVO"
+          EXTRA_MIN=""
+          if [ -n "$MINIMA" ]; then EXTRA_MIN="--versao-minima ${MINIMA}"; fi
+          echo "versão: $VERSAO · mínima: ${MINIMA:-livre} · arquivo: $ARQUIVO"
           python tools/assinar-atualizacao.py --exe "$ARQUIVO" --versao "$VERSAO" \
-            --base "$BASE" --notas "$NOTAS" --out site $EXTRA
+            --base "$BASE" --notas "$NOTAS" --out site $EXTRA $EXTRA_MIN
 
       - name: Publicar no Pages
         uses: peaceiris/actions-gh-pages@v4
