@@ -1,13 +1,13 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.17",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.17.exe",
-  "sha256": "b25cd440c9664780144a6d225dd33f86e1dc238ae472cfd62a428db661f639cc",
-  "tamanho": 80231287,
-  "notas": "Perfis atualizados para o patch do cliente (19f1281a); tools/atualizar-hash.py.",
-  "publicado": "2026-12-10T23:44:55+00:00",
-  "versao_minima": "1.0.17"
+  "versao": "1.0.18",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.18.exe",
+  "sha256": "6a661a5cc402d5207bfbf64c60479b5f1c92780fcfba0916aa09ea85654d7fd1",
+  "tamanho": 80238487,
+  "notas": "Invocacoes: qualquer recusa faz parar, revalidar bilhetes e reiniciar (5s..60s).",
+  "publicado": "2026-12-10T23:58:20+00:00",
+  "versao_minima": "1.0.18"
  },
- "signature": "_V1jwJGi1dwk7cITyC_8dqVQv-lCndO4qCR1xgHjgwPZsZXmBNc6d6VATsSLIf66V1v_u4R56ZRKzxl9XU0_Ag"
+ "signature": "ies5UvMn0HQST0cO4qzmfcyS8we1Wgxscxn6PHyq4tooFtGBXTo9YHA91s6b7xIJApZLbix5ZV6yU6sssjZrBw"
 }
