@@ -1,13 +1,13 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.21",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.21.exe",
-  "sha256": "84ac7d3537ba54e68090016666670eee833bc8f0d1157bd949322c7d30065a0f",
-  "tamanho": 80239175,
-  "notas": "Codex/combate: aceita funcao ja instrumentada por outra sessao (prologo E9/FF25).",
-  "publicado": "2026-12-11T00:43:08+00:00",
-  "versao_minima": "1.0.21"
+  "versao": "1.0.22",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.22.exe",
+  "sha256": "1959b75f754794620582328ff5f085ede1031859a1a5aa9652496dd656c4c4ca",
+  "tamanho": 80234557,
+  "notas": "Invocacoes: reinicio imediato (sem timer), reconecta e retoma sozinho.",
+  "publicado": "2026-12-11T11:12:27+00:00",
+  "versao_minima": "1.0.22"
  },
- "signature": "vBmyci1CgdhAZB4Gx_HAXDt0bBmhmT5cau5nvtb_mLSKUcyRU2RRcTOIN_-lIYF_vxOU1kNkA6gnj9OZHXOqDQ"
+ "signature": "tZg2KZTLEO2X4vmX8PyHtJwEMW8KoK8z3kd_Zh6IZ-4TZvuipkNFDttNYRNAGDnxSkYuMcwWEPVRVCaFmFOhAw"
 }
