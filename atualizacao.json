@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.32",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.32.exe",
-  "sha256": "aa2f608e3d033ec4d06bce3db291717cf1361f2c1503df5b28f145cb85a0b04a",
-  "tamanho": 80240953,
-  "notas": "Raides 2x encadeadas pela tela (3s entre elas); patch incremental.",
-  "publicado": "2026-12-11T21:42:17+00:00",
-  "versao_minima": "1.0.32",
+  "versao": "1.0.33",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.33.exe",
+  "sha256": "5bf961afb7638d9552b577edfd604cdca99701668fdf50466c7c790c6557b647",
+  "tamanho": 80252054,
+  "notas": "Raides: contador X/N no encadeamento; patch incremental.",
+  "publicado": "2026-12-11T22:21:34+00:00",
+  "versao_minima": "1.0.33",
   "patch": {
-   "de": "1.0.31",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.31-1.0.32.zip",
-   "sha256": "63d8a28f4443369026f6a01982c5fa696de54ef51a503abac9fca501a4ae57df",
-   "tamanho": 2727238,
+   "de": "1.0.32",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.32-1.0.33.zip",
+   "sha256": "adf05fb60c2c4661da44b15c26bef3de0dfd313db5901aa67c281a4b95c03dfb",
+   "tamanho": 2726885,
    "apagar": []
   }
  },
- "signature": "TnNLmqPBLEGQRKnVde6194mV9O9UkgrP7U9a1oTJU4U0nrQMHw_xuMxa6urCRAcN0XqThaN0DP1swz5AO3pSBg"
+ "signature": "-DDjRF_vhHa_5jPQCuNqIbwycdNjwaq1Cd5xC3TbMSm6N6Qmsp8JKpdB46f0L1swFGysWkZKUB97GM5jiFJECQ"
 }
