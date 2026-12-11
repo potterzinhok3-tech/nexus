@@ -1,13 +1,13 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.24",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.24.exe",
-  "sha256": "fb3e628c1e054ac597e5e727d6d6067adafce283eaaa665af6ec8c3ca3305685",
-  "tamanho": 80239649,
-  "notas": "Aba Licenca sem o campo de endereco (URL fixa no app).",
-  "publicado": "2026-12-11T15:15:13+00:00",
-  "versao_minima": "1.0.24"
+  "versao": "1.0.25",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.25.exe",
+  "sha256": "8e8ccf95a297d5893f749c3bbfcaef4d159fc752c698b340da364afd9682456d",
+  "tamanho": 80237488,
+  "notas": "Textos e documentos sem referencias a reconstrucao/origem.",
+  "publicado": "2026-12-11T15:26:39+00:00",
+  "versao_minima": "1.0.25"
  },
- "signature": "n6ulMRPetY2Z87qztKG2g72AwDQj22XaQrJ7wIlWPC0t1UeAuP9a8ShhTOVF-NJ5XHku3feOGpLDZOHBHhszAA"
+ "signature": "0pxbzOKwUs5DJnpYeqtGHR4vi_icpmTRelAFuMAbifluk0COxJR5RS6KhUpD7SxmJMh1FJDy9iQ2Sw69gWvECw"
 }
