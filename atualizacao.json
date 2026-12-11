@@ -1,13 +1,13 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.19",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.19.exe",
-  "sha256": "0ddeb5ba5f631ea841b19b4ed95a1f0306ed3c60339e1e1628828933e474fc05",
-  "tamanho": 80239953,
-  "notas": "Perfis sem portao de hash: vale a validacao por funcao (aceita patches do cliente).",
-  "publicado": "2026-12-11T00:21:33+00:00",
-  "versao_minima": "1.0.19"
+  "versao": "1.0.20",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.20.exe",
+  "sha256": "547d54a616718446fa36dfe78bcb436e08a6b23e9581fc371d68db207666581c",
+  "tamanho": 80233485,
+  "notas": "Invocacoes: reinicio instrumentado (revalidar->retomar) e watchdog de 15s.",
+  "publicado": "2026-12-11T00:31:32+00:00",
+  "versao_minima": "1.0.20"
  },
- "signature": "WF3vCKzQIRxzRQneJRSifivs31N7SuRBKy6oIaA8YeQI-107b3cYqK8Amtr3FAGDFEJLwsJ1DP2Y2z-fT6xgDQ"
+ "signature": "JI93zcjDdlX6OdTRYVYIse5qpiPh4koVZvcfncyFelSwaec4CCjgC6mu9Q4g-ItQDqmGeEPtSuw5AWE5VD9wDQ"
 }
