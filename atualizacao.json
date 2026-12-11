@@ -1,13 +1,13 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.28",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.28.exe",
-  "sha256": "0ee951607b2350414381ecd8d5593e922251a69a0d4b842356edcab610d70950",
-  "tamanho": 80231528,
-  "notas": "Raides: sem bloqueio falso da janela de grupo (flags do registro 296).",
-  "publicado": "2026-12-11T20:40:38+00:00",
-  "versao_minima": "1.0.28"
+  "versao": "1.0.29",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.29.exe",
+  "sha256": "c830c8b5aa249518a485071ededa852183d0373e0cf67bd0384e2a989fa40318",
+  "tamanho": 80233314,
+  "notas": "Raides: criacao de grupo pela acao do grupo (party), com a da raide como reserva.",
+  "publicado": "2026-12-11T21:02:19+00:00",
+  "versao_minima": "1.0.29"
  },
- "signature": "853F78F524636AsMMlxEWQ63DC73jfNmirNs41lDaUpUAfZtEUtPOG0OaABnEw38F9FjgQJn5IPMF-jFQCpwBw"
+ "signature": "zo3iR1minQHfo7Na0jbLeH2ZfWhUjjmBDu_dARDIqRdizOkHJ21nDvymlFkEb6uIv9aa96RMokdFXwr559jGAQ"
 }
