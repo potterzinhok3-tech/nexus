@@ -1,13 +1,13 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.23",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.23.exe",
-  "sha256": "19e33662c09ac96ccb907aa21172b524d7641efdb2a69c20cf251ab8f2e98374",
-  "tamanho": 80233418,
-  "notas": "Invocacoes: detecta sessao morta/sem resposta (12s/15s), reconecta e retoma.",
-  "publicado": "2026-12-11T13:38:45+00:00",
-  "versao_minima": "1.0.23"
+  "versao": "1.0.24",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.24.exe",
+  "sha256": "fb3e628c1e054ac597e5e727d6d6067adafce283eaaa665af6ec8c3ca3305685",
+  "tamanho": 80239649,
+  "notas": "Aba Licenca sem o campo de endereco (URL fixa no app).",
+  "publicado": "2026-12-11T15:15:13+00:00",
+  "versao_minima": "1.0.24"
  },
- "signature": "OxAPqkmKWxd9JxyCc9EOKcjdmE94x6tG67FaHeOmfGYtf4ks90YCaUgp2-Ox-efzeaRQSOveX9R7T_byOKoWBw"
+ "signature": "n6ulMRPetY2Z87qztKG2g72AwDQj22XaQrJ7wIlWPC0t1UeAuP9a8ShhTOVF-NJ5XHku3feOGpLDZOHBHhszAA"
 }
