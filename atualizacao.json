@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.34",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.34.exe",
-  "sha256": "1fc5e69c9191c99936781dbd61e5a4181ced00b12199f338dd8b645179d434c2",
-  "tamanho": 80248889,
-  "notas": "Raid 312: Espaco, Espaco e G ao entrar; contador X/N nas raides encadeadas.",
-  "publicado": "2026-12-11T22:34:28+00:00",
-  "versao_minima": "1.0.34",
+  "versao": "1.0.35",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.35.exe",
+  "sha256": "73525adfa19bcb061d6635f00982250722ef3353eaceb8c1cebab4d460c4ae51",
+  "tamanho": 80240620,
+  "notas": "Raid 312: espera 8s (cena) antes de Espaco, Espaco e G.",
+  "publicado": "2026-12-11T22:45:28+00:00",
+  "versao_minima": "1.0.35",
   "patch": {
-   "de": "1.0.32",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.32-1.0.34.zip",
-   "sha256": "de11974e2ac1b7fa4b2fb187af53a415f5f5c8fdb3d39ce122771457a0f347ac",
-   "tamanho": 2730240,
+   "de": "1.0.34",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.34-1.0.35.zip",
+   "sha256": "6adf3c05f77d299f2d05ec9e007a0eff357b62728396771952cdbe6e4a8fe49d",
+   "tamanho": 2729851,
    "apagar": []
   }
  },
- "signature": "jP5Mk6keQFwTToWG0VlMmQtUf_bsDaG4DAzDFbh_4S-Y9mzW7-WQOISL5K_C_J3rucCkdp2Wcwn1Ka_PJiAvDA"
+ "signature": "hwc-ovOQJOxbrwIBJlP3QPPHOzuFYi6HQxGOJAK7S1x9TKlFhurf_2LO9wBRED_UTLu_ta_G_YX6dDdIH7InBQ"
 }
