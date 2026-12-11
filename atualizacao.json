@@ -1,13 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.29",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.29.exe",
-  "sha256": "c830c8b5aa249518a485071ededa852183d0373e0cf67bd0384e2a989fa40318",
-  "tamanho": 80233314,
-  "notas": "Raides: criacao de grupo pela acao do grupo (party), com a da raide como reserva.",
-  "publicado": "2026-12-11T21:02:19+00:00",
-  "versao_minima": "1.0.29"
+  "versao": "1.0.30",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.30.exe",
+  "sha256": "d22373f0e2ec3705bf707d72f02fc4341c460106bcef9c875fa17f12a97a431c",
+  "tamanho": 80242273,
+  "notas": "Raides: criacao de grupo pela acao da raide (dungeon) novamente; atualizacao incremental por patch.",
+  "publicado": "2026-12-11T21:16:28+00:00",
+  "versao_minima": "1.0.30",
+  "patch": {
+   "de": "1.0.29",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.29-1.0.30.zip",
+   "sha256": "32147579a5dc28d86305b1e8796e142095e295ebd3dc86c5330182e301cdb7b2",
+   "tamanho": 2734167,
+   "apagar": []
+  }
  },
- "signature": "zo3iR1minQHfo7Na0jbLeH2ZfWhUjjmBDu_dARDIqRdizOkHJ21nDvymlFkEb6uIv9aa96RMokdFXwr559jGAQ"
+ "signature": "tkJASQ0em_zbVUs19pO9Blp4ijQbKGpifaMy-DcvPUqMV38W2NHYv20ulEuRZZEjLhhYlB4p8sOy2MSHi1aTBg"
 }
