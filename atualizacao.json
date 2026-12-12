@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.52",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.52.exe",
-  "sha256": "fd1b6bd16a3920921a0b079fd190ee8bc606ac213b37f7bd520a3feb66d5824e",
-  "tamanho": 80323907,
-  "notas": "Codex: filtro Tipo (Personagem padrao) para nao misturar Servidor/Reputacao no plano por estatistica.",
-  "publicado": "2026-12-12T17:20:55+00:00",
-  "versao_minima": "1.0.52",
+  "versao": "1.0.53",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.53.exe",
+  "sha256": "0a75fee431c82c8ddd385d8d4a9bce656f2d3ad7b03b81cf2354e4c117fc4373",
+  "tamanho": 80342075,
+  "notas": "Codex: pedras de artefato (504320003/502920005) agora aparecem na bolsa; artefato usa somente protecao e o log lista as pedras disponiveis.",
+  "publicado": "2026-12-12T17:51:38+00:00",
+  "versao_minima": "1.0.53",
   "patch": {
-   "de": "1.0.51",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.51-1.0.52.zip",
-   "sha256": "20d8d1e1f1a49857c18c1057e715d891c0bbba9b3a710f31656d3a43eeac4e70",
-   "tamanho": 2749602,
+   "de": "1.0.52",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.52-1.0.53.zip",
+   "sha256": "6cd67654362851203179e40fe99478419d85fe9e0a3a3ed433a11872fd212e97",
+   "tamanho": 2758448,
    "apagar": []
   }
  },
- "signature": "6893Ik9N3ZfqDSgznVB4jZTeyWHAYOD7cxbGkuWH_bu1xKBSONfuJVFkMgU9noO1oP9FKZ5e_r0TpFQxiSgBCw"
+ "signature": "b7_qxk43IuP-t_iL1VwRyE7_AN-sRcSHa-S5y9mcBa218EW5d61TQ7NIqfvfIQJeAjlmwxOUH51Vuw7LTGOdAQ"
 }
