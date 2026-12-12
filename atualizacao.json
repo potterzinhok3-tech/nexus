@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.60",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.60.exe",
-  "sha256": "7d8f1bff74545223f3754d2de38366218beff68a58e89e66537c950f683c3fc3",
-  "tamanho": 80344126,
-  "notas": "Seguranca de licencas: chave exige HWID, revogacao online e remocao das chaves portateis do Pages.",
-  "publicado": "2026-12-12T21:48:39+00:00",
-  "versao_minima": "1.0.60",
+  "versao": "1.0.61",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.61.exe",
+  "sha256": "87e85c6898f712d60ca9dd4bb9645d03fb03471827faa19cdcfa2e4a317d563b",
+  "tamanho": 80344458,
+  "notas": "Licenca online: suporte a API Cloudflare (ativacao por chave + revogacao) e painel publicando direto na API.",
+  "publicado": "2026-12-12T22:11:39+00:00",
+  "versao_minima": "1.0.61",
   "patch": {
-   "de": "1.0.59",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.59-1.0.60.zip",
-   "sha256": "6210a1c64701ae9018a7754f6e1d1cd25bb8b40f6c079e9eeff678e8eb5c1c9f",
-   "tamanho": 2758272,
+   "de": "1.0.60",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.60-1.0.61.zip",
+   "sha256": "9240da02602ba9494871bf2266b2dccc32fa9b936c8c3a8b996f2bc5f170a58e",
+   "tamanho": 2754884,
    "apagar": []
   }
  },
- "signature": "ssgkR7CTFGC3iUJeIWPP8_ztVFquh0WYW57qMRU6nt9tjAkb4GZjw9Qjd2DteaefeNS-fWCEGsTur_6-HsEFCA"
+ "signature": "de6AfxHb5f1iY3SgpbZWEgNtQeoaaRfypG8MlvEWiGE8RkOdDShYvuNQu86EVottSJHQraOvP0mI9n1tQ3tzBw"
 }
