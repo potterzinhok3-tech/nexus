@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.59",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.59.exe",
-  "sha256": "c62742b673d2d1f2272a00949f91b6873323e496dc0547cda6ee502b4274d7d0",
-  "tamanho": 80342106,
-  "notas": "Codex: fichas sem atributo direto herdam pelo nome (+8512 codex) e o lote filtra a classe do personagem; exemplo O Poder da Paciencia agora entra no plano.",
-  "publicado": "2026-12-12T21:15:14+00:00",
-  "versao_minima": "1.0.59",
+  "versao": "1.0.60",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.60.exe",
+  "sha256": "7d8f1bff74545223f3754d2de38366218beff68a58e89e66537c950f683c3fc3",
+  "tamanho": 80344126,
+  "notas": "Seguranca de licencas: chave exige HWID, revogacao online e remocao das chaves portateis do Pages.",
+  "publicado": "2026-12-12T21:48:39+00:00",
+  "versao_minima": "1.0.60",
   "patch": {
-   "de": "1.0.58",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.58-1.0.59.zip",
-   "sha256": "3ee5b68b7560dc98c2853d86b630926366f56f587ed2f3e51ba7c466e7d0b5bb",
-   "tamanho": 2753730,
+   "de": "1.0.59",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.59-1.0.60.zip",
+   "sha256": "6210a1c64701ae9018a7754f6e1d1cd25bb8b40f6c079e9eeff678e8eb5c1c9f",
+   "tamanho": 2758272,
    "apagar": []
   }
  },
- "signature": "_DWTaY3cuy8TEOC-HpWCtWv5oN1tRcT16tuxn5vKY4WDo7O76AVobn5heF4UIaTyJdRBAd2YM08lFQx0JiUFDA"
+ "signature": "ssgkR7CTFGC3iUJeIWPP8_ztVFquh0WYW57qMRU6nt9tjAkb4GZjw9Qjd2DteaefeNS-fWCEGsTur_6-HsEFCA"
 }
