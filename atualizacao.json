@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.51",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.51.exe",
-  "sha256": "4f792a9a3c53a5b721a4b80d0755d7d5a3dc79743723f2715e03d3c65c1c5f3b",
-  "tamanho": 80327626,
-  "notas": "Codex: catalogo ampliado (987 receitas) e craft T2+ forcado; o jogo valida os componentes. Template do jogo vale como ficha do item.",
-  "publicado": "2026-12-12T16:43:38+00:00",
-  "versao_minima": "1.0.51",
+  "versao": "1.0.52",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.52.exe",
+  "sha256": "fd1b6bd16a3920921a0b079fd190ee8bc606ac213b37f7bd520a3feb66d5824e",
+  "tamanho": 80323907,
+  "notas": "Codex: filtro Tipo (Personagem padrao) para nao misturar Servidor/Reputacao no plano por estatistica.",
+  "publicado": "2026-12-12T17:20:55+00:00",
+  "versao_minima": "1.0.52",
   "patch": {
-   "de": "1.0.50",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.50-1.0.51.zip",
-   "sha256": "1026f0ab8bb6e1e6d596ae874b5c72f383c3853490ea53c8caf7de3edb99dbdf",
-   "tamanho": 3467742,
+   "de": "1.0.51",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.51-1.0.52.zip",
+   "sha256": "20d8d1e1f1a49857c18c1057e715d891c0bbba9b3a710f31656d3a43eeac4e70",
+   "tamanho": 2749602,
    "apagar": []
   }
  },
- "signature": "J1qOvC0geD6UggbD9l9c5redDJkKDj4uE3VBR4s0ChPh103JNxJVBhXYcOIlOwzMYH8CMlnjoAzDmbG9IQtSDw"
+ "signature": "6893Ik9N3ZfqDSgznVB4jZTeyWHAYOD7cxbGkuWH_bu1xKBSONfuJVFkMgU9noO1oP9FKZ5e_r0TpFQxiSgBCw"
 }
