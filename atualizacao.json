@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.48",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.48.exe",
-  "sha256": "0f37978549b91b5c467ac2bec1cec3f010f1c683290d3d3501274795c3592600",
-  "tamanho": 80267237,
-  "notas": "Nova aba Aprimoramento: sobe item ate o alvo com pedra normal/segura, parada manual e nivel atualizado a cada tentativa.",
-  "publicado": "2026-12-12T14:36:16+00:00",
-  "versao_minima": "1.0.48",
+  "versao": "1.0.49",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.49.exe",
+  "sha256": "02fc98d7335ce89ae2629102394e5192f147e60a5142bcdba499790135c1c0a0",
+  "tamanho": 80263613,
+  "notas": "Aprimoramento: opcao Todos os iguais (mesmo item) sobe todas as copias livres ate o alvo, com tentativas por item.",
+  "publicado": "2026-12-12T14:49:57+00:00",
+  "versao_minima": "1.0.49",
   "patch": {
-   "de": "1.0.47",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.47-1.0.48.zip",
-   "sha256": "e97507f743b9e4088a30823dda9b5d0d67b407ccd58c574eda2c39cf35a8613a",
-   "tamanho": 2748393,
+   "de": "1.0.48",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.48-1.0.49.zip",
+   "sha256": "a03a4bad1cee718133510a0e77e12f5d8ebf7ea1dc0de30a1512d172788b60c3",
+   "tamanho": 2750814,
    "apagar": []
   }
  },
- "signature": "OMHX9DGK3DjeEqhWmN1gHuN6HJvZZzkPvGB43fNFYEQEV0TUJwdL90us5VQkfjErvr_---EYiDG-fc0PurYuCw"
+ "signature": "6ioFiY7KxZq1fLrCMR9m_FyS4FC_0mqeN2JDcgfBD4IZLdeIBoFzuM9MqepmDMRZWDU4bse_6QZRsjAfShxRCw"
 }
