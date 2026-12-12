@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.43",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.43.exe",
-  "sha256": "c7a6aaaf81481700e06a2712d8914ee7aa1e44a88d487682a6ea123832ceb61d",
-  "tamanho": 80240092,
-  "notas": "Codex: relatorio de materiais mostra a receita em que cada material faltante e usado.",
-  "publicado": "2026-12-12T01:21:48+00:00",
-  "versao_minima": "1.0.43",
+  "versao": "1.0.44",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.44.exe",
+  "sha256": "9aef87619cb74660cb48e30075e7fecb5809f266209504e95fdfee5a17521957",
+  "tamanho": 80241055,
+  "notas": "Codex: diagnostico mostra copias vistas (livre/equipado/travado) e saldo de cada material antes de pular a fabricacao.",
+  "publicado": "2026-12-12T01:54:27+00:00",
+  "versao_minima": "1.0.44",
   "patch": {
-   "de": "1.0.42",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.42-1.0.43.zip",
-   "sha256": "c12c34d09c4317277d32ea3816e0287c97a1f59fa3f756772f433595062b0f32",
-   "tamanho": 2729792,
+   "de": "1.0.43",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.43-1.0.44.zip",
+   "sha256": "3f942e8b6cf911632d8561bbad2b017ccdd23dd4edf9989805649460a95736fb",
+   "tamanho": 2732359,
    "apagar": []
   }
  },
- "signature": "caBeTnJ7hFg0VhDbDYTpL-x7_3ye-0u7heVakAHazeU7zBpkmlJ6CocTALURUdj1jbWcBgHDDIuHGY92wN6wAg"
+ "signature": "GBtjf_JJAhetawS3Qv6tZMYFXOpfCMFyRwjkHLKTLxiP7OxXt-PnlD-8t0kMoWaK4YziJI0ut2aMQZS3xXuYDw"
 }
