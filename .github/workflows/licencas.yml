@@ -16,6 +16,8 @@ on:
   push:
     paths:
       - "licencas.csv"
+      - "tools/assinar-planilha.py"
+      - ".github/workflows/licencas.yml"
   repository_dispatch:
     types: [licencas]
 
@@ -72,6 +74,7 @@ jobs:
         run: |
           echo "fonte: ${SHEET_CSV_URL:-licencas.csv}"
           python tools/assinar-planilha.py --csv "${SHEET_CSV_URL:-licencas.csv}" --out site
+          rm -f site/licencas/index.json
 
       - name: Publicar no Pages
         uses: peaceiris/actions-gh-pages@v4

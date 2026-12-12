@@ -142,18 +142,31 @@ def main(argv: list[str] | None = None) -> int:
     hoje = datetime.now(timezone.utc).replace(microsecond=0)
     indice = []
     ignoradas = []
+    revogadas_chaves = []
+    revogadas_hwids = []
     for linha in linhas:
         hwid = "".join(linha.get("hwid", "").split()).upper()
         chave = normalizar_chave(linha.get("chave", ""))
+        rotulo = linha.get("cliente") or chave or hwid or "?"
         if linha.get("chave") and not chave:
-            ignoradas.append((linha.get("cliente") or "?", "chave inválida"))
+            ignoradas.append((rotulo, "chave inválida"))
             continue
         if not hwid and not chave:
-            ignoradas.append((linha.get("cliente") or "?", "sem HWID nem chave"))
+            ignoradas.append((rotulo, "sem HWID nem chave"))
             continue
-        rotulo = linha.get("cliente") or chave or hwid
         if normalizar(linha.get("revogada", "")) in REVOGADA:
             ignoradas.append((rotulo, "revogada"))
+            if chave:
+                revogadas_chaves.append(chave)
+            if hwid:
+                revogadas_hwids.append(hwid)
+            continue
+        # Licença por chave só é publicada presa a uma máquina. Sem HWID, a
+        # chave antiga entra na lista de revogadas (o .lic portátil deixa de
+        # ser aceito pelo aplicativo).
+        if chave and not hwid:
+            ignoradas.append((rotulo, "chave sem HWID — vincule a uma máquina"))
+            revogadas_chaves.append(chave)
             continue
         expira = None
         if linha.get("expira"):
@@ -186,9 +199,17 @@ def main(argv: list[str] | None = None) -> int:
                        "plano": linha.get("plano", ""),
                        "expira": expira.isoformat() if expira else ""})
 
-    (destino / "index.json").write_text(
-        json.dumps({"atualizado": hoje.isoformat(), "licencas": indice},
+    # Lista pública de revogadas (o app consulta e recusa estas chaves/HWIDs).
+    (destino / "revogadas.json").write_text(
+        json.dumps({"atualizado": hoje.isoformat(),
+                    "chaves": sorted(set(revogadas_chaves)),
+                    "hwids": sorted(set(revogadas_hwids))},
                    ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    # O índice antigo expunha chaves/HWIDs; não é mais publicado.
+    try:
+        (destino / "index.json").unlink()
+    except OSError:
+        pass
     # página inicial simples (Pages exige index.html)
     (Path(args.out) / "index.html").write_text(
         "<!doctype html><meta charset='utf-8'><title>Nexus MIR4 — licenças</title>"
