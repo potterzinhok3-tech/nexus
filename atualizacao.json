@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.46",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.46.exe",
-  "sha256": "c2de8b9f4472f054dee57554c96f91332d4f0f4c63bda447c2e309772186aae0",
-  "tamanho": 80250984,
-  "notas": "Codex: aprimoramento tenta ate chegar ao alvo (16+ tentativas), nao troca de copia e refabrica se o item quebrar.",
-  "publicado": "2026-12-12T02:16:11+00:00",
-  "versao_minima": "1.0.46",
+  "versao": "1.0.47",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.47.exe",
+  "sha256": "adea7bf98a9d70fcf35b235a7d7e03e41b8892f49d511385ad485d07d205f4b0",
+  "tamanho": 80248982,
+  "notas": "Codex: inventario mantem as pedras apos registrar (proximo aprimoramento nao e pulado por engano).",
+  "publicado": "2026-12-12T02:31:43+00:00",
+  "versao_minima": "1.0.47",
   "patch": {
-   "de": "1.0.45",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.45-1.0.46.zip",
-   "sha256": "468eb66e51b56e4436dea64280b2d318c3713d137e00cc7b6fc6ac331a0a57a7",
-   "tamanho": 2730540,
+   "de": "1.0.46",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.46-1.0.47.zip",
+   "sha256": "4d7e12baf68d94bd74bc9c4dc4f791765213fba926c856bedb60db4901bdcb14",
+   "tamanho": 2737706,
    "apagar": []
   }
  },
- "signature": "zHOlyulR7rqLOa7yOjHjMGGcEojJnRPwe4IvFSKSekEDOjymzJTvC_sl1-9xyns5ChbaLy7e5mfEjTCRgN6nBw"
+ "signature": "45Bp5b32rASjyBFckcUIjhhyr69pNhLP1CSmvbqSloAXvz7OsbIPHv52qvIVAb5jufHtmqyvAdF_NaFyFp1SAw"
 }
