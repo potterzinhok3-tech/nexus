@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.40",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.40.exe",
-  "sha256": "d7ccb5e62333d1341b9cdbb8a15e5bdbb1adc8790d59be75ee9991163d2e489e",
-  "tamanho": 80242840,
-  "notas": "Launcher reconhece o build novo (spirit-19f1281a): indice por janela e personagens diferentes.",
-  "publicado": "2026-12-12T00:04:17+00:00",
-  "versao_minima": "1.0.40",
+  "versao": "1.0.41",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.41.exe",
+  "sha256": "bf25aa725df31eb2bd74dad62aa64abe8d328d74f726436500709cc052527ed7",
+  "tamanho": 80249466,
+  "notas": "Launcher reconhece o cliente por tamanho e bytes dos patches: corrige o mesmo personagem nas 3 janelas apos update do jogo.",
+  "publicado": "2026-12-12T00:19:19+00:00",
+  "versao_minima": "1.0.41",
   "patch": {
-   "de": "1.0.39",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.39-1.0.40.zip",
-   "sha256": "e2abc4a85871d8ac45feb8ec676df8ed822d966a3202d4ba9f83cb4a3faeab18",
-   "tamanho": 2733307,
+   "de": "1.0.40",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.40-1.0.41.zip",
+   "sha256": "3595bfbba5c6553e4b9134ddb0c8f985937de8f98e00e0ae98f228c57138f0dd",
+   "tamanho": 2732567,
    "apagar": []
   }
  },
- "signature": "hvgCztb2dWyQ7q1yoDoB9N-S7c1nrG4K3HV6viYrX9CdChV6iOoqaMvh45ZlMEgCYh92MmCdocgNxp7UxqTtBw"
+ "signature": "SWSNTNfZnh1bU8QIH3GCjjDRt3YfJkk_HlkGoEYzamtxrNLRkWmK0ZRNWfHh78XV6r5ZGoRpCxKnbYWkcBV9Cg"
 }
