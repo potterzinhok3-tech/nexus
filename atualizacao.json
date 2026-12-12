@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.39",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.39.exe",
-  "sha256": "a88fa1d40ec986d96d31d540f24c094f92faf52201800d4f44a5d3145f56ff84",
-  "tamanho": 80244864,
-  "notas": "Codex: relatorio de materiais faltantes (nome, tem/falta, slots).",
-  "publicado": "2026-12-11T23:47:02+00:00",
-  "versao_minima": "1.0.39",
+  "versao": "1.0.40",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.40.exe",
+  "sha256": "d7ccb5e62333d1341b9cdbb8a15e5bdbb1adc8790d59be75ee9991163d2e489e",
+  "tamanho": 80242840,
+  "notas": "Launcher reconhece o build novo (spirit-19f1281a): indice por janela e personagens diferentes.",
+  "publicado": "2026-12-12T00:04:17+00:00",
+  "versao_minima": "1.0.40",
   "patch": {
-   "de": "1.0.38",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.38-1.0.39.zip",
-   "sha256": "138ce57df26c8c18ed042ae1c84d33044cccf03755442cf0f2079db41896c50e",
-   "tamanho": 2729863,
+   "de": "1.0.39",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.39-1.0.40.zip",
+   "sha256": "e2abc4a85871d8ac45feb8ec676df8ed822d966a3202d4ba9f83cb4a3faeab18",
+   "tamanho": 2733307,
    "apagar": []
   }
  },
- "signature": "rufYtbtLFQW4jB2zra1GUcLi0pty0L4JzCAxYg_6rrBFVRwkRjhQEDIS8zWEKcAYMxak3jo8AVYg44kLruHCBg"
+ "signature": "hvgCztb2dWyQ7q1yoDoB9N-S7c1nrG4K3HV6viYrX9CdChV6iOoqaMvh45ZlMEgCYh92MmCdocgNxp7UxqTtBw"
 }
