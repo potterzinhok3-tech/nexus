@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.47",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.47.exe",
-  "sha256": "adea7bf98a9d70fcf35b235a7d7e03e41b8892f49d511385ad485d07d205f4b0",
-  "tamanho": 80248982,
-  "notas": "Codex: inventario mantem as pedras apos registrar (proximo aprimoramento nao e pulado por engano).",
-  "publicado": "2026-12-12T02:31:43+00:00",
-  "versao_minima": "1.0.47",
+  "versao": "1.0.48",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.48.exe",
+  "sha256": "0f37978549b91b5c467ac2bec1cec3f010f1c683290d3d3501274795c3592600",
+  "tamanho": 80267237,
+  "notas": "Nova aba Aprimoramento: sobe item ate o alvo com pedra normal/segura, parada manual e nivel atualizado a cada tentativa.",
+  "publicado": "2026-12-12T14:36:16+00:00",
+  "versao_minima": "1.0.48",
   "patch": {
-   "de": "1.0.46",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.46-1.0.47.zip",
-   "sha256": "4d7e12baf68d94bd74bc9c4dc4f791765213fba926c856bedb60db4901bdcb14",
-   "tamanho": 2737706,
+   "de": "1.0.47",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.47-1.0.48.zip",
+   "sha256": "e97507f743b9e4088a30823dda9b5d0d67b407ccd58c574eda2c39cf35a8613a",
+   "tamanho": 2748393,
    "apagar": []
   }
  },
- "signature": "45Bp5b32rASjyBFckcUIjhhyr69pNhLP1CSmvbqSloAXvz7OsbIPHv52qvIVAb5jufHtmqyvAdF_NaFyFp1SAw"
+ "signature": "OMHX9DGK3DjeEqhWmN1gHuN6HJvZZzkPvGB43fNFYEQEV0TUJwdL90us5VQkfjErvr_---EYiDG-fc0PurYuCw"
 }
