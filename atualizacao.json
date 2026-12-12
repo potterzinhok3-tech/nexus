@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.56",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.56.exe",
-  "sha256": "1dffc6a74a9c46a5bfd9006c6851e5b0adab6198c4aa92d8ff9cc5ef8409bddf",
-  "tamanho": 80337666,
-  "notas": "Codex: leitura de inventario tolerante entre builds (v3/1.1.2) usa o template do jogo se o catalogo divergir.",
-  "publicado": "2026-12-12T19:08:32+00:00",
-  "versao_minima": "1.0.56",
+  "versao": "1.0.57",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.57.exe",
+  "sha256": "3cf85e120ac6661e0da25c5bfc172760d1d237e7a7364cd2c71d90e1acab3e7c",
+  "tamanho": 80337540,
+  "notas": "Codex: catalogo v3.1 (1121 receitas, +52 acessorios).",
+  "publicado": "2026-12-12T20:17:39+00:00",
+  "versao_minima": "1.0.57",
   "patch": {
-   "de": "1.0.55",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.55-1.0.56.zip",
-   "sha256": "9d04b1a949c4d81929f5e5ca8360e69d1e4efc158074e084a2b93c304e3a227d",
-   "tamanho": 2761325,
+   "de": "1.0.56",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.56-1.0.57.zip",
+   "sha256": "8717467173ee4d8a4142cbacb77921a0c3d6cb271486217f91e4fd389699ebe2",
+   "tamanho": 2862460,
    "apagar": []
   }
  },
- "signature": "QaBye8MztEWcmvQ5xihOQpOEK-0KajWgNYjQF5XoXXgTnDemCHEVpBzKCOsyJaAadL9Togmal0ygS7g1rwpVDg"
+ "signature": "Y-wr4JxivtKTYKvvDYXP_4zk6pr1KvGlfvhpZ_FPfik6wHWdKx6D3PuxnGvLj9uVZ7k-KGYgpAHpbLkh-qb7DQ"
 }
