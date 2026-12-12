@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.44",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.44.exe",
-  "sha256": "9aef87619cb74660cb48e30075e7fecb5809f266209504e95fdfee5a17521957",
-  "tamanho": 80241055,
-  "notas": "Codex: diagnostico mostra copias vistas (livre/equipado/travado) e saldo de cada material antes de pular a fabricacao.",
-  "publicado": "2026-12-12T01:54:27+00:00",
-  "versao_minima": "1.0.44",
+  "versao": "1.0.45",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.45.exe",
+  "sha256": "2badaafcf602ae3b63511b7e2fcfdcb7af6ab69fd3c0e4da281dde603a085cd7",
+  "tamanho": 80250871,
+  "notas": "Codex: fabricacao reconhece o item criado pelo UID novo e segue para aprimorar/registrar mesmo sem a lista de UIDs na resposta.",
+  "publicado": "2026-12-12T02:05:17+00:00",
+  "versao_minima": "1.0.45",
   "patch": {
-   "de": "1.0.43",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.43-1.0.44.zip",
-   "sha256": "3f942e8b6cf911632d8561bbad2b017ccdd23dd4edf9989805649460a95736fb",
-   "tamanho": 2732359,
+   "de": "1.0.44",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.44-1.0.45.zip",
+   "sha256": "1c2bd429e5d9c22b711719279444532491e8cb9bd8fd85fa675cc1289b2d7611",
+   "tamanho": 2735546,
    "apagar": []
   }
  },
- "signature": "GBtjf_JJAhetawS3Qv6tZMYFXOpfCMFyRwjkHLKTLxiP7OxXt-PnlD-8t0kMoWaK4YziJI0ut2aMQZS3xXuYDw"
+ "signature": "XAoVE7O-avP624SwIP60MftVfuwzTtV2OKohmDIYc5fJwreAAJuodFqqcYDXGCNUNyJ2ojpmo1ojeGSIvVRuCQ"
 }
