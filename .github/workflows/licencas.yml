@@ -13,11 +13,6 @@ name: licencas
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - "licencas.csv"
-      - "tools/assinar-planilha.py"
-      - ".github/workflows/licencas.yml"
   repository_dispatch:
     types: [licencas]
 
