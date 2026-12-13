@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.68",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.68.exe",
-  "sha256": "834b37aadb68b165fc8e1221a63e8a4e19c8eda4ad94508d92f9bbcea16f7b32",
-  "tamanho": 80337673,
-  "notas": "Invocoes: LOG limpo (sem summon-debug), mantendo a confirmacao por resposta/recibo consistente.",
-  "publicado": "2026-12-13T15:16:06+00:00",
-  "versao_minima": "1.0.68",
+  "versao": "1.0.69",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.69.exe",
+  "sha256": "f8cd009966101b3436d9e3b5063d07da0ee07c622ae909327e311ab58d5316cc",
+  "tamanho": 80348763,
+  "notas": "Licenca: revogacao persiste ao reabrir (offline mantem bloqueio), reconsulta a cada 30 min e mostra diagnostico na aba Licenca/LOG.",
+  "publicado": "2026-12-13T15:35:21+00:00",
+  "versao_minima": "1.0.69",
   "patch": {
-   "de": "1.0.67",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.67-1.0.68.zip",
-   "sha256": "24ba1cfb25278190aec31cbaf47f4fb89ace3a12b8568bf4365e4a6ed635d133",
-   "tamanho": 2768935,
+   "de": "1.0.68",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.68-1.0.69.zip",
+   "sha256": "c617e0b3552998619bb72ae801f9ed3c13077b3028622c9f7a9c2f1708b3c420",
+   "tamanho": 2763523,
    "apagar": []
   }
  },
- "signature": "x3Sdti4PoM8-LxMyoUy1a39kNam0Fg1nnNubfXRCJJvPO6VoUWoNUbJ_dMYMBKkhKHt4LfRhgKEflDXkZPe-Cg"
+ "signature": "iw0O928TJ7Ewtmo-tBBxWi576Z761gyHzvvgZTTDraluqJNCOO__HWZT1wSTfARehvbZ8U_r23XvtSI7Lj-zDw"
 }
