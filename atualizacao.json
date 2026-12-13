@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.74",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.74.exe",
-  "sha256": "c11fdfec81572b2feb37459a5b9437ff8daf32b308f6d70637577fe6ae02305d",
-  "tamanho": 80357416,
-  "notas": "Codex: a escada de fabricacao nao repete mais o mesmo componente. O saldo e atualizado apos cada craft e itens sem material base sao pulados na hora, liberando a fila.",
-  "publicado": "2026-12-13T17:36:34+00:00",
+  "versao": "1.0.75",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.75.exe",
+  "sha256": "25e7c2c4499aba5547d5cfd3c2c846df4306b6e16aec504064b8e97aed9bd728",
+  "tamanho": 80366862,
+  "notas": "Codex: receitas de equipamento completas (85 liberadas com componentes fixos) e as 53 que exigem fundir equipamentos agora aparecem com o motivo real.",
+  "publicado": "2026-12-13T18:59:33+00:00",
   "patch": {
-   "de": "1.0.73",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.73-1.0.74.zip",
-   "sha256": "d2ef16a2cacb2563c52a4e44d8566e123b72c4b47ee566a6a231cd9307135b8c",
-   "tamanho": 2770371,
+   "de": "1.0.74",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.74-1.0.75.zip",
+   "sha256": "5a60b564f086a6cc03eaab2058ad1a00f3a6cfb00ba9af758dbb4e6dce05b371",
+   "tamanho": 2887384,
    "apagar": []
   }
  },
- "signature": "lNro9KqkSLhL8-Q_WyP7i8Lpp6vtohnycl_Grpl_8vxlQiaRsOQh0aND39yFXz_VDFE2IH-rhihGwH6PJzbOCQ"
+ "signature": "A4ye2amt48e7aCdIOgYLCMm5gJcD0ediYDd1qoTyQpSWu5PBTArR_1gkWA0W6krnhJZ1hiceGGIHhw1GX59vDw"
 }
