@@ -161,12 +161,11 @@ def main(argv: list[str] | None = None) -> int:
             if hwid:
                 revogadas_hwids.append(hwid)
             continue
-        # Licença por chave só é publicada presa a uma máquina. Sem HWID, a
-        # chave antiga entra na lista de revogadas (o .lic portátil deixa de
-        # ser aceito pelo aplicativo).
+        # Chave sem HWID: fica só na API (o Worker vincula no primeiro uso).
+        # Não entra em revogadas; as antigas portáveis já estão marcadas
+        # explicitamente como revogadas na planilha.
         if chave and not hwid:
-            ignoradas.append((rotulo, "chave sem HWID — vincule a uma máquina"))
-            revogadas_chaves.append(chave)
+            ignoradas.append((rotulo, "chave sem HWID (vínculo pela API)"))
             continue
         expira = None
         if linha.get("expira"):
