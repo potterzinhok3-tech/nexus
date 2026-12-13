@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.71",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.71.exe",
-  "sha256": "73ce97963523b82a1ed7ab68279a386f343b64a4feadb5bc3bb7149aee37eaaf",
-  "tamanho": 80353938,
-  "notas": "Codex: fabrica materiais intermediarios (ex.: 902000902) quando o material comum tem receita; libera receitas raras/epicas bloqueadas por falta de material.",
-  "publicado": "2026-12-13T16:18:18+00:00",
-  "versao_minima": "1.0.71",
+  "versao": "1.0.72",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.72.exe",
+  "sha256": "f9f1f4bbf1bf6b93184a96bf406a90a2ae07dcc0a0949d1badc2e827994550da",
+  "tamanho": 80357056,
+  "notas": "Codex: log de cada fabricacao (consultar/enviar), timeout do motor 150s para esperar o recibo e erros internos nao travam mais a automacao.",
+  "publicado": "2026-12-13T16:41:43+00:00",
+  "versao_minima": "1.0.72",
   "patch": {
-   "de": "1.0.70",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.70-1.0.71.zip",
-   "sha256": "b712bb9fa85735d31768906d18e236b4ef7d497e6775ac25e0f5ef18a5ba5b8e",
-   "tamanho": 2768306,
+   "de": "1.0.71",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.71-1.0.72.zip",
+   "sha256": "15e4e106fa41f331bfde05091937f09bb0376d10a12de40ad4158e7b82061743",
+   "tamanho": 2769035,
    "apagar": []
   }
  },
- "signature": "x3A56TjL-u8YmCkY_tSHiMNEXTJ_zn9t9TF9Lx2_k__kkWhdm4hnVCHhSUH2fPIWkYKF5YxbkUA0SwYzG1_gDA"
+ "signature": "gVqmezZg4nhRq4X9FLaNgpSK20YoI2FWZsp1USHtaKp_W8a_yvD7ekSZsu9HR_AwJlxGTk5MMULahk8s5l4nCA"
 }
