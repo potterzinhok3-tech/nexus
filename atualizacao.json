@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.64",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.64.exe",
-  "sha256": "b18f1a2e4b5049a423c6e29183a74064ede935676d5cc10a086d86a133910202",
-  "tamanho": 80340402,
-  "notas": "Invocoes: reconexao compara so o personagem (nao aborta por contexto); licenca: revogacao conferida sempre ao abrir.",
-  "publicado": "2026-12-13T05:12:57+00:00",
-  "versao_minima": "1.0.64",
+  "versao": "1.0.65",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.65.exe",
+  "sha256": "0291eb1d7f7edf90fd3f48ae3fa0cf61f9096666511b71dde960684547f225cf",
+  "tamanho": 80346178,
+  "notas": "Invocoes: Tesouro de Espirito confirma pelo bilhete consumido (sem itens na resposta); timeout 25s e debug no LOG.",
+  "publicado": "2026-12-13T05:29:09+00:00",
+  "versao_minima": "1.0.65",
   "patch": {
-   "de": "1.0.63",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.63-1.0.64.zip",
-   "sha256": "b04bc6c2e04a6e335ab97789a5e3d74c5b9524cfccb061f3c0e71a7dd397103b",
-   "tamanho": 2759093,
+   "de": "1.0.64",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.64-1.0.65.zip",
+   "sha256": "eb130c51159e00f2d20fc5aca0047ca02484b8dd0e019d49d7622096132200fa",
+   "tamanho": 2769688,
    "apagar": []
   }
  },
- "signature": "QN7_KTl5kE_cPCWMG3EXOBV7QUFyoK1h7PD9ks9UF_7VsMC6GwgLehJu19sc6bNeUHsITF2YuwpSBOdflwD1BA"
+ "signature": "gTAPIOUMjhra_9cFGr0_di95GwWzfbvzuEQ9WSA7ZgC1Zr2wFVNWkOPGfsFGjtzWLrUr7Tz3YENBEvpvDIqXCA"
 }
