@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.70",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.70.exe",
-  "sha256": "9f46948c3885a98d0afea0c0225bc2ab9487f44506db4631626b3444a8752c2c",
-  "tamanho": 80356285,
-  "notas": "Codex: escada T1-T4 na fabricacao (componentes por use_id), demanda por slot, craft reset/retry e 90s de recibo; aprimoramento com retentativa e release corrigido.",
-  "publicado": "2026-12-13T15:58:46+00:00",
-  "versao_minima": "1.0.70",
+  "versao": "1.0.71",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.71.exe",
+  "sha256": "73ce97963523b82a1ed7ab68279a386f343b64a4feadb5bc3bb7149aee37eaaf",
+  "tamanho": 80353938,
+  "notas": "Codex: fabrica materiais intermediarios (ex.: 902000902) quando o material comum tem receita; libera receitas raras/epicas bloqueadas por falta de material.",
+  "publicado": "2026-12-13T16:18:18+00:00",
+  "versao_minima": "1.0.71",
   "patch": {
-   "de": "1.0.69",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.69-1.0.70.zip",
-   "sha256": "bc70b6ca2819e70a52319a782fdf91c2aba4da77465b2b7c698421024e4b4ed7",
-   "tamanho": 2778354,
+   "de": "1.0.70",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.70-1.0.71.zip",
+   "sha256": "b712bb9fa85735d31768906d18e236b4ef7d497e6775ac25e0f5ef18a5ba5b8e",
+   "tamanho": 2768306,
    "apagar": []
   }
  },
- "signature": "4Q9HDlM4wpjhRISTK49Tb2GEPLNQjiodFC4ysdF-8GVO4ipgERy-MPj2WGCOrbsIaTTspnfQyBnLJYCq5_aqBw"
+ "signature": "x3A56TjL-u8YmCkY_tSHiMNEXTJ_zn9t9TF9Lx2_k__kkWhdm4hnVCHhSUH2fPIWkYKF5YxbkUA0SwYzG1_gDA"
 }
