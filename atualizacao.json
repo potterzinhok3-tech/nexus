@@ -1,20 +1,20 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.72",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.72.exe",
-  "sha256": "f9f1f4bbf1bf6b93184a96bf406a90a2ae07dcc0a0949d1badc2e827994550da",
-  "tamanho": 80357056,
-  "notas": "Codex: log de cada fabricacao (consultar/enviar), timeout do motor 150s para esperar o recibo e erros internos nao travam mais a automacao.",
-  "publicado": "2026-12-13T16:41:43+00:00",
-  "versao_minima": "1.0.72",
+  "versao": "1.0.73",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.73.exe",
+  "sha256": "af2955485959351b418cd30707a134f5162074f68a59c4e4645d15590492bbb4",
+  "tamanho": 80353421,
+  "notas": "Codex: corrige NameError (auto) que impedia a fabricacao e repetia erro interno; agora envia o craft de verdade.",
+  "publicado": "2026-12-13T16:58:10+00:00",
+  "versao_minima": "1.0.73",
   "patch": {
-   "de": "1.0.71",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.71-1.0.72.zip",
-   "sha256": "15e4e106fa41f331bfde05091937f09bb0376d10a12de40ad4158e7b82061743",
-   "tamanho": 2769035,
+   "de": "1.0.72",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.72-1.0.73.zip",
+   "sha256": "0e7139e46a2dd278a7c709fa92cf8dd36c4366158e1a08d2e18dd5e214e2d438",
+   "tamanho": 2770030,
    "apagar": []
   }
  },
- "signature": "gVqmezZg4nhRq4X9FLaNgpSK20YoI2FWZsp1USHtaKp_W8a_yvD7ekSZsu9HR_AwJlxGTk5MMULahk8s5l4nCA"
+ "signature": "ABYWXt4JVABPF5Ap3IuGyBWyVPjtIsoD1grQcNrQ62pvVclw0QOiHeygYidduuuAHfopxLqEvrf1dVZYz-jhAA"
 }
