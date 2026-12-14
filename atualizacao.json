@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.83",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.83.exe",
-  "sha256": "02d02e7bcf6c85cd56904d9a1f1ffb02166637bd6f8e2e84672ff19e68405130",
-  "tamanho": 80416431,
-  "notas": "Transe: Pedra Magica agora e o mainType 8 (Pedra Magica de Vigor/Espectromite etc.); mainType 13 (livros/materiais) sai da lista.",
-  "publicado": "2026-12-14T20:43:26+00:00",
+  "versao": "1.0.84",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.84.exe",
+  "sha256": "afd76bc969b0fa6f857e8c49cdae3f48cfe380e8f0ee2da65f11590569330f87",
+  "tamanho": 80409205,
+  "notas": "Transe por nivel: coluna Nivel, Aprimorar ate +N (1-7), Aprimorar selecionados/todos, para no alvo ou se quebrar.",
+  "publicado": "2026-12-14T20:58:06+00:00",
   "patch": {
-   "de": "1.0.82",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.82-1.0.83.zip",
-   "sha256": "298aaa08021ee0a115a6959ed57fc3d96a999e8f0cf84019dadee91fa1e21226",
-   "tamanho": 2834644,
+   "de": "1.0.83",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.83-1.0.84.zip",
+   "sha256": "97754c28495d77a6ea6feccbefb3fc1783c17eeb76be7010258039404588102c",
+   "tamanho": 2814483,
    "apagar": []
   }
  },
- "signature": "hQROtqTo8hwMCERrxhqe4Kt4yykBsG9ob8NlWj2aJr-13XVOCASK7qQW0X1pNO6evaYX2duawxROm-ZWWaWoAQ"
+ "signature": "_JFyCoin7XZfIXrkbq6EtlJz1eRZfrNCXDByUMrIl1fii-VCE4Z_o_XImNCegLGGP1q8BCDth1pPg2841H_QAQ"
 }
