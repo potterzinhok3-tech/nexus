@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.77",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.77.exe",
-  "sha256": "a4c0972f6dab6382bc66e5df8a4a9652163db37ac471e4480482bd331af48508",
-  "tamanho": 80382482,
-  "notas": "Codex: pedra mistica + obscura, niveis de quebra 7/4/1, artefato com pedra do dragao e favoritos do jogo na lista.",
-  "publicado": "2026-12-14T11:25:51+00:00",
+  "versao": "1.0.78",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.78.exe",
+  "sha256": "06f53f0a84517327c411c89cd1c6dfb771bd4fb31b4c00bd09f280c721424ca2",
+  "tamanho": 80414985,
+  "notas": "Nova aba Transe: aprimora Tesouros de Espirito e Pedras Magicas com a Pedra de Aprimoramento Especial, mostrando o risco por passo.",
+  "publicado": "2026-12-14T20:14:23+00:00",
   "patch": {
-   "de": "1.0.76",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.76-1.0.77.zip",
-   "sha256": "2b59c7266982bb2c8e4db0682897844f68a1741ba5f2e3af4d6256874ce0cf52",
-   "tamanho": 2978317,
+   "de": "1.0.77",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.77-1.0.78.zip",
+   "sha256": "e3292dadd4ecee29301fa5763ec7403ac3ed6a67161a75e246c72595749d889e",
+   "tamanho": 2835905,
    "apagar": []
   }
  },
- "signature": "Z_raXt1bl6jS0yJr6gshFNPcDeRW2mxTLPmNfKJIDtE7Vy3FCTO2f6YsTW5ShVetioDc4fKnoiyYoq0zO5RoBg"
+ "signature": "J53Syb5ARW2dlKDBmFwDn13icmWIhGqiZGPsPpFq3r_pUvQzRVxdJVA_i-vv92nX4D_mDQ_YiY6dj6FSUyTrAA"
 }
