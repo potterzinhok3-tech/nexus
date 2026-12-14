@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.78",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.78.exe",
-  "sha256": "06f53f0a84517327c411c89cd1c6dfb771bd4fb31b4c00bd09f280c721424ca2",
-  "tamanho": 80414985,
-  "notas": "Nova aba Transe: aprimora Tesouros de Espirito e Pedras Magicas com a Pedra de Aprimoramento Especial, mostrando o risco por passo.",
-  "publicado": "2026-12-14T20:14:23+00:00",
+  "versao": "1.0.79",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.79.exe",
+  "sha256": "c3eea022ea34d76ad1d6739ea2872ef9e7cade798e5bf2a15de35a56c3b36fb4",
+  "tamanho": 80409433,
+  "notas": "Transe: corrige Validar personagem (nao abre sessao persistente) e ja le a bolsa.",
+  "publicado": "2026-12-14T20:19:23+00:00",
   "patch": {
-   "de": "1.0.77",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.77-1.0.78.zip",
-   "sha256": "e3292dadd4ecee29301fa5763ec7403ac3ed6a67161a75e246c72595749d889e",
-   "tamanho": 2835905,
+   "de": "1.0.78",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.78-1.0.79.zip",
+   "sha256": "89c2751c3a9760ceffb823bec3a241017b799ccb7ad9d0424f32e32290ef4694",
+   "tamanho": 2805878,
    "apagar": []
   }
  },
- "signature": "J53Syb5ARW2dlKDBmFwDn13icmWIhGqiZGPsPpFq3r_pUvQzRVxdJVA_i-vv92nX4D_mDQ_YiY6dj6FSUyTrAA"
+ "signature": "ifXXh9wvZyj_6-xZfEN0Y_0a1LKAK2s3BSszqvgebonrx1_UcPMDKEBZq5qPUwGtRml_9js-SDgzHIzZrbnJDA"
 }
