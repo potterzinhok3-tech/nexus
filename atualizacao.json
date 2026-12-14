@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.80",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.80.exe",
-  "sha256": "6946f9b9ea871378cde227127c99e5cc7438d64be0386c70ced37324e74d9412",
-  "tamanho": 80409706,
-  "notas": "Transe: filtro para mostrar so Tesouros, so Pedras Magicas ou todos.",
-  "publicado": "2026-12-14T20:27:20+00:00",
+  "versao": "1.0.82",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.82.exe",
+  "sha256": "9a4200065cc6bd14415caa19312a8d26095f4a4eb6d3d48f8afd7c1eebea8bd0",
+  "tamanho": 80412388,
+  "notas": "Transe: lista so Tesouros de Espirito reais (com TranceGroup) e volta a mostrar as Pedras Magicas (mainType 13).",
+  "publicado": "2026-12-14T20:33:56+00:00",
   "patch": {
-   "de": "1.0.79",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.79-1.0.80.zip",
-   "sha256": "ac57be0de5b54de12983ab139f617ae08b292ac92ca90a23a631a480abf98779",
-   "tamanho": 2806686,
+   "de": "1.0.80",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.80-1.0.82.zip",
+   "sha256": "87532ef088b649ff4cdc59e0c777119d80a62bafe131c2aed9b55872c22474e1",
+   "tamanho": 2811231,
    "apagar": []
   }
  },
- "signature": "2NFkj-RuxlNtofiIrEOQARhHgjm8RgzSqVA4NTSvva-gfwRlJYZHHt8FhhRdGEhApe-EKi_Yt6SCEcmIS-AGAw"
+ "signature": "qC2D8YfJYObUQu8brNGb0A6j5dHBjW3y7D7FJsyuShmD7_csBoFyoVHlI6fcZalf0t_mMqDU1nBxxxml7J7sCw"
 }
