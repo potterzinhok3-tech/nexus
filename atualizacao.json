@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.87",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.87.exe",
-  "sha256": "0a17641130d189a80cb87cc350dbd3ee42c3b91a0dadaadbe80f367ca7350683",
-  "tamanho": 80424104,
-  "notas": "Transe: filtro de Estado (Livres/Equipados/Travados) e Oleo da Bencao certo por grau do item (Epico/Lendario/Mitico, x1 ou x2 no tier II).",
-  "publicado": "2026-12-14T21:55:02+00:00",
+  "versao": "1.0.88",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.88.exe",
+  "sha256": "8524c2419132c871ae9a6b4e6780de6f976bcabb81afde95512d14212349f7ce",
+  "tamanho": 80428422,
+  "notas": "Transe: pedra automatica pelo grau do item (Epica/Lendaria/Mitica) - cada item puxa a Pedra de Aprimoramento Especial do proprio grau; pula com aviso se faltar.",
+  "publicado": "2026-12-14T22:12:07+00:00",
   "patch": {
-   "de": "1.0.86",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.86-1.0.87.zip",
-   "sha256": "8ca3409bd4d685d8d2788f073c6653151004e77ab80f1704c5dd6d74958aeece",
-   "tamanho": 2839790,
+   "de": "1.0.87",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.87-1.0.88.zip",
+   "sha256": "5c0bc6e53403461654ec5ed3f46aad90200564d38281c6ee51cd0cadfb3d2645",
+   "tamanho": 2811358,
    "apagar": []
   }
  },
- "signature": "2Z79QmrQtqybLBfLJKbV1m3B-Bg1cgTgqk5N8ovnAg7SIxFlHhPEpSUeHdrfIZGVej-QEYouutLnLGVk90xxCA"
+ "signature": "t7kJEaFe1dONQElUro8O1EbXnHGgRN_indku12r7c5OE0yiEHPLMpSd2RNlfLmCd9i1Fadjg-cgcL8PWZNW9BQ"
 }
