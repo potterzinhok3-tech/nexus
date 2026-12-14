@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.79",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.79.exe",
-  "sha256": "c3eea022ea34d76ad1d6739ea2872ef9e7cade798e5bf2a15de35a56c3b36fb4",
-  "tamanho": 80409433,
-  "notas": "Transe: corrige Validar personagem (nao abre sessao persistente) e ja le a bolsa.",
-  "publicado": "2026-12-14T20:19:23+00:00",
+  "versao": "1.0.80",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.80.exe",
+  "sha256": "6946f9b9ea871378cde227127c99e5cc7438d64be0386c70ced37324e74d9412",
+  "tamanho": 80409706,
+  "notas": "Transe: filtro para mostrar so Tesouros, so Pedras Magicas ou todos.",
+  "publicado": "2026-12-14T20:27:20+00:00",
   "patch": {
-   "de": "1.0.78",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.78-1.0.79.zip",
-   "sha256": "89c2751c3a9760ceffb823bec3a241017b799ccb7ad9d0424f32e32290ef4694",
-   "tamanho": 2805878,
+   "de": "1.0.79",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.79-1.0.80.zip",
+   "sha256": "ac57be0de5b54de12983ab139f617ae08b292ac92ca90a23a631a480abf98779",
+   "tamanho": 2806686,
    "apagar": []
   }
  },
- "signature": "ifXXh9wvZyj_6-xZfEN0Y_0a1LKAK2s3BSszqvgebonrx1_UcPMDKEBZq5qPUwGtRml_9js-SDgzHIzZrbnJDA"
+ "signature": "2NFkj-RuxlNtofiIrEOQARhHgjm8RgzSqVA4NTSvva-gfwRlJYZHHt8FhhRdGEhApe-EKi_Yt6SCEcmIS-AGAw"
 }
