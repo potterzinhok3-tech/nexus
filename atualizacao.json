@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.86",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.86.exe",
-  "sha256": "7c3b2d3c0dca2ab15160f614f6be1aee094997853207038fc889178a2f0b4d3f",
-  "tamanho": 80415387,
-  "notas": "Transe: opcao Usar Oleo da Bencao (flag confirmada para pedra e tesouro) e correcoes do filtro; sessao persistente mais rapida.",
-  "publicado": "2026-12-14T21:46:01+00:00",
+  "versao": "1.0.87",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.87.exe",
+  "sha256": "0a17641130d189a80cb87cc350dbd3ee42c3b91a0dadaadbe80f367ca7350683",
+  "tamanho": 80424104,
+  "notas": "Transe: filtro de Estado (Livres/Equipados/Travados) e Oleo da Bencao certo por grau do item (Epico/Lendario/Mitico, x1 ou x2 no tier II).",
+  "publicado": "2026-12-14T21:55:02+00:00",
   "patch": {
-   "de": "1.0.84",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.84-1.0.86.zip",
-   "sha256": "b1d1aea85217ac7e4ab51263d28db8b4625b1541bfdfad3476b7c60b852b5268",
-   "tamanho": 2813831,
+   "de": "1.0.86",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.86-1.0.87.zip",
+   "sha256": "8ca3409bd4d685d8d2788f073c6653151004e77ab80f1704c5dd6d74958aeece",
+   "tamanho": 2839790,
    "apagar": []
   }
  },
- "signature": "ZiZCv-JUiullJQ6XqhJXigJUdYoXa3mFswwFRbme27S_Uc3ccb4ylwERfyRygir0iV52d8HUVA_Y8c4H5kJrBA"
+ "signature": "2Z79QmrQtqybLBfLJKbV1m3B-Bg1cgTgqk5N8ovnAg7SIxFlHhPEpSUeHdrfIZGVej-QEYouutLnLGVk90xxCA"
 }
