@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.96",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.96.exe",
-  "sha256": "97436fb35ca52b6d62a10f0edc60ddb6147aecc0d40985b0658f81ae9789f038",
-  "tamanho": 80443233,
-  "notas": "Raides: quando a raide fica presa na PT (system error na entrada ou grupo aberto de tentativa anterior), o bot sai do grupo pelos proprios meios do cliente (REQUEST_PARTY_LEAVE) e reinicia a mesma raide automaticamente.",
-  "publicado": "2026-12-15T14:13:28+00:00",
+  "versao": "1.0.97",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.97.exe",
+  "sha256": "60765f1d3d11f80c91255d6b5ebf9c3246e682649ac292ed398fc859de0f919a",
+  "tamanho": 80447958,
+  "notas": "Transe: leitura consistente da bolsa; nao perde os outros itens da fila quando um transe quebra ou atualiza o item (corrige 'item nao esta mais na bolsa' com o item ainda na bolsa).",
+  "publicado": "2026-12-15T15:22:33+00:00",
   "patch": {
-   "de": "1.0.95",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.95-1.0.96.zip",
-   "sha256": "8e51ad853b22705fb311b7809b6733d7645feff7690a6392f9342564c96524cb",
-   "tamanho": 2848794,
+   "de": "1.0.96",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.96-1.0.97.zip",
+   "sha256": "fa88242e1d538a849e83f5ddb52a1ec9e8a8d9e4e52ddd2c60461cf60f4c68ac",
+   "tamanho": 2839556,
    "apagar": []
   }
  },
- "signature": "omj6VBxa4Crm9MMci0o0ljeZCIi947yDw0JtRc1iAQQwhcLbhKar5gAxGEJhvhh9cqBiQwT8h1I4YsS_nNTfCg"
+ "signature": "EQWQCkh58e2EbetzzosN4jT4I47kUxxkw2N_taZD-2oLwmHpuJjST-kj_Iotdms9jCPLEWswq4iklVUML-_8DA"
 }
