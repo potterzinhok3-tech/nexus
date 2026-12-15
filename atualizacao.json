@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.88",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.88.exe",
-  "sha256": "8524c2419132c871ae9a6b4e6780de6f976bcabb81afde95512d14212349f7ce",
-  "tamanho": 80428422,
-  "notas": "Transe: pedra automatica pelo grau do item (Epica/Lendaria/Mitica) - cada item puxa a Pedra de Aprimoramento Especial do proprio grau; pula com aviso se faltar.",
-  "publicado": "2026-12-14T22:12:07+00:00",
+  "versao": "1.0.89",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.89.exe",
+  "sha256": "cf94162ac10d892efda60ccfb3a4a62c63e1a394479d3e2dbac03d0a9464538d",
+  "tamanho": 80447838,
+  "notas": "Nova categoria Bosses: horarios dos bosses principais do servidor (SA/NA/EU/INMENA/ASIA), contagem regressiva, relogios e filtros por categoria, mundo e busca.",
+  "publicado": "2026-12-15T00:35:37+00:00",
   "patch": {
-   "de": "1.0.87",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.87-1.0.88.zip",
-   "sha256": "5c0bc6e53403461654ec5ed3f46aad90200564d38281c6ee51cd0cadfb3d2645",
-   "tamanho": 2811358,
+   "de": "1.0.88",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.88-1.0.89.zip",
+   "sha256": "be1719520baee76fca39ba6206305831a4aeaba96deaa6637433264bbed3d0c6",
+   "tamanho": 2831347,
    "apagar": []
   }
  },
- "signature": "t7kJEaFe1dONQElUro8O1EbXnHGgRN_indku12r7c5OE0yiEHPLMpSd2RNlfLmCd9i1Fadjg-cgcL8PWZNW9BQ"
+ "signature": "Co8n2gHkIFfT6RB0M3H0UIY_KwR-oGtiscIDNAcxIOtLP-qphIVbK2tuCuiPyxy3n0YZs7VVIvoEjrn4ZFcZBw"
 }
