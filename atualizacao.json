@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.99",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.99.exe",
-  "sha256": "15580ae90ff3814bb53a454d04c531dc971429de3f50e6073bcea2cd5fbc7985",
-  "tamanho": 80452645,
-  "notas": "Codex: fabricacao agora soma os materiais comuns da bolsa (inventory.others), corrigindo 'Materiais insuficientes na bolsa' em receitas com minerios/pedras; inclui o reconhecimento do cliente d22563f1 (multi-cliente).",
-  "publicado": "2026-12-15T20:15:25+00:00",
+  "versao": "1.1.0",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.1.0.exe",
+  "sha256": "863fcf20f9780ad2f98455757fad0a35f0b62aadd3fe1c8f2c1e752d3c6a5313",
+  "tamanho": 80448817,
+  "notas": "Codex: ao completar selecao/categoria, ajusta o limite de fabricacoes ao tamanho da selecao e avisa no resumo se alguma tarefa parar no limite (corrige codex faltando 1 item apos o limite padrao 10).",
+  "publicado": "2026-12-15T20:35:37+00:00",
   "patch": {
-   "de": "1.0.97",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.97-1.0.99.zip",
-   "sha256": "4bf3c8802414aa1b4f25047deb5c78498e69c62340ec32b359161d30d85132c3",
-   "tamanho": 3733338,
+   "de": "1.0.99",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.99-1.1.0.zip",
+   "sha256": "b54955a3d229e1650ac631be65514b77929a435d67de6fe56dac46b9e2456e29",
+   "tamanho": 2835354,
    "apagar": []
   }
  },
- "signature": "YS68oCiMyVV2SKWQ85Vipr30lENtmcuUdfJGo5dgm9VdInATYHy1rhWVgS3SaJouPQgEtCw0CdHonn-siqnNAQ"
+ "signature": "sTLGzC-8RvIQ21vEuceh6FZJ73pXOOQfcooecjYpSfV_LKlv6djyMuPOlodx4PxILNjgwhoPs_D2UGVVg23ABw"
 }
