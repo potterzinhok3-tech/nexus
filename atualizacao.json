@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.91",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.91.exe",
-  "sha256": "5674fcfcb008f2e6798178ae9bce30ed6cc96d87c37b1cb8eea4255734826e32",
-  "tamanho": 80440034,
-  "notas": "Hotfix Codex: Validar inventario nao trava mais o app (remove checagem de hash dos perfis e deadlock de lock+Tk na sessao persistente).",
-  "publicado": "2026-12-15T05:33:59+00:00",
+  "versao": "1.0.92",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.92.exe",
+  "sha256": "42b7bdd5019573761b5166d085c58e65228a5e6982e347bb737e835dbece33f0",
+  "tamanho": 80447878,
+  "notas": "Hotfix Codex: aprimoramento nao trava mais com 'Aguarde a confirmacao anterior' apos fabricar/registrar (pending antigo era reativado pelos ganchos da janela de resultado).",
+  "publicado": "2026-12-15T06:39:11+00:00",
   "patch": {
-   "de": "1.0.90",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.90-1.0.91.zip",
-   "sha256": "190fff84b16a767bf6ecdd3402e5f1c7529c903a3e474f39f2c5cba9a6c1100b",
-   "tamanho": 2835574,
+   "de": "1.0.91",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.91-1.0.92.zip",
+   "sha256": "8029b4bbacfad8da18dec4ddb080c76a65950fee8ee1791fdef81bb9cdf5cd01",
+   "tamanho": 2842379,
    "apagar": []
   }
  },
- "signature": "1zFUWfntgXNl-x9eRUm1DnfcKJ2bGr-ikJqCbjvqO09uBO3Qars09ztNNuv8KeOhB7Hurjn1C_0AnVy6vieBDg"
+ "signature": "tBeBkbsOWBv7j3szUGNZBYvacgswvp9GLMZ05uYr8KJN3K8do2PxO6YqNigO9zh4pEBAeZeU1AYr_OBvdNqJCg"
 }
