@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.95",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.95.exe",
-  "sha256": "78f9ee8157fef98fa9eed4f6020d8af4dfea44eb12a48534b028b2cf7a70562e",
-  "tamanho": 80444014,
-  "notas": "Codex: registro usa a copia recem-aprimorada (uid e nivel exato) e, se a pedra mistica passar do alvo, desce com a obscura ate o nivel exigido; corrige as falhas 'item nao disponivel' em massa.",
-  "publicado": "2026-12-15T11:41:18+00:00",
+  "versao": "1.0.96",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.96.exe",
+  "sha256": "97436fb35ca52b6d62a10f0edc60ddb6147aecc0d40985b0658f81ae9789f038",
+  "tamanho": 80443233,
+  "notas": "Raides: quando a raide fica presa na PT (system error na entrada ou grupo aberto de tentativa anterior), o bot sai do grupo pelos proprios meios do cliente (REQUEST_PARTY_LEAVE) e reinicia a mesma raide automaticamente.",
+  "publicado": "2026-12-15T14:13:28+00:00",
   "patch": {
-   "de": "1.0.94",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.94-1.0.95.zip",
-   "sha256": "df5f5ca80174908e7c6b80b7d9be917b9709f6a9f20c933a3dcfc572e0d58697",
-   "tamanho": 2840360,
+   "de": "1.0.95",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.95-1.0.96.zip",
+   "sha256": "8e51ad853b22705fb311b7809b6733d7645feff7690a6392f9342564c96524cb",
+   "tamanho": 2848794,
    "apagar": []
   }
  },
- "signature": "xYLt0t-aKecqjQe4LBvsgKn7B6efaec4EvHjAVfzmn9XpirmjgspTppcl-E0w4TlISlOS7pdKwJiyNU9_cLIAw"
+ "signature": "omj6VBxa4Crm9MMci0o0ljeZCIi947yDw0JtRc1iAQQwhcLbhKar5gAxGEJhvhh9cqBiQwT8h1I4YsS_nNTfCg"
 }
