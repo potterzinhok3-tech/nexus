@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.89",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.89.exe",
-  "sha256": "cf94162ac10d892efda60ccfb3a4a62c63e1a394479d3e2dbac03d0a9464538d",
-  "tamanho": 80447838,
-  "notas": "Nova categoria Bosses: horarios dos bosses principais do servidor (SA/NA/EU/INMENA/ASIA), contagem regressiva, relogios e filtros por categoria, mundo e busca.",
-  "publicado": "2026-12-15T00:35:37+00:00",
+  "versao": "1.0.90",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.90.exe",
+  "sha256": "5e3175d67fcc88d9df9cde56b27ddb3108da9cf68edbf8edd26de475189c6e5c",
+  "tamanho": 80447369,
+  "notas": "Codex mais rapido: sessao persistente unica (um attach para inventario, registro, aprimoramento e fabricacao) - criar, upar e registrar nao abrem mais um Node/Frida por item.",
+  "publicado": "2026-12-15T02:23:48+00:00",
   "patch": {
-   "de": "1.0.88",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.88-1.0.89.zip",
-   "sha256": "be1719520baee76fca39ba6206305831a4aeaba96deaa6637433264bbed3d0c6",
-   "tamanho": 2831347,
+   "de": "1.0.89",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.89-1.0.90.zip",
+   "sha256": "3c7a21c1ae196fc4d7d58cdd90f4e17d910209292b119fce287530f618fdb5a3",
+   "tamanho": 2847969,
    "apagar": []
   }
  },
- "signature": "Co8n2gHkIFfT6RB0M3H0UIY_KwR-oGtiscIDNAcxIOtLP-qphIVbK2tuCuiPyxy3n0YZs7VVIvoEjrn4ZFcZBw"
+ "signature": "SqzfycKywnMQBmzUjl5f9qtKwA1lXuVRAH_SZ6-0lXZjGHx53sl4pw_D1_XjweuxgwQJx2Y_n9lA6p3o7DazCA"
 }
