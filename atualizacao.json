@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.0.93",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.93.exe",
-  "sha256": "08ee1b4efd1052b5c0c48f1d47d23cffc62b733941f919253f5f96a7b711fcb9",
-  "tamanho": 80442360,
-  "notas": "Codex: modo Mistica + obscura agora cai para a pedra do Dragao apos 6 usos de mistica sem fechar o alvo, evitando loops de descida e o codex pulado por 72 tentativas.",
-  "publicado": "2026-12-15T07:02:36+00:00",
+  "versao": "1.0.94",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.0.94.exe",
+  "sha256": "0d15b536783d6523e598e8397ce9d6240f50a24aae5ac5df924a1387915de874",
+  "tamanho": 80451917,
+  "notas": "Codex: atributo preenchido em todas as fichas (fallback pelos bonus do catalogo) e receitas de fundicao (Uniforme Marcial etc.) liberadas quando ha as pecas na bolsa (ex.: 8x Traje Secreto/Disfarcado).",
+  "publicado": "2026-12-15T11:04:03+00:00",
   "patch": {
-   "de": "1.0.92",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.92-1.0.93.zip",
-   "sha256": "42472ea2d5816eb1db8ee3fe025fe4f91e62707c72f94ef44c6fc1237e9b65ed",
-   "tamanho": 2833391,
+   "de": "1.0.93",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.0.93-1.0.94.zip",
+   "sha256": "a55d108bb5c197f343564167a6e9bd124a88afc892231b056659f10b10173a5d",
+   "tamanho": 2957558,
    "apagar": []
   }
  },
- "signature": "lNAqW5cM6B0eknl7dx-MprAEhFEpC51-DzLbqjYgdot6wgKX_lGeoAD9Ie5KvxzoUqt252zjBduu40cGoo4kCA"
+ "signature": "YIPegrtV1uVOXdZbtJvZg3VR_EO059fH7Yxol2NbQCzTRy1JEaExmIVT_zkEzndygWy9KotgsCE_TPUqB2XVDg"
 }
