@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.1.5",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.1.5.exe",
-  "sha256": "dc8b7926eda63e18b3a105f7051285a48c8d77ac23fbe46653ca342673d54a63",
-  "tamanho": 80451916,
-  "notas": "Codex: escada de fabricacao usa a bolsa fresca devolvida pelo craftInspect (materiais, fundicao e componentes) e itens expoem stackable; corrige receitas puladas como 'Materiais insuficientes na bolsa'.",
-  "publicado": "2026-12-16T00:37:41+00:00",
+  "versao": "1.2.0",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.2.0.exe",
+  "sha256": "2b9bbc5752421199a254ec972b843b21c01689d282e563435f521ac6963081de",
+  "tamanho": 80585911,
+  "notas": "Integracao Codex Time 1.5.26: Incenso e Promessa, Upgrade de Material, Abrir Caixas, Sala Praca, Preferencias MIR4, artefatos de Dragao e inventario livre real",
+  "publicado": "2026-12-16T01:41:54+00:00",
   "patch": {
-   "de": "1.1.4",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.1.4-1.1.5.zip",
-   "sha256": "8304116494c0a4e8be26a6c2e6ab97abaf6b13f454bdabc7a0aca25d19f66e24",
-   "tamanho": 2846505,
+   "de": "1.1.5",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.1.5-1.2.0.zip",
+   "sha256": "9a3380f936ed7bcbc2e785c998c6b4497a22b090ba361c1386834ab668246c59",
+   "tamanho": 3764120,
    "apagar": []
   }
  },
- "signature": "F6LXhnzZXjpY6hz2meaN2mtnqhOdnikys4y_SbjdLHbZrgg0fy5pOuc9nnu4yntKjY3J6g9IqE2H1ZJqKtNuAg"
+ "signature": "bV5cY__Ney5qjBBrrPQhwVwD-4fcfWYhGVDCYKPYnMP55hACq22559rMci7RHMjZ-zxrpt-DB8JQO-mODirBDA"
 }
