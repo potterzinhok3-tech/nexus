@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.2.9",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.2.9.exe",
-  "sha256": "43ab4a176b0663cf4028eff469a97594673f1762e421afb4e4503ec75dda9a7c",
-  "tamanho": 80605693,
-  "notas": "Codex: agente de craft usa so os materiais quando a receita tem materials (corrige sem recurso/Materiais insuficientes na bolsa)",
-  "publicado": "2026-12-16T16:27:46+00:00",
+  "versao": "1.3.0",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.3.0.exe",
+  "sha256": "434ee22aa7a776d4bbcaf7c3e103370a2cbc527dbe138c759f5de7b3fb9a8f5b",
+  "tamanho": 80619552,
+  "notas": "Abrir Caixas: lista carrega automaticamente ao validar e reconhece todas as caixas (catalogo completo de 1268 caixas)",
+  "publicado": "2026-12-16T17:28:08+00:00",
   "patch": {
-   "de": "1.2.8",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.2.8-1.2.9.zip",
-   "sha256": "7f3eb34d6fc01113032dfb631eb676a4befc107c60419c823e243b91bc26cd5c",
-   "tamanho": 2970857,
+   "de": "1.2.9",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.2.9-1.3.0.zip",
+   "sha256": "e7ade11efd0a9e6df0fb2f4a2a6eb7a49981cde56b2e2e01282caf73108dcd4a",
+   "tamanho": 2989782,
    "apagar": []
   }
  },
- "signature": "9m4CcemJJ7JUouIR-krgljYGerjdQEWvnkItEADU-UeC8vMVAdx7zdToK-_tWJ8SSBuJh-1isyjQm5NBGQKCAA"
+ "signature": "Qh0EqyEvdLjRmLAL_sxHXXYxesRbqB8SKp3zOzgaGoAbtNTw0xr0or3OUdPm038d8PDrHq0dtPbUZX0-eYjFDQ"
 }
