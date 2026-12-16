@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.4.1",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.4.1.exe",
-  "sha256": "3c44ffb233a519a567c0f299c7782f77e9a5f58d6111021653eaae2410451d66",
-  "tamanho": 80643886,
-  "notas": "Aprimoramento ++ (Codex Time 1.5.52) e secao EM BREVE com Texas desabilitado",
-  "publicado": "2026-12-16T19:08:22+00:00",
+  "versao": "1.4.2",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.4.2.exe",
+  "sha256": "277571b6654a698ca15e4ceceb43f396ab15f610e96fbd11e3059597651177fe",
+  "tamanho": 80648342,
+  "notas": "Codex: registro libera pendente e revalida/tenta de novo sem travar os proximos registros",
+  "publicado": "2026-12-16T19:41:46+00:00",
   "patch": {
-   "de": "1.4.0",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.4.0-1.4.1.zip",
-   "sha256": "b3f05f761c611a21f68b3ae29b9d0c1bfcec29065354fa0e1e6482d0868d67d4",
-   "tamanho": 3013688,
+   "de": "1.4.1",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.4.1-1.4.2.zip",
+   "sha256": "1095f38efda59b6b12e75f0022b6ded6a7e8d878159a2456f6c6d6318e7d72bf",
+   "tamanho": 3008042,
    "apagar": []
   }
  },
- "signature": "oozyZuNLtUjUhTPtcfdR9NPowmk_frbneLyY1fvOrFntTOrZK3633UrqQVDSiaOfzFidSmGEZT1PqwcxWUH6Cg"
+ "signature": "LuiL1TXSDWIeXkOIRESx3DgrhbqwAU2FTlkrRpRLUcmUH7rhOW6S2_HvjT71l7Z3bmKsxdfiSt1RymmzgKFkDg"
 }
