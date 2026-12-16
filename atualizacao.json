@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.2.4",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.2.4.exe",
-  "sha256": "78951a81c37a64b1c10793259737ab0e994f623c5293e53d305345f000c73cd1",
-  "tamanho": 80589846,
-  "notas": "Codex: cadeia de componentes ligada por padrao para fabricar os favoritos; checkbox continua na aba",
-  "publicado": "2026-12-16T14:46:38+00:00",
+  "versao": "1.2.5",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.2.5.exe",
+  "sha256": "ab04fcb1c0af5c32098fcb8e435a3b9183bb43744900b4de822e9a8f1d2fb41c",
+  "tamanho": 80593139,
+  "notas": "Incenso e Promessa: limpa pending/release igual ao Codex, fecha resultado sem sobrecarregar a janela e ESC de destrave",
+  "publicado": "2026-12-16T15:02:22+00:00",
   "patch": {
-   "de": "1.2.3",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.2.3-1.2.4.zip",
-   "sha256": "c78d184a6df40eb5c73620f5589f5904433000d53fed968e8c445ead8622735e",
-   "tamanho": 2962561,
+   "de": "1.2.4",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.2.4-1.2.5.zip",
+   "sha256": "0932ac102ec9c2b2344dfa18ae5f6baaf1bb525d017a81ea3c3fed7b43b51170",
+   "tamanho": 2981473,
    "apagar": []
   }
  },
- "signature": "fA6v5dLkzM9T91BC_LaGglLxfowgUD_gO0hR0K3oCizd52J96QnekWv1VUcZzki8Cuj4NcCFH-hhr5D6kyeuBQ"
+ "signature": "yxenKR0ktAgAPfJU_Z2JYQ5UgRx-Lkt47CcD4y64x8BoP6r2pTQ-QO40nisnKL1VcIcHUyyliLtHltrQLf5qCQ"
 }
