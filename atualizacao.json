@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.2.5",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.2.5.exe",
-  "sha256": "ab04fcb1c0af5c32098fcb8e435a3b9183bb43744900b4de822e9a8f1d2fb41c",
-  "tamanho": 80593139,
-  "notas": "Incenso e Promessa: limpa pending/release igual ao Codex, fecha resultado sem sobrecarregar a janela e ESC de destrave",
-  "publicado": "2026-12-16T15:02:22+00:00",
+  "versao": "1.2.6",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.2.6.exe",
+  "sha256": "4680c26eb98f61be217fdecf79126d59b991c0f436a7ca44f8268f04f652b986",
+  "tamanho": 80589778,
+  "notas": "Incenso e Promessa: preparo unico por sessao (corrige travamento do cliente), fechamento unico da tela de resultado e diagnostico",
+  "publicado": "2026-12-16T15:41:59+00:00",
   "patch": {
-   "de": "1.2.4",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.2.4-1.2.5.zip",
-   "sha256": "0932ac102ec9c2b2344dfa18ae5f6baaf1bb525d017a81ea3c3fed7b43b51170",
-   "tamanho": 2981473,
+   "de": "1.2.5",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.2.5-1.2.6.zip",
+   "sha256": "dc45a89de54b5224ff9e5cf61d94b9a834ad9ec06598cfd642b1067fddf3ded5",
+   "tamanho": 2987564,
    "apagar": []
   }
  },
- "signature": "yxenKR0ktAgAPfJU_Z2JYQ5UgRx-Lkt47CcD4y64x8BoP6r2pTQ-QO40nisnKL1VcIcHUyyliLtHltrQLf5qCQ"
+ "signature": "71UsSEAG70qJ_22w2WrVvho2BZRQTbwq41rKzr6K9nxOjV2qGK3ZwJ0h9kDjIdM4HnS5fIZXkRkVVM6eOBSlCA"
 }
