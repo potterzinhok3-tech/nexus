@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.2.3",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.2.3.exe",
-  "sha256": "d84a7344938fe6ce8c4e4762bc90e00794103eb01efbe25ea6b089e14074e171",
-  "tamanho": 80594836,
-  "notas": "Codex: favoritos executados primeiro e opcao de nao fabricar componentes de outros itens (cadeia) desligada por padrao",
-  "publicado": "2026-12-16T14:38:48+00:00",
+  "versao": "1.2.4",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.2.4.exe",
+  "sha256": "78951a81c37a64b1c10793259737ab0e994f623c5293e53d305345f000c73cd1",
+  "tamanho": 80589846,
+  "notas": "Codex: cadeia de componentes ligada por padrao para fabricar os favoritos; checkbox continua na aba",
+  "publicado": "2026-12-16T14:46:38+00:00",
   "patch": {
-   "de": "1.2.2",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.2.2-1.2.3.zip",
-   "sha256": "9994f0d0c32a483decb8a5b7f8187f382defcfeec745595416618e66813743c0",
-   "tamanho": 2962127,
+   "de": "1.2.3",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.2.3-1.2.4.zip",
+   "sha256": "c78d184a6df40eb5c73620f5589f5904433000d53fed968e8c445ead8622735e",
+   "tamanho": 2962561,
    "apagar": []
   }
  },
- "signature": "kz7QkEvPhscuzmrpwJjUIQvkCuZOD4WtWKmBjrc5xfsRpW0wJjM-vBxZlrf248WAnG4d9_HwyuGUTIf2W-2UBg"
+ "signature": "fA6v5dLkzM9T91BC_LaGglLxfowgUD_gO0hR0K3oCizd52J96QnekWv1VUcZzki8Cuj4NcCFH-hhr5D6kyeuBQ"
 }
