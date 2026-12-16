@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.2.1",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.2.1.exe",
-  "sha256": "cb22f9bdfbf52ec1b8ee1e7f79678779079182397fa765db9df604633a7c21f2",
-  "tamanho": 80586789,
-  "notas": "Corrige Codex: receita com materiais usa somente os materiais e nao fabrica mais pecas/componentes intermediarios fora da selecao",
-  "publicado": "2026-12-16T10:58:34+00:00",
+  "versao": "1.2.2",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.2.2.exe",
+  "sha256": "ef41a973a88b9bfb2ebac5000d3f75f9e227cc7bad2e6554da6823fb7616098a",
+  "tamanho": 80585154,
+  "notas": "Codex: escada volta a fabricar materiais com receita propria e LOG mostra exatamente quais materiais faltam",
+  "publicado": "2026-12-16T13:54:35+00:00",
   "patch": {
-   "de": "1.2.0",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.2.0-1.2.1.zip",
-   "sha256": "c896f2d5b0cd7cbb726aabf33044631aaf051a03e02dd6a6ae9dd4e641310e6c",
-   "tamanho": 2957411,
+   "de": "1.2.1",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.2.1-1.2.2.zip",
+   "sha256": "47f8ed717a716f77c74a8a82cb1f1476555520cc5d7b0771634b3cd9b90d3768",
+   "tamanho": 2961075,
    "apagar": []
   }
  },
- "signature": "2JeoZW1CzH_hISUAtbFHl6etJLiLvLitYPQWh4jkaLvI3vbxlSlmWOwDSY27pdtuWZ4PzZb36oh1kOmTxCq0AA"
+ "signature": "I4g1txDkd3e8Kccxh8q5DE0xq2Wp8KBsVGODZa7hwmMCKqBpHTR6f5RbHXw3r-zXZjFHOr0vvyJu3isB96eQAA"
 }
