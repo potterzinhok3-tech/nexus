@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.5.2",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.5.2.exe",
-  "sha256": "bd35b14011d2b1538d5552e453340493ef426b7c578b5e36821dbcb7a8747670",
-  "tamanho": 80752542,
-  "notas": "Corrige o instalador: o atalho 'Abrir Nexus MIR4' no final da instalacao agora usa runascurrentuser e herda a elevacao (fim do erro CreateProcess 740). 317 testes OK.",
-  "publicado": "2026-12-17T17:19:43+00:00",
+  "versao": "1.5.3",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.5.3.exe",
+  "sha256": "b758bedf547ae4b50a9c9c524bbef61d8453937c7bb8b4ef716680f59f219eae",
+  "tamanho": 80772988,
+  "notas": "Pedras ++ igual ao Codex Time 1.5.54: filtros de tipo/grau/refino/equipado, pesquisa, atributos multiplos, colunas atual->proximo refino, selecao por caixinhas, Marcar todas/Limpar, material/oleo, refino proporcional e painel de detalhes. 318 testes OK.",
+  "publicado": "2026-12-17T17:43:36+00:00",
   "patch": {
-   "de": "1.5.1",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.5.1-1.5.2.zip",
-   "sha256": "a5376df415037ae3df821fac09bc84d4c29f08b0fcf44b83196c253d3d182e7c",
-   "tamanho": 3099718,
+   "de": "1.5.2",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.5.2-1.5.3.zip",
+   "sha256": "312526d80a93ccfe70280711583c52db168e0b24569abbdf869b39acec561732",
+   "tamanho": 3118197,
    "apagar": []
   }
  },
- "signature": "ch7EO0FTz09KlPfOzQ9THz3OnUf2I3FfD5oa4kJcoD6E6vGkKuCJ20PJ3eRa6ZEFFtlZj_wphX9oCanVbc4ADQ"
+ "signature": "zMUapFuOJEJFbmIrcWtxh2hX0JITfLyLJ_dqhy9toMJk8xbfzODVf_oI7Q3TBK-msmxnhNJKZdm_fDYvbaJoDg"
 }
