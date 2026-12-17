@@ -4,7 +4,7 @@ Uso:
     python tools/assinar-atualizacao.py --exe dist/NexusMIR4-1.1.0.exe \
         --versao 1.1.0 --base https://usuario.github.io/repo --notas "correções"
 
-Saída: <site>/atualizacao.json assinado com NEXUS_PRIVATE_KEY.
+Saída: <site>/atualizacao.json assinado com NEXUS_UPDATE_PRIVATE_KEY.
 """
 
 from __future__ import annotations
@@ -27,9 +27,9 @@ def b64(data: bytes) -> str:
 
 
 def carregar_privada() -> Ed25519PrivateKey:
-    valor = os.environ.get("NEXUS_PRIVATE_KEY") or ""
+    valor = os.environ.get("NEXUS_UPDATE_PRIVATE_KEY") or ""
     if not valor.strip():
-        raise SystemExit("NEXUS_PRIVATE_KEY vazio (secret não configurado?)")
+        raise SystemExit("NEXUS_UPDATE_PRIVATE_KEY vazio (secret não configurado?)")
     dados = valor.replace("\\n", "\n").encode() if "BEGIN" in valor else Path(valor).read_bytes()
     return serialization.load_pem_private_key(dados, password=None)
 

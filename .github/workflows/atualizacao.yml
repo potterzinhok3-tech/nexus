@@ -7,7 +7,7 @@ name: atualizacao
 #   - release publicada: usa o .exe anexado à release (tag = versão, com ou sem "v")
 #   - manual: informe versão e caminho do instalador
 #
-# Secret necessário: NEXUS_PRIVATE_KEY_B64 (ou NEXUS_PRIVATE_KEY)
+# Secret necessário: NEXUS_UPDATE_PRIVATE_KEY_B64 (ou NEXUS_UPDATE_PRIVATE_KEY)
 
 on:
   release:
@@ -68,22 +68,22 @@ jobs:
 
       - name: Preparar chave privada
         env:
-          CHAVE: ${{ secrets.NEXUS_PRIVATE_KEY }}
-          CHAVE_B64: ${{ secrets.NEXUS_PRIVATE_KEY_B64 }}
+          CHAVE: ${{ secrets.NEXUS_UPDATE_PRIVATE_KEY }}
+          CHAVE_B64: ${{ secrets.NEXUS_UPDATE_PRIVATE_KEY_B64 }}
         run: |
           if [ -n "$CHAVE_B64" ]; then
             printf '%s' "$CHAVE_B64" | tr -d '\r\n ' | base64 -d > "$RUNNER_TEMP/priv.pem"
           elif [ -n "$CHAVE" ]; then
             printf '%s\n' "$CHAVE" | sed 's/\\n/\n/g' > "$RUNNER_TEMP/priv.pem"
           else
-            echo "::error::configure NEXUS_PRIVATE_KEY_B64 ou NEXUS_PRIVATE_KEY"; exit 1
+            echo "::error::configure NEXUS_UPDATE_PRIVATE_KEY_B64 ou NEXUS_UPDATE_PRIVATE_KEY"; exit 1
           fi
           grep -q "BEGIN .*PRIVATE KEY" "$RUNNER_TEMP/priv.pem" || {
             echo "::error::chave não é um PEM válido"; exit 1; }
 
       - name: Assinar manifesto
         env:
-          NEXUS_PRIVATE_KEY: ${{ runner.temp }}/priv.pem
+          NEXUS_UPDATE_PRIVATE_KEY: ${{ runner.temp }}/priv.pem
           NOTAS_RELEASE: ${{ github.event.release.body }}
         run: |
           REPO_NAME="${GITHUB_REPOSITORY#*/}"
