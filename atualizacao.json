@@ -1,12 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.4.4",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.4.4.exe",
-  "sha256": "92d170200e4f68e5aec7c7021833e55b6bee5ca39775782600a354ad3d13cc02",
-  "tamanho": 80672550,
-  "notas": "Instalador em Program Files com migracao de dados + integridade do motor (167 arquivos SHA-256 embutidos). Atualizacao completa (sem patch) para migrar a instalacao.",
-  "publicado": "2026-12-16T22:50:27+00:00"
+  "versao": "1.4.5",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.4.5.exe",
+  "sha256": "dc4a60215895c7a45106c9648441878df3e68c3ca444d799c717fb79ce8dcfec",
+  "tamanho": 80659442,
+  "notas": "Seguranca: chave de atualizacao separada da chave de licenca (transicao dual-key; 1.4.6+ assina com a chave nova)",
+  "publicado": "2026-12-17T00:37:27+00:00",
+  "patch": {
+   "de": "1.4.4",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.4.4-1.4.5.zip",
+   "sha256": "b1fd3edc1b27ede48297b01ba41ef654e88706f5f85a8d67538d0858851f9dbb",
+   "tamanho": 3040867,
+   "apagar": []
+  }
  },
- "signature": "VIIAIlJUfTlHcomrtNLenhy4w9H21E96ZdG32ySRcG6RjIKrDL5LaNsf8-mll9duurYnEZtxtVRcy39MufiPAg"
+ "signature": "ZgG57oZFcv-n2mZ7BbfWfp1s2ZzhVQjXFKfrQbUAIZT73GxjQMV_4jW6QaiLLxKzLCGgBpN8T4mdtK0u6pzADw"
 }
