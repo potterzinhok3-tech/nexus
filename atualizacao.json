@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.4.5",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.4.5.exe",
-  "sha256": "dc4a60215895c7a45106c9648441878df3e68c3ca444d799c717fb79ce8dcfec",
-  "tamanho": 80659442,
-  "notas": "Seguranca: chave de atualizacao separada da chave de licenca (transicao dual-key; 1.4.6+ assina com a chave nova)",
-  "publicado": "2026-12-17T00:37:27+00:00",
+  "versao": "1.4.6",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.4.6.exe",
+  "sha256": "9b207ecd73f5378cdd03c2710cf591b470b1f6e7e96a3a2015ec7fa89afafa7c",
+  "tamanho": 80667379,
+  "notas": "Seguranca: HWID forte 32 chars (com fallback legado), revogacao assinada pelo Worker e carencia online de 7 dias",
+  "publicado": "2026-12-17T03:07:37+00:00",
   "patch": {
-   "de": "1.4.4",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.4.4-1.4.5.zip",
-   "sha256": "b1fd3edc1b27ede48297b01ba41ef654e88706f5f85a8d67538d0858851f9dbb",
-   "tamanho": 3040867,
+   "de": "1.4.5",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.4.5-1.4.6.zip",
+   "sha256": "2b57fa5015abd21145d345aaf9bcdb6c7b44597858432386c0f531438e018699",
+   "tamanho": 3020597,
    "apagar": []
   }
  },
- "signature": "ZgG57oZFcv-n2mZ7BbfWfp1s2ZzhVQjXFKfrQbUAIZT73GxjQMV_4jW6QaiLLxKzLCGgBpN8T4mdtK0u6pzADw"
+ "signature": "w5jk_MDq-Gy9kKfKJFSjOEG7Uy7d2kNrC6iL8UZzSBDHzvVXjeh6On1kUDhSkTxx2Sggy36esQSV8Hr7bVKMDA"
 }
