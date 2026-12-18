@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.5.7",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.5.7.exe",
-  "sha256": "6e2599b2a18516c8b853f8244556b830efd021899e1918cca619dcfe2339a8ed",
-  "tamanho": 91709756,
-  "notas": "Aprimoramento ++ (artefatos): checks para usar a pedra do Dragao do Caos (pode voltar o item) e a pedra do Dragao Divino (nao volta). Ambos marcados mantem a regra inteligente; so um marcado usa sempre aquele tipo. 337 testes OK.",
-  "publicado": "2026-12-18T11:58:09+00:00",
+  "versao": "1.5.8",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.5.8.exe",
+  "sha256": "361fb6865b653cd74b23fa64d1340231b65774772ec4b2b29d693b6db76d876a",
+  "tamanho": 91713408,
+  "notas": "Caixas: corrige timeout de Identificar opcoes (varredura de memoria agora roda fora da thread do jogo, espera ate 45s e guarda cache por caixa; Python espera 55s). 338 testes OK.",
+  "publicado": "2026-12-18T15:57:00+00:00",
   "patch": {
-   "de": "1.5.6",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.5.6-1.5.7.zip",
-   "sha256": "e778f9032b218cdb598780914629ad9834afa0b515b8cb587a3533057dc64762",
-   "tamanho": 5814928,
+   "de": "1.5.7",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.5.7-1.5.8.zip",
+   "sha256": "363adbc754fe572abe2f1b6bfaafcdd69362a88cc2d4c394a7561e104caee3f2",
+   "tamanho": 5835530,
    "apagar": []
   }
  },
- "signature": "nXhlrEWS_N5dSKb8TDpn7qSzOnPfICN4Dn8oApQq1deWMQaiqFY8BaFn2WPhZkJuUNltek9N_liILYF29NpUDA"
+ "signature": "1ttn2sz6pb73qKCLLbNk_mO0F-hSezXgDyIl64DtcBBnZkIeV2KEY5hb82paKtj3E6Nl7CT31Qzv4VjNgg0GDA"
 }
