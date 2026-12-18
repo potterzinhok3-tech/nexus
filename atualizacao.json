@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.5.5",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.5.5.exe",
-  "sha256": "967800a2463a7bcbc306803a818d030a787a3cd9acd7633b1012abf48f4f642c",
-  "tamanho": 91702710,
-  "notas": "Encantamento automatico: captura de tela + OCR (Windows.Media.Ocr) + cliques humanos; modos Normal e Especial (auto roletar SS/S, MAX, notificacoes/interrupcao/Aplicar), parada de emergencia, leitura dos Novos atributos e alvo na tela. 327 testes OK.",
-  "publicado": "2026-12-17T19:03:52+00:00",
+  "versao": "1.5.6",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.5.6.exe",
+  "sha256": "623236b73cec4513504c84ebf8c5b9d5789c1f9a327dfb4ef3db7c758dbcbfbb",
+  "tamanho": 91706129,
+  "notas": "Codex: pedra vermelha (Pedra de Aprimoramento comum) com prioridade configuravel - quantidade e nivel limite (ex.: qtd 10 ate +4) antes de voltar para Dragao Divino/Mistica/Obscura. 333 testes OK.",
+  "publicado": "2026-12-18T01:48:10+00:00",
   "patch": {
-   "de": "1.5.4",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.5.4-1.5.5.zip",
-   "sha256": "2a003babab03f14e1b77bac61e7497853f892bedf4e11af562df63a9c6e9d122",
-   "tamanho": 20968158,
+   "de": "1.5.5",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.5.5-1.5.6.zip",
+   "sha256": "7aae96de2ea1bbdb5980994ff862a56c976e8f6a6512478c6bba307c6136a523",
+   "tamanho": 5814133,
    "apagar": []
   }
  },
- "signature": "TfZVWpA7MO9vGJJBCtopFm38QgS1xS9k-zBY8EMO5u0gXHJjKU8NVqOtZyns1g9z7KsE1DAFDRibz_7-99IoBQ"
+ "signature": "hQduaIi-y6ZtKlgKI2k7fq7vVfUf846JN43ZfwjOHRuWMukg0KBhR4lI-LKj97jgtDH7HoMNjU2ppFHcAR81Cw"
 }
