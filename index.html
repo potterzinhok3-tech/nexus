@@ -1,1 +1,412 @@
-<!doctype html><meta charset='utf-8'><title>Nexus MIR4 — licenças</title><h1>Nexus MIR4</h1><p>Servidor de licenças ativo.</p><p>1 licença(s) publicada(s).</p>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexus MIR4 — Central de Instâncias e Automações</title>
+<meta name="description" content="Nexus MIR4: central de instâncias e automações nativas para MIR4. Teste grátis de 4 horas. Planos Mensal, Trimestral e Anual via PIX no Discord.">
+<style>
+  :root{
+    --bg:#0B0C10; --panel:#101116; --card:#16171D; --elev:#1E2028;
+    --border:#24262F; --border2:#30333D; --muted:#9AA0AD; --soft:#C9CDD6;
+    --text:#E6EAF0; --accent:#00DDB0; --accent2:#00FFCC; --warn:#FFB703;
+    --info:#4EA8DE; --danger:#FF6B6B;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:
+      radial-gradient(900px 420px at 15% -10%, rgba(0,221,176,.13), transparent 60%),
+      radial-gradient(800px 400px at 100% 0%, rgba(78,168,222,.10), transparent 55%),
+      var(--bg);
+    color:var(--text); font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+    line-height:1.55;
+  }
+  a{color:var(--accent); text-decoration:none}
+  a:hover{color:var(--accent2)}
+  .wrap{width:min(1120px,92vw); margin:0 auto}
+  header.top{
+    position:sticky; top:0; z-index:20; backdrop-filter:blur(10px);
+    background:rgba(11,12,16,.82); border-bottom:1px solid var(--border);
+  }
+  .nav{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0}
+  .brand{display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.4px}
+  .logo{
+    width:34px; height:34px; border-radius:10px; display:grid; place-items:center;
+    background:linear-gradient(135deg,var(--accent),#048c74); color:#04120f;
+    font-weight:900; font-size:16px; box-shadow:0 0 24px rgba(0,221,176,.35);
+  }
+  .brand small{display:block; font-size:10px; color:var(--muted); font-weight:600; letter-spacing:1.4px}
+  nav.links{display:flex; gap:20px; font-size:14px; color:var(--soft)}
+  nav.links a{color:var(--soft)} nav.links a:hover{color:var(--accent2)}
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    padding:12px 18px; border-radius:12px; font-weight:700; font-size:14px;
+    border:1px solid transparent; cursor:pointer; transition:.18s ease;
+  }
+  .btn.primary{background:linear-gradient(135deg,var(--accent),#00b993); color:#061410; box-shadow:0 8px 28px rgba(0,221,176,.25)}
+  .btn.primary:hover{transform:translateY(-1px); color:#061410; box-shadow:0 10px 32px rgba(0,221,176,.38)}
+  .btn.ghost{background:var(--elev); color:var(--text); border-color:var(--border2)}
+  .btn.ghost:hover{border-color:var(--accent); color:var(--accent2)}
+  .btn.discord{background:#5865F2; color:#fff}
+  .btn.discord:hover{background:#4752c4; color:#fff; transform:translateY(-1px)}
+
+  section{padding:74px 0}
+  .hero{padding:76px 0 55px}
+  .tag{
+    display:inline-flex; align-items:center; gap:8px; padding:7px 13px; border-radius:999px;
+    background:rgba(0,221,176,.09); border:1px solid rgba(0,221,176,.28);
+    color:var(--accent2); font-size:12px; font-weight:700; letter-spacing:.3px;
+  }
+  .hero h1{font-size:clamp(34px,5vw,58px); line-height:1.06; margin:18px 0 14px; letter-spacing:-1.2px}
+  .hero h1 span{color:var(--accent)}
+  .hero p.lead{color:var(--soft); font-size:clamp(16px,2vw,19px); max-width:760px; margin:0 0 26px}
+  .cta{display:flex; flex-wrap:wrap; gap:12px; align-items:center}
+  .meta{margin-top:18px; color:var(--muted); font-size:13px; display:flex; flex-wrap:wrap; gap:16px}
+  .meta b{color:var(--text)}
+  .hero-card{
+    margin-top:42px; display:grid; grid-template-columns:repeat(4,1fr); gap:12px;
+  }
+  .mini{
+    background:linear-gradient(180deg,var(--card),rgba(22,23,29,.7));
+    border:1px solid var(--border); border-radius:16px; padding:16px;
+  }
+  .mini b{display:block; font-size:20px; color:var(--accent)}
+  .mini span{font-size:12px; color:var(--muted)}
+
+  h2.sec{font-size:clamp(26px,3.6vw,38px); margin:0 0 8px; letter-spacing:-.6px}
+  p.sub{color:var(--muted); margin:0 0 30px; max-width:720px}
+
+  .steps{display:grid; grid-template-columns:repeat(4,1fr); gap:14px}
+  .step{background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px}
+  .step .n{
+    width:30px; height:30px; border-radius:9px; display:grid; place-items:center;
+    background:rgba(0,221,176,.12); color:var(--accent2); font-weight:800; margin-bottom:12px;
+  }
+  .step h3{margin:0 0 6px; font-size:15px}
+  .step p{margin:0; color:var(--muted); font-size:13px}
+
+  .plans{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; align-items:stretch}
+  .plan{
+    position:relative; background:var(--card); border:1px solid var(--border);
+    border-radius:18px; padding:22px 20px; display:flex; flex-direction:column;
+  }
+  .plan.featured{border-color:rgba(0,221,176,.55); box-shadow:0 0 0 1px rgba(0,221,176,.15), 0 18px 50px rgba(0,0,0,.28); background:linear-gradient(180deg, #17201e, var(--card) 45%)}
+  .badge{
+    position:absolute; top:-11px; left:50%; transform:translateX(-50%);
+    background:var(--accent); color:#061410; font-size:11px; font-weight:800;
+    padding:4px 11px; border-radius:999px; white-space:nowrap;
+  }
+  .plan h3{margin:0 0 4px; font-size:16px}
+  .plan .price{font-size:32px; font-weight:800; letter-spacing:-1px; margin:12px 0 2px}
+  .plan .price small{font-size:13px; color:var(--muted); font-weight:600; letter-spacing:0}
+  .plan .dur{color:var(--muted); font-size:13px; margin-bottom:14px}
+  .plan ul{list-style:none; margin:0 0 20px; padding:0; color:var(--soft); font-size:13px; display:grid; gap:8px}
+  .plan li::before{content:"✓"; color:var(--accent); font-weight:800; margin-right:8px}
+  .plan .btn{margin-top:auto; width:100%}
+  .trial-note{color:var(--muted); font-size:13px; margin-top:16px}
+  .trial-note b{color:var(--soft)}
+
+  .features{display:grid; grid-template-columns:repeat(2,1fr); gap:14px}
+  .feat{background:var(--card); border:1px solid var(--border); border-radius:18px; padding:22px}
+  .feat h3{margin:0 0 12px; font-size:17px; display:flex; align-items:center; gap:9px}
+  .feat h3 .ico{color:var(--accent)}
+  .feat ul{list-style:none; padding:0; margin:0; display:grid; gap:9px; color:var(--soft); font-size:13.5px}
+  .feat li{padding-left:16px; position:relative}
+  .feat li::before{content:""; width:6px; height:6px; border-radius:50%; background:var(--accent); position:absolute; left:0; top:8px; opacity:.85}
+  .feat li b{color:var(--text)}
+
+  .faq{display:grid; gap:10px}
+  details{background:var(--card); border:1px solid var(--border); border-radius:14px; padding:0 18px}
+  details[open]{border-color:var(--border2)}
+  summary{cursor:pointer; padding:15px 0; font-weight:700; font-size:14.5px; list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+"; float:right; color:var(--accent); font-weight:800}
+  details[open] summary::after{content:"–"}
+  details p{margin:0 0 16px; color:var(--muted); font-size:13.5px}
+
+  .cta-final{
+    background:linear-gradient(135deg, rgba(0,221,176,.12), rgba(78,168,222,.08));
+    border:1px solid rgba(0,221,176,.25); border-radius:22px; padding:34px;
+    display:flex; align-items:center; justify-content:space-between; gap:22px; flex-wrap:wrap;
+  }
+  .cta-final h2{margin:0 0 6px; font-size:26px}
+  .cta-final p{margin:0; color:var(--soft)}
+
+  footer{border-top:1px solid var(--border); padding:28px 0 38px; color:var(--muted); font-size:12.5px}
+  footer .row{display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap}
+  footer p{max-width:760px; margin:10px 0 0}
+  .warnbox{
+    margin-top:18px; padding:13px 15px; border-radius:12px; background:rgba(255,183,3,.06);
+    border:1px solid rgba(255,183,3,.22); color:#e8c36a; font-size:12.5px;
+  }
+  @media(max-width:920px){
+    .hero-card,.steps,.plans{grid-template-columns:repeat(2,1fr)}
+    .features{grid-template-columns:1fr}
+    nav.links{display:none}
+  }
+  @media(max-width:560px){
+    .hero-card,.steps,.plans{grid-template-columns:1fr}
+    section{padding:54px 0}
+    .cta-final{padding:24px}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap nav">
+    <div class="brand">
+      <div class="logo">N</div>
+      <div>NEXUS MIR4<small>CENTRAL DE INSTÂNCIAS</small></div>
+    </div>
+    <nav class="links">
+      <a href="#planos">Planos</a>
+      <a href="#funcoes">Funções</a>
+      <a href="#como-comprar">Como comprar</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn discord" href="https://discord.gg/SEU-CONVITE" target="_blank" rel="noopener">Entrar no Discord</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="tag">● Teste grátis de 4 horas</span>
+      <h1>Automatize o <span>MIR4</span> com uma central completa em português.</h1>
+      <p class="lead">O <b>Nexus MIR4</b> reúne instâncias, rotinas, refino, Códex, caixas, esferas e muito mais em um só aplicativo — com integração nativa ao cliente, sessões persistentes, confirmação de recibos e atualização automática.</p>
+      <div class="cta">
+        <a class="btn primary" data-download href="downloads/NexusMIR4-1.5.11.exe">⬇ Baixar versão <span data-version>1.5.11</span></a>
+        <a class="btn discord" href="https://discord.gg/SEU-CONVITE" target="_blank" rel="noopener">💬 Abrir ticket no Discord</a>
+        <a class="btn ghost" href="#planos">Ver planos e preços</a>
+      </div>
+      <div class="meta">
+        <span>🖥️ Windows · executar como administrador</span>
+        <span>🔄 Atualização automática por patch incremental</span>
+        <span>🔐 Licença vinculada ao PC (1 chave = 1 computador)</span>
+      </div>
+      <div class="hero-card">
+        <div class="mini"><b>+20</b><span>abas e automações nativas</span></div>
+        <div class="mini"><b>4 h</b><span>teste grátis para experimentar</span></div>
+        <div class="mini"><b>PIX</b><span>compra rápida por ticket no Discord</span></div>
+        <div class="mini"><b>Auto</b><span>renovação e atualização sem dor</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="planos">
+    <div class="wrap">
+      <h2 class="sec">Planos simples, sem complicação</h2>
+      <p class="sub">Escolha o tempo de licença. Quanto maior o plano, menor o custo por mês. A validade dos planos pagos começa na primeira ativação da chave.</p>
+      <div class="plans">
+        <div class="plan">
+          <h3>Teste grátis</h3>
+          <div class="price">R$ 0</div>
+          <div class="dur">4 horas de acesso</div>
+          <ul>
+            <li>Todas as funções liberadas</li>
+            <li>1 teste por pessoa/HWID</li>
+            <li>Ideal para conhecer o app</li>
+            <li>Ativação online na hora</li>
+          </ul>
+          <a class="btn ghost" href="https://discord.gg/SEU-CONVITE" target="_blank" rel="noopener">Pedir no ticket</a>
+        </div>
+        <div class="plan featured">
+          <span class="badge">MAIS VENDIDO</span>
+          <h3>Mensal</h3>
+          <div class="price">R$ 30<small>,00</small></div>
+          <div class="dur">30 dias</div>
+          <ul>
+            <li>Todas as funções do Nexus</li>
+            <li>Atualizações incluídas</li>
+            <li>Renovação mantendo a mesma chave</li>
+            <li>Suporte via ticket no Discord</li>
+          </ul>
+          <a class="btn primary" href="https://discord.gg/SEU-CONVITE" target="_blank" rel="noopener">Comprar mensal</a>
+        </div>
+        <div class="plan">
+          <h3>Trimestral</h3>
+          <div class="price">R$ 80<small>,00</small></div>
+          <div class="dur">90 dias · economize R$ 10</div>
+          <ul>
+            <li>Todas as funções do Nexus</li>
+            <li>Equivale a R$ 26,67 por mês</li>
+            <li>Atualizações incluídas</li>
+            <li>Suporte via ticket no Discord</li>
+          </ul>
+          <a class="btn primary" href="https://discord.gg/SEU-CONVITE" target="_blank" rel="noopener">Comprar trimestral</a>
+        </div>
+        <div class="plan">
+          <h3>Anual</h3>
+          <div class="price">R$ 300<small>,00</small></div>
+          <div class="dur">365 dias · economize R$ 60</div>
+          <ul>
+            <li>Todas as funções do Nexus</li>
+            <li>Equivale a R$ 25,00 por mês</li>
+            <li>Atualizações incluídas</li>
+            <li>Suporte via ticket no Discord</li>
+          </ul>
+          <a class="btn primary" href="https://discord.gg/SEU-CONVITE" target="_blank" rel="noopener">Comprar anual</a>
+        </div>
+      </div>
+      <p class="trial-note"><b>Pagamento:</b> PIX manual enviado no ticket do Discord. Assim que o pagamento for confirmado, sua chave <b>NX4K-…</b> é gerada e entregue no próprio ticket.</p>
+    </div>
+  </section>
+
+  <section id="como-comprar">
+    <div class="wrap">
+      <h2 class="sec">Como comprar</h2>
+      <p class="sub">Todo o atendimento acontece no nosso Discord, por ticket.</p>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><h3>Entre no Discord</h3><p>Acesse o servidor e abra a categoria de licenças.</p></div>
+        <div class="step"><div class="n">2</div><h3>Abra um ticket</h3><p>Escolha “Comprar licença” ou “Teste grátis” e informe seu plano.</p></div>
+        <div class="step"><div class="n">3</div><h3>Pague via PIX</h3><p>Envie o comprovante do PIX no ticket. O valor é conferido na hora.</p></div>
+        <div class="step"><div class="n">4</div><h3>Ative no app</h3><p>Receba a chave, baixe o instalador, cole a chave e clique em Ativar.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="funcoes">
+    <div class="wrap">
+      <h2 class="sec">Tudo o que o Nexus faz</h2>
+      <p class="sub">Uma central completa para o MIR4 no PC, com automações nativas, leitura de inventário e opções em português.</p>
+      <div class="features">
+        <div class="feat">
+          <h3><span class="ico">🎮</span> Início &amp; Contas</h3>
+          <ul>
+            <li><b>Instâncias:</b> gerencie contas/perfis e abra instâncias individuais do MIR4.</li>
+            <li><b>Configuração:</b> instalação, resolução, atrasos e modo de inicialização.</li>
+            <li><b>Painel:</b> logs, diagnóstico do motor, licença e atualização automática.</li>
+          </ul>
+        </div>
+        <div class="feat">
+          <h3><span class="ico">📋</span> Rotinas &amp; Progressão</h3>
+          <ul>
+            <li><b>Tarefas:</b> rotinas diárias e bosses com validação por personagem.</li>
+            <li><b>Missões:</b> acompanha missões principais e coleta recompensas.</li>
+            <li><b>Raides:</b> ciclo de raides por cliente, praça, minibosses e salas.</li>
+            <li><b>Bosses:</b> horários e contagem regressiva dos principais bosses.</li>
+            <li><b>Incenso e Promessa:</b> coleta todos os incensos do Queimador e promessas de invocação.</li>
+            <li><b>Invocações:</b> usa bilhetes (1 por bilhete ou 11 por 10).</li>
+            <li><b>Upgrade de Material:</b> sobe o grau de remédios, materiais de equipamento e promoção.</li>
+            <li><b>Sala Praça:</b> caça a sala alvo na Praça Mágica com troca nativa.</li>
+          </ul>
+        </div>
+        <div class="feat">
+          <h3><span class="ico">✨</span> Refino &amp; Equipamentos</h3>
+          <ul>
+            <li><b>Aprimoramento ++:</b> equipamentos e artefatos com regras por nível, pedra segura na zona de risco, parada no alvo, recibo nativo e checks de Óleo / Dragão do Caos / Dragão Divino.</li>
+            <li><b>Pedras ++:</b> Pedra Mágica e Espectromite com filtros, atributos, colunas atual → próximo refino, seleção múltipla e confirmação de deck.</li>
+            <li><b>Especial ++:</b> Tesouro de Espírito e Pedaço Místico com filtros, atributos, material/óleo e seleção múltipla.</li>
+            <li><b>Encantamento:</b> rolagem automática com OCR/cliques, alvos, graus, auto roletar SS/S 1–5, Dark Steel e notificações.</li>
+            <li><b>Transe:</b> transformação nativa de Tesouros de Espírito e Pedras Mágicas.</li>
+            <li><b>Roletar Bolinha:</b> lê e troca as bolinhas da Força Primordial.</li>
+            <li><b>Combinar:</b> combina materiais por tipo e grau.</li>
+          </ul>
+        </div>
+        <div class="feat">
+          <h3><span class="ico">📦</span> Códex &amp; Consumíveis</h3>
+          <ul>
+            <li><b>Códex:</b> registra equipamentos, fabrica/combina materiais e aprimora até o alvo, sem limite de 400/500 itens; materiais e favoritos primeiro, cadeia de componentes e pedra vermelha com quantidade e nível limite.</li>
+            <li><b>Abrir Caixas:</b> caixas diretas e de seleção em lotes de até 1.000, com pausas humanizadas e mapeamento automático de opções.</li>
+            <li><b>Esfera da Alma:</b> cria/abre cofres especiais e combina esferas com proteção de alvos/protegidas, pausa entre aberturas e retentativa automática.</li>
+          </ul>
+        </div>
+        <div class="feat" style="grid-column:1/-1">
+          <h3><span class="ico">🔐</span> Licença &amp; Segurança</h3>
+          <ul>
+            <li><b>Ativação online:</b> chave vinculada ao HWID do computador (1 chave = 1 PC), carência offline de 7 dias, bloqueio em outra máquina e revogação assinada.</li>
+            <li><b>Renovação automática:</b> ao renovar no painel, o app baixa e salva a nova validade na revalidação online — sem precisar reativar manualmente.</li>
+            <li><b>Instalação:</b> instalador em Program Files, atualizações assinadas e patch incremental. Execute o Nexus como administrador (necessário para o Frida).</li>
+            <li><b>Em breve:</b> Texas.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2 class="sec">Perguntas frequentes</h2>
+      <p class="sub">Ainda com dúvida? Abra um ticket no Discord que a gente responde.</p>
+      <div class="faq">
+        <details open>
+          <summary>Como funciona o teste grátis de 4 horas?</summary>
+          <p>Abra um ticket no Discord e peça o teste. Você recebe uma chave com validade fixa de 4 horas a partir da emissão, com todas as funções liberadas. O limite é 1 teste por pessoa/HWID.</p>
+        </details>
+        <details>
+          <summary>Posso usar a mesma licença em dois computadores?</summary>
+          <p>Não. Cada chave é vinculada a 1 computador (HWID). Se você formatar ou trocar de PC, abra um ticket: o suporte desvincula a chave do computador antigo e bloqueia o acesso antigo, mantendo a sua validade. Aí é só ativar a mesma chave no computador novo.</p>
+        </details>
+        <details>
+          <summary>Quando começa a contar a validade do plano pago?</summary>
+          <p>Na primeira ativação da chave no app. O teste de 4 horas é a exceção: a contagem começa na emissão da chave no ticket.</p>
+        </details>
+        <details>
+          <summary>Como faço para renovar?</summary>
+          <p>Abra um ticket de renovação antes ou depois de vencer, pague o PIX e o suporte renova a mesma chave pelos dias do plano escolhido. Com o app aberto e internet, a nova validade é aplicada automaticamente na próxima revalidação online.</p>
+        </details>
+        <details>
+          <summary>Quais são as formas de pagamento?</summary>
+          <p>PIX manual via ticket no Discord. Após a confirmação do pagamento, a chave é gerada e entregue no próprio ticket.</p>
+        </details>
+        <details>
+          <summary>Preciso de quais requisitos?</summary>
+          <p>Windows com MIR4 instalado, cliente aberto para conectar e o Nexus executado como administrador (necessário para a integração Frida). A instalação fica em Program Files e as atualizações são aplicadas por patch incremental.</p>
+        </details>
+      </div>
+      <div class="warnbox">
+        <b>Aviso:</b> o Nexus MIR4 é uma ferramenta independente e não é afiliado à Wemade/MIR4. O uso de automações é por conta e risco do jogador; a licença não cobre custos, punições ou banimentos decorrentes do uso.
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-final">
+        <div>
+          <h2>Pronto para começar?</h2>
+          <p>Baixe a versão atual (<span data-version>1.5.11</span>) e pegue seu teste de 4 horas no Discord.</p>
+        </div>
+        <div class="cta">
+          <a class="btn primary" data-download href="downloads/NexusMIR4-1.5.11.exe">⬇ Baixar Nexus MIR4</a>
+          <a class="btn discord" href="https://discord.gg/SEU-CONVITE" target="_blank" rel="noopener">💬 Entrar no Discord</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div><b style="color:var(--soft)">Nexus MIR4</b> — Central de Instâncias e Automações</div>
+      <div>Planos: Teste 4h grátis · Mensal R$ 30 · Trimestral R$ 80 · Anual R$ 300</div>
+    </div>
+    <p>Nexus MIR4 não é afiliado, patrocinado ou endossado pela Wemade ou pelo MIR4. Todos os nomes de jogos e marcas pertencem aos seus respectivos donos. Ferramenta independente para uso no PC; utilize por sua conta e risco.</p>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    // Mantém o botão de download apontando para a versão mais recente publicada
+    // (lê o mesmo atualizacao.json usado pelo auto-update do app).
+    var fallback = 'downloads/NexusMIR4-1.5.11.exe';
+    fetch('atualizacao.json', {cache:'no-store'}).then(function(r){
+      if(!r.ok) throw new Error('http');
+      return r.json();
+    }).then(function(j){
+      var p = (j && j.payload) || {};
+      if(p.versao){
+        document.querySelectorAll('[data-version]').forEach(function(el){ el.textContent = p.versao; });
+      }
+      var url = p.url || fallback;
+      document.querySelectorAll('[data-download]').forEach(function(el){ el.href = url; });
+    }).catch(function(){
+      document.querySelectorAll('[data-download]').forEach(function(el){ el.href = fallback; });
+    });
+  })();
+</script>
+</body>
+</html>
