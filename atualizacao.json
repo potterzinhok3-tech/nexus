@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.6.1",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.6.1.exe",
-  "sha256": "51b54c0869c2d1fd86008113ccbee678de24944333334483c503b10d95de5d13",
-  "tamanho": 91910363,
-  "notas": "1.6.1: corrige falha ao abrir a interface causada por pack/grid no log das abas Reforja e Antiguidade. 363 testes OK.",
-  "publicado": "2026-12-23T02:58:56+00:00",
+  "versao": "1.7.0",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.7.0.exe",
+  "sha256": "869b11643e905b41466f7dc77e14ebc995826dee70f06139b202639ab25088fe",
+  "tamanho": 91948919,
+  "notas": "1.7.0: novidades Codex Time 1.5.119 - nova aba Impregnacao de Pedaco Mistico (basicos com Tabuleta Dourada e impregnacao com a comum do grau, alvo pelo menos B a SS, aplicacao automatica); Aco Negro automatico (DarksteelKeeper abre Caixas de Aco Negro Epico Embalado em Especial++/Pedras++/Aprimoramento++/Reforja/Impregnacao/Codex); Antiguidade com IDs novos 3001+ e aprendizado do id/custos/promocao; catalogos do cliente 19f1281a atualizados. 384 testes OK.",
+  "publicado": "2026-12-23T14:58:02+00:00",
   "patch": {
-   "de": "1.6.0",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.6.0-1.6.1.zip",
-   "sha256": "cb88073b44e6e818e5c621fbddb94e5ea98a990168672f4d079a1250951ebd06",
-   "tamanho": 5911024,
+   "de": "1.6.1",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.6.1-1.7.0.zip",
+   "sha256": "c81c1951c73d1209e918e9bc61be4a4910ae85ccfb185378514b5e3f13b664de",
+   "tamanho": 6624540,
    "apagar": []
   }
  },
- "signature": "StXw9cqZF8lTG1wU7oHNPOruo9Hw45-JnjBe6p9J3iJVt55ZkuXBVvUMxVRbmHrMM_EilccGcAhgrVHrYc-BAQ"
+ "signature": "DDOCP2KlWlC4sCre2ztPtzHGb4zDDqDW43dCN9OdNLIyD9E-Tc5pvuGc_myHWJpEZNn6yWV-1HUvndomWLdDDQ"
 }
