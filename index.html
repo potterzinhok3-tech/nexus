@@ -177,7 +177,7 @@
       <h1>Automatize o <span>MIR4</span> com uma central completa em português.</h1>
       <p class="lead">O <b>Nexus MIR4</b> reúne instâncias, rotinas, refino, Códex, caixas, esferas e muito mais em um só aplicativo — com integração nativa ao cliente, sessões persistentes, confirmação de recibos e atualização automática.</p>
       <div class="cta">
-        <a class="btn primary" data-download href="downloads/NexusMIR4-1.6.1.exe">⬇ Baixar versão <span data-version>1.6.1</span></a>
+        <a class="btn primary" data-download href="downloads/NexusMIR4-1.7.0.exe">⬇ Baixar versão <span data-version>1.7.0</span></a>
         <a class="btn discord" href="https://discord.gg/6CKsvnWx7m" target="_blank" rel="noopener">💬 Abrir ticket no Discord</a>
         <a class="btn ghost" href="#planos">Ver planos e preços</a>
       </div>
@@ -297,9 +297,11 @@
           <h3><span class="ico">✨</span> Refino &amp; Equipamentos</h3>
           <ul>
             <li><b>Aprimoramento ++:</b> equipamentos e artefatos com regras por nível, pedra segura na zona de risco, parada no alvo, recibo nativo e checks de Óleo / Dragão do Caos / Dragão Divino.</li>
+            <li><b>Impregnação:</b> roleta nativa dos atributos do Pedaço Místico — básicos/adicionais com a Tabuleta Ancestral Sagrada (dourada) e impregnação com a Tabuleta Ancestral comum do grau; alvo "pelo menos" (B a SS), aplicação automática a cada rolagem e checagem de tabuletas, Aço Negro e Cobre.</li>
             <li><b>Reforja:</b> Reforja de Dragão nativa em segundo plano até a etapa 7, vários equipamentos, avisa quando falta material (sem quebrar o item).</li>
-            <li><b>Antiguidade:</b> as 5 antiguidades com aprimoramento nativo em segundo plano, leitura estável de bolsa/carteira, promoção automática e parada por falta de material.</li>
+            <li><b>Antiguidade:</b> as 5 antiguidades com aprimoramento nativo em segundo plano, IDs de envio na faixa nova 3001+ (aprende o id correto por antiguidade), leitura estável de bolsa/carteira, promoção automática e parada por falta de material.</li>
             <li><b>Crescimento:</b> Treino Ermo (64 orbes até o Tier 10), União Universal (32 nós/4 ciclos com promoção do ciclo) e Potencial (189 nós com filtros).</li>
+            <li><b>Aço Negro automático:</b> quando o saldo fica baixo, abre lotes de até 1.000 Caixas de Aço Negro Épico Embalado nativamente em Especial++/Pedras++, Aprimoramento++, Reforja, Impregnação e Códex.</li>
             <li><b>Pedras ++:</b> Pedra Mágica e Espectromite com filtros, atributos, colunas atual → próximo refino, seleção múltipla e confirmação de deck.</li>
             <li><b>Especial ++:</b> Tesouro de Espírito e Pedaço Místico com filtros, atributos, material/óleo e seleção múltipla.</li>
             <li><b>Encantamento:</b> rolagem automática com OCR/cliques, alvos, graus, auto roletar SS/S 1–5, Dark Steel e notificações.</li>
@@ -326,7 +328,7 @@
             <li><b>Ativação online:</b> chave vinculada ao HWID do computador (1 chave = 1 PC), carência offline de 7 dias, bloqueio em outra máquina e revogação assinada.</li>
             <li><b>Renovação automática:</b> ao renovar no painel, o app baixa e salva a nova validade na revalidação online — sem precisar reativar manualmente.</li>
             <li><b>Instalação:</b> instalador em Program Files, atualizações assinadas e patch incremental. Execute o Nexus como administrador (necessário para o Frida).</li>
-            <li><b>Compatibilidade:</b> motor atualizado para o cliente MIR4 19f1281a (Codex Time 1.6.13).</li>
+            <li><b>Compatibilidade:</b> motor atualizado para o cliente MIR4 19f1281a (Codex Time 1.5.119; catálogos novos de Códex, fabricação e registro, Impregnação e Aço Negro).</li>
             <li><b>Em breve:</b> Texas.</li>
           </ul>
         </div>
@@ -375,10 +377,10 @@
       <div class="cta-final">
         <div>
           <h2>Pronto para começar?</h2>
-          <p>Baixe a versão atual (<span data-version>1.6.1</span>) e pegue seu teste de 4 horas no Discord.</p>
+          <p>Baixe a versão atual (<span data-version>1.7.0</span>) e pegue seu teste de 4 horas no Discord.</p>
         </div>
         <div class="cta">
-          <a class="btn primary" data-download href="downloads/NexusMIR4-1.6.1.exe">⬇ Baixar Nexus MIR4</a>
+          <a class="btn primary" data-download href="downloads/NexusMIR4-1.7.0.exe">⬇ Baixar Nexus MIR4</a>
           <a class="btn discord" href="https://discord.gg/6CKsvnWx7m" target="_blank" rel="noopener">💬 Entrar no Discord</a>
         </div>
       </div>
@@ -400,7 +402,7 @@
   (function(){
     // Mantém o botão de download apontando para a versão mais recente publicada
     // (lê o mesmo atualizacao.json usado pelo auto-update do app).
-    var fallback = 'downloads/NexusMIR4-1.6.1.exe';
+    var fallback = 'downloads/NexusMIR4-1.7.0.exe';
     fetch('atualizacao.json', {cache:'no-store'}).then(function(r){
       if(!r.ok) throw new Error('http');
       return r.json();
