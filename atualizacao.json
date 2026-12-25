@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.7.1",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.7.1.exe",
-  "sha256": "6587e17f22b4088adbd4c5f9a0f51ff4bd016b472815f4400095b4e01d188f94",
-  "tamanho": 91946364,
-  "notas": "1.7.1: corrige o erro do cliente 'Iniciar o jogo a partir do launcher.' - o hook de esconder janelas nao bloqueia mais a janela do launcher Spirit MIR4 (FindWindow); sessao nativa agora explica quando o cliente fechou/falhou ao anexar e confere se o PID esta vivo antes de conectar. Use Modo de abertura Launcher (Direto nao abre o launcher). 388 testes OK.",
-  "publicado": "2026-12-25T12:58:36+00:00",
+  "versao": "1.8.0",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.8.0.exe",
+  "sha256": "cc94263dfb4c84d7fe016037786ee74b23b7da2deed2d6bf0ec52db6d8a87965",
+  "tamanho": 91999336,
+  "notas": "1.8.0: novidades Codex Time 1.5.120 - nova aba Encantamento (nativo) com Encantar normal/Especial (ate SS), ate 2 atributos alvo (OU, pelo menos), leitura do resultado pendente no cliente, aplica quando acerta e cancela quando erra; Impregnacao atualizada com pendente/cancelar e ate 2 atributos alvo por etapa; Uniao Universal agora remove o Chi de Desordem automaticamente com Pontos de Aceleracao e retoma o treino, alem de acelerar a promocao do ciclo. 410 testes OK.",
+  "publicado": "2026-12-25T13:16:56+00:00",
   "patch": {
-   "de": "1.7.0",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.7.0-1.7.1.zip",
-   "sha256": "2a804cc58128c7d5ddb60181c51e059214eadcc1630784466b79c9c01f4fcb7e",
-   "tamanho": 5977977,
+   "de": "1.7.1",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.7.1-1.8.0.zip",
+   "sha256": "ea0791d6962a6771c6f8658976f5a62bcc92af5af5295df073bcc4c182514fbb",
+   "tamanho": 6070331,
    "apagar": []
   }
  },
- "signature": "tNQrY4DxDaJvxuq7AkXu9oAFqJFO6eE_qzotDFEo7MesXTd1XfrW9gZOouO1HgojIu071p3i0VpZhgHY-HsSAQ"
+ "signature": "16VTSrzm4-w2FzAkvl3Lknx9v8Mu_zWU9xzaioBCg5-mtZzWI0wmjaRL6yU0ovu0cV38exHdfK8ozUfz1W7ZDg"
 }
