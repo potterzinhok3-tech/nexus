@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.2",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.2.exe",
-  "sha256": "7455b492c551ca1573f2929a793109f33d0ecfc096172b1e9e1cd909095a6c9c",
-  "tamanho": 92109477,
-  "notas": "Encantamento corrigido: fluxo silencioso do Codex Time 1.5.129 (resultSeq/notas + enchantRebuild) sem a varredura de memoria que travava o cliente; atalho direto pela tabela de acoes da UI. Lista de equipamentos em duas colunas com muito mais espaco (Treeview ~10 linhas em 1366x768, 19 em 1680x960). Mantenha Forja > Encantar aberta no jogo ao roletar.",
-  "publicado": "2026-12-27T21:45:23+00:00",
+  "versao": "1.9.3",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.3.exe",
+  "sha256": "9eb8261e0920402d1f5ba40d6b839cf3db6cf63b4fd0ec03d52f7077716c9c04",
+  "tamanho": 92115097,
+  "notas": "Reciclagem corrigida: Vender marcadas em Pedras++ e Especial++ usa a sessao nativa da pagina (_sync_request) e nao falha mais com 'SpecialPage object has no attribute request_sync'. Inclui as correcoes do Encantamento da 1.9.2 (fluxo silencioso sem varredura de memoria e lista em duas colunas).",
+  "publicado": "2026-12-27T21:49:05+00:00",
   "patch": {
-   "de": "1.9.1",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.1-1.9.2.zip",
-   "sha256": "a44fa7d3745fd9d504ae1db06fd096c1b8eb575fb5618871404f96f179f6dbb7",
-   "tamanho": 6161013,
+   "de": "1.9.2",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.2-1.9.3.zip",
+   "sha256": "618c21a078a45eb87fb722a1bf51f682a00e7dcf6198466f8a7a0e79c6fc9f7d",
+   "tamanho": 6102290,
    "apagar": []
   }
  },
- "signature": "V8vJo_wz906txnAs1JCt7QfIIzsOKaAfu-yvrabMWIdqeUGxJfSL5GT8PloY8AJeUBPXD6Me3qT1aZ9fVVJ9Cg"
+ "signature": "wgmxfkF0RVQHBZTLT_2oOzQwbi4Y6OEePTeZgHe2LNhCeGIPB8c9JPfZK0C_ZYLRFFBFLa5C1eQpMRAr5atHAg"
 }
