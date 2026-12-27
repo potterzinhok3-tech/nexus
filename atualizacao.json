@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.8.7",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.8.7.exe",
-  "sha256": "15f74ede204d6493851fd6305576320b0c17792cfa3c20cee4e50c8ed560d897",
-  "tamanho": 92022072,
-  "notas": "Impregnacao: layout compacto para a lista de Pedacos Misticos aparecer (antes a tabela ficava com poucos pixels e sumia). Log local removido (mensagens continuam no LOG global).",
-  "publicado": "2026-12-27T15:24:08+00:00",
+  "versao": "1.9.0",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.0.exe",
+  "sha256": "8a899dfd9e1ab5861b8e0986a975d7cc189d9177c377fec314609aaa46b39f07",
+  "tamanho": 92093797,
+  "notas": "Sincronizado com Codex Time 1.5.129: novas abas Renovacao Geral, Anseio do Advento do Dragao Divino e Manifestacao de Habilidade; botao Vender marcadas (Reciclagem) em Pedras++ e Especial++; skip automatico de cutscenes/dialogos; novos catalogos e RPCs do motor. Correcoes da Antiguidade (provider 11/IDs) e Uniao Universal (Ciclo IV) mantidas.",
+  "publicado": "2026-12-27T19:27:47+00:00",
   "patch": {
-   "de": "1.8.6",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.8.6-1.8.7.zip",
-   "sha256": "19dfd949c8fbb83d23c9d3c0a68aa5f55649100e37996a7f9806626559a2e028",
-   "tamanho": 6038379,
+   "de": "1.8.7",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.8.7-1.9.0.zip",
+   "sha256": "59af7dfa8c1788629614f6370cd1fc8e6c65640ed39644f100bd2a595f8721e8",
+   "tamanho": 6186711,
    "apagar": []
   }
  },
- "signature": "uDQ-8osaih8PPUq6K7G1g9s8KO-H1EXI9Mx4DCeVCdx8Z2gEvf6o_rQGadtVfBlT9nsdOCmKais-3mcUtHPBBA"
+ "signature": "rmtK1BwLf84GHbKaFo_-dvJMMom8qwSTqUO1BxvvP-1tgqm87FiHqaVUej8wK6Lu3FR_P4ZmNwA0atRjC_UGAg"
 }
