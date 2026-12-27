@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.8.6",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.8.6.exe",
-  "sha256": "58720b991b7bbb4585fcd4b4860e24c84c4158349b581b0d0bf2d0ed9a62ddd6",
-  "tamanho": 92021762,
-  "notas": "Especial ++: quando um Pedaco Mistico ou Tesouro quebra, o app marca o item como quebrado e continua refinando os outros selecionados (normal e proporcional). Reconfere a leitura do inventario apos a quebra para nao abortar o lote.",
-  "publicado": "2026-12-27T15:08:57+00:00",
+  "versao": "1.8.7",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.8.7.exe",
+  "sha256": "15f74ede204d6493851fd6305576320b0c17792cfa3c20cee4e50c8ed560d897",
+  "tamanho": 92022072,
+  "notas": "Impregnacao: layout compacto para a lista de Pedacos Misticos aparecer (antes a tabela ficava com poucos pixels e sumia). Log local removido (mensagens continuam no LOG global).",
+  "publicado": "2026-12-27T15:24:08+00:00",
   "patch": {
-   "de": "1.8.5",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.8.5-1.8.6.zip",
-   "sha256": "4772b617f8443c648d080458bfa899be8d0651891af930934a345ab8f34736b6",
-   "tamanho": 6038579,
+   "de": "1.8.6",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.8.6-1.8.7.zip",
+   "sha256": "19dfd949c8fbb83d23c9d3c0a68aa5f55649100e37996a7f9806626559a2e028",
+   "tamanho": 6038379,
    "apagar": []
   }
  },
- "signature": "C58-FtFxo1jiFxS479rQn-FbJYm4pTilDbCfZDU1CcruVhj0JrQ5c6V76RAbvfnQQtC7gYcEGF1HzFe5_Zj-Aw"
+ "signature": "uDQ-8osaih8PPUq6K7G1g9s8KO-H1EXI9Mx4DCeVCdx8Z2gEvf6o_rQGadtVfBlT9nsdOCmKais-3mcUtHPBBA"
 }
