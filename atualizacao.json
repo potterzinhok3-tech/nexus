@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.8.2",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.8.2.exe",
-  "sha256": "fc35f2c9ed663bd0e0e69afaab2b67d654e57810ee219158cf88a831069685f2",
-  "tamanho": 92017144,
-  "notas": "Antiguidade agora le o estagio (grau) pelo consumo real e usa a tabela do jogo por etapa: Grau 10 consome Pedra de Aprimoramento Lendaria e Couro de Dragao Raro (nunca mais Incomum), promocao com materiais do grau certo e coluna Estagio na lista.",
-  "publicado": "2026-12-27T02:09:12+00:00",
+  "versao": "1.8.3",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.8.3.exe",
+  "sha256": "f179aad8654f743f3af92788ef2d8a182c039f3b6ef6bb0879dbe3e585d45532",
+  "tamanho": 92017278,
+  "notas": "Antiguidade agora le o estado real do jogo (grau e niveis) antes de executar, igual ao Uniao Universal, e envia o ID correto da classe (4001..4005). Corrige o envio para 3001 (outra classe) que consumia itens Incomum/Rara e nao mexia na sua Antiguidade de Grau 10.",
+  "publicado": "2026-12-27T12:17:46+00:00",
   "patch": {
-   "de": "1.8.1",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.8.1-1.8.2.zip",
-   "sha256": "07ab65101860a119b2727675cec9163e6221ef4af8a23651d30fdf4c52b21001",
-   "tamanho": 6034924,
+   "de": "1.8.2",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.8.2-1.8.3.zip",
+   "sha256": "ae50c2433543c9fcd3c85300bbdce4e2c709bb4ff42c63237c071c1fc48e8c19",
+   "tamanho": 6079325,
    "apagar": []
   }
  },
- "signature": "q-jiVBOJW202Qi7ZM4ffMFTTqQXtrWCuJ3tFzTjwhCbkkLvuOqMHQR2U_qa_k07l_PgCa1nuL3nqryMYw453CA"
+ "signature": "iwHtmBdyBeo6vgw7AWjcuMXAwdqVwq34370PjZ_G9i1gGsXC9gnDeDNeJAM7lYHGj_PkGb7rNi0MsfALQYYqDg"
 }
