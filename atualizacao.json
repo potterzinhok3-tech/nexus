@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.8.0",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.8.0.exe",
-  "sha256": "cc94263dfb4c84d7fe016037786ee74b23b7da2deed2d6bf0ec52db6d8a87965",
-  "tamanho": 91999336,
-  "notas": "1.8.0: novidades Codex Time 1.5.120 - nova aba Encantamento (nativo) com Encantar normal/Especial (ate SS), ate 2 atributos alvo (OU, pelo menos), leitura do resultado pendente no cliente, aplica quando acerta e cancela quando erra; Impregnacao atualizada com pendente/cancelar e ate 2 atributos alvo por etapa; Uniao Universal agora remove o Chi de Desordem automaticamente com Pontos de Aceleracao e retoma o treino, alem de acelerar a promocao do ciclo. 410 testes OK.",
-  "publicado": "2026-12-25T13:16:56+00:00",
+  "versao": "1.8.1",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.8.1.exe",
+  "sha256": "4c86484e25d93b57c0ec5fe20a81992e81d4c9470f4b80efae010fd0679d6885",
+  "tamanho": 92009250,
+  "notas": "Antiguidade corrigida: detecta o consumo real de materiais e promoção (antes toda tentativa era tratada como nível cheio), tela compacta sem botões sobrepostos com lista e registro legíveis em qualquer resolução, nomes de materiais e carteira corrigidos.",
+  "publicado": "2026-12-27T01:50:31+00:00",
   "patch": {
-   "de": "1.7.1",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.7.1-1.8.0.zip",
-   "sha256": "ea0791d6962a6771c6f8658976f5a62bcc92af5af5295df073bcc4c182514fbb",
-   "tamanho": 6070331,
+   "de": "1.8.0",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.8.0-1.8.1.zip",
+   "sha256": "29bae2ba63fb975eba44b041d6fa845704b65c8276da4fe5bb4c4212695509dd",
+   "tamanho": 6026392,
    "apagar": []
   }
  },
- "signature": "16VTSrzm4-w2FzAkvl3Lknx9v8Mu_zWU9xzaioBCg5-mtZzWI0wmjaRL6yU0ovu0cV38exHdfK8ozUfz1W7ZDg"
+ "signature": "8Alg2SA688cfdoeXCBvHkF2ZJyEHG3jQCN-gkLo_87aQ9EAjNPQeJgVX3NA4LMlYhVEKtCCnWaFm7yqRC-pTCQ"
 }
