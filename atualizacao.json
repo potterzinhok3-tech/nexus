@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.0",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.0.exe",
-  "sha256": "8a899dfd9e1ab5861b8e0986a975d7cc189d9177c377fec314609aaa46b39f07",
-  "tamanho": 92093797,
-  "notas": "Sincronizado com Codex Time 1.5.129: novas abas Renovacao Geral, Anseio do Advento do Dragao Divino e Manifestacao de Habilidade; botao Vender marcadas (Reciclagem) em Pedras++ e Especial++; skip automatico de cutscenes/dialogos; novos catalogos e RPCs do motor. Correcoes da Antiguidade (provider 11/IDs) e Uniao Universal (Ciclo IV) mantidas.",
-  "publicado": "2026-12-27T19:27:47+00:00",
+  "versao": "1.9.1",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.1.exe",
+  "sha256": "02baf62ae4e84c63eca143d05c42aca8e24710f51885e8f499d3732edbf7e249",
+  "tamanho": 92102616,
+  "notas": "Encantamento (nativo): layout compacto para a lista de equipamentos aparecer (barra compacta, cards menores e log local removido - mensagens no LOG global).",
+  "publicado": "2026-12-27T21:18:15+00:00",
   "patch": {
-   "de": "1.8.7",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.8.7-1.9.0.zip",
-   "sha256": "59af7dfa8c1788629614f6370cd1fc8e6c65640ed39644f100bd2a595f8721e8",
-   "tamanho": 6186711,
+   "de": "1.9.0",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.0-1.9.1.zip",
+   "sha256": "6f0fb63a7976276824165a8a87c8353439593424748be842dfc39834552bc6a2",
+   "tamanho": 6099224,
    "apagar": []
   }
  },
- "signature": "rmtK1BwLf84GHbKaFo_-dvJMMom8qwSTqUO1BxvvP-1tgqm87FiHqaVUej8wK6Lu3FR_P4ZmNwA0atRjC_UGAg"
+ "signature": "fFkHLrFKBDAiQzKnzvIZI8QI36aB9J44__KdNbx9P5YKE1MXg5cjEMOUYdcevm1pk0uu8F_TIRBWSDQYUgvLBQ"
 }
