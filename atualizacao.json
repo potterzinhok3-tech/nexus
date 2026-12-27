@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.8.5",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.8.5.exe",
-  "sha256": "f4f25360ab2876496b7c9a50b1e05a1c6843a9664bb0cdd0dbe5be13f30b5fc2",
-  "tamanho": 92021854,
-  "notas": "Corrige Uniao Universal: o ciclo IV (Amarelo - Protecao Unida) era rejeitado como 'No da Uniao Universal invalido' por um limite errado no ID (rel>=4000); agora aceita ate 4850 e treina os nos do ciclo IV normalmente.",
-  "publicado": "2026-12-27T14:23:26+00:00",
+  "versao": "1.8.6",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.8.6.exe",
+  "sha256": "58720b991b7bbb4585fcd4b4860e24c84c4158349b581b0d0bf2d0ed9a62ddd6",
+  "tamanho": 92021762,
+  "notas": "Especial ++: quando um Pedaco Mistico ou Tesouro quebra, o app marca o item como quebrado e continua refinando os outros selecionados (normal e proporcional). Reconfere a leitura do inventario apos a quebra para nao abortar o lote.",
+  "publicado": "2026-12-27T15:08:57+00:00",
   "patch": {
-   "de": "1.8.4",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.8.4-1.8.5.zip",
-   "sha256": "9c348dc7b1a6d5165a8d99492bbc0a3fbc65ec0c245074d296e72ea023b41ffb",
-   "tamanho": 6080058,
+   "de": "1.8.5",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.8.5-1.8.6.zip",
+   "sha256": "4772b617f8443c648d080458bfa899be8d0651891af930934a345ab8f34736b6",
+   "tamanho": 6038579,
    "apagar": []
   }
  },
- "signature": "tMbLjpNxwNlBnoom_EHFQjmdkogdYY19d9t1nVhMJ0EmANUB7t1ms-h_qvOBbl-JXXYmzSha2yes6drEQmVsBg"
+ "signature": "C58-FtFxo1jiFxS479rQn-FbJYm4pTilDbCfZDU1CcruVhj0JrQ5c6V76RAbvfnQQtC7gYcEGF1HzFe5_Zj-Aw"
 }
