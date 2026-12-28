@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.7",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.7.exe",
-  "sha256": "0d842f427e92560d56355d73c5df0f89df03c1b66b2b8ada032aebe994b2cfac",
-  "tamanho": 92119092,
-  "notas": "Codex: restaura a deteccao de classe pelo class_id da arma no inventario (campo removido no sync 1.5.129) e adiciona fallback de class_id no snapshot/provider 118. Volta a achar receitas da sua classe e registrar os codex com os materiais disponiveis. Inclui Encantamento com seletor de tipo/artefatos e protecao de itens travados.",
-  "publicado": "2026-12-28T11:41:34+00:00",
+  "versao": "1.9.8",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.8.exe",
+  "sha256": "fd760f86acd72676fe2398e034cb5122368dbb7fcb3eabcaa6625ff4563d776a",
+  "tamanho": 92117935,
+  "notas": "Codex: o inventario volta a devolver os materiais de fabricacao (others: mainType 9/20 e consumiveis sem ficha no catalogo de Codex), corrigindo o saldo 0 de Aco Raro/Quintessencia/Bugiganga/Escama/Couro e o 'sem material base' mesmo com materiais na bolsa; nomes dos materiais agora aparecem no log (catalogo de fabricacao). Inclui deteccao de classe (1.9.7).",
+  "publicado": "2026-12-28T12:09:19+00:00",
   "patch": {
-   "de": "1.9.6",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.6-1.9.7.zip",
-   "sha256": "baac98f03eafdd57a298a8f192cfbc3ca212dfb23cc2c40f5d40d8c360720d43",
-   "tamanho": 6165089,
+   "de": "1.9.7",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.7-1.9.8.zip",
+   "sha256": "3f29ec6bcf9601febc49d19f214acaaf232a4aeb57957ccaacee8c71a39e1ad5",
+   "tamanho": 6168039,
    "apagar": []
   }
  },
- "signature": "fdMI6roeKsdofGx1cOWovEkBOLa-HFzd9cBFVDrFzYR9EO2p5GBI_JRGH-MRgVSoMP7fAsZj9X8lPlkpHD4-BQ"
+ "signature": "B8GGx5B5z6BUE7KoUdQ8CNjLWRNKxgA6RFKwCoUvkGSqPELW4BtO23ppNsAAZBQ95Zv0HG1DmdpMR0phPIrGDQ"
 }
