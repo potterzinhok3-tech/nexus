@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.14",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.14.exe",
-  "sha256": "2f764c4eb66224fdbf0e1cfd8712bde0a8db435bdfc930e6cbf31d68bea21da8",
-  "tamanho": 92144594,
-  "notas": "Corrige o Desbloquear Advento do Dragao: a reabertura de uma aba ja aberta agora recebe o resultado pendente e envia o aceite (aplica se der 10 bolinhas ou descarta), limpando a tela para nao travar o cliente. Antes de rolar confere Material Lendario/Chave e Dragonsteel; modo Automatico usa Material do Dragao ou Chave (2x).",
-  "publicado": "2026-12-28T18:58:11+00:00",
+  "versao": "1.9.15",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.15.exe",
+  "sha256": "d3f7aa751666a15be9d129384e7cc39d031cf3a0ea30da5e3a4ec3c87ba462c0",
+  "tamanho": 92161976,
+  "notas": "Encantamento (nativo) agora inclui as Esferas da Alma (mainType 23 normais e 28 Ragnos): filtro Tipo > Esferas da Alma, atributos proprios do catalogo das esferas (sem Especial, nota ate S) e fluxo nativo soulPending/soulRoll/soulResolve/soulResult. Corrige tambem rotulos/travadas que falhavam nos testes.",
+  "publicado": "2026-12-28T23:13:46+00:00",
   "patch": {
-   "de": "1.9.13",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.13-1.9.14.zip",
-   "sha256": "706e676b8845e904faf73c0f14bed87e52f72fbf2c31dc0d826f51dccca6fc71",
-   "tamanho": 6197275,
+   "de": "1.9.14",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.14-1.9.15.zip",
+   "sha256": "ba4f3cb78a54b51679b45c2e2138bd68eafd58c4f00a63942832c04561a716a8",
+   "tamanho": 6152015,
    "apagar": []
   }
  },
- "signature": "eevBrklv4HmgUg8ELWRyu5UUlxpzc5UTOz4-rUxA8mDCrKjHm0p4ExLjQ-r0krjmL0Czi7x3-Y2b5OA689rOBA"
+ "signature": "JSILHXcF2o9iSdovokeVaTN2bb0ZLWEEG3n_cMqpxr37XlZgQIGxotlP7JPtHnbN8iBraMPjiBpMw8_uZJtZAw"
 }
