@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.6",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.6.exe",
-  "sha256": "af31be11e18af53d89ab473d25da99e832f3b9636561567613a6ac8ca00b89da",
-  "tamanho": 92117255,
-  "notas": "Encantamento: seletor de tipo na lista (Equipamentos / Artefatos / E.T. Traje / Ragnos / Todos), nomes completos dos status/atributos no painel esquerdo, status visivel, catalogo por variante (Artefato/E.T./Ragnos e Ragnos Mitico) e checagem de Pergaminho Ragnos. Inclui protecao de itens travados (1.9.5), refino (1.9.4), Reciclagem (1.9.3) e Encantamento silencioso (1.9.2).",
-  "publicado": "2026-12-28T02:19:03+00:00",
+  "versao": "1.9.7",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.7.exe",
+  "sha256": "0d842f427e92560d56355d73c5df0f89df03c1b66b2b8ada032aebe994b2cfac",
+  "tamanho": 92119092,
+  "notas": "Codex: restaura a deteccao de classe pelo class_id da arma no inventario (campo removido no sync 1.5.129) e adiciona fallback de class_id no snapshot/provider 118. Volta a achar receitas da sua classe e registrar os codex com os materiais disponiveis. Inclui Encantamento com seletor de tipo/artefatos e protecao de itens travados.",
+  "publicado": "2026-12-28T11:41:34+00:00",
   "patch": {
-   "de": "1.9.5",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.5-1.9.6.zip",
-   "sha256": "c4671e980148df39c22bc60866becf9279ff490b3800b91c1c8977824917723a",
-   "tamanho": 6112133,
+   "de": "1.9.6",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.6-1.9.7.zip",
+   "sha256": "baac98f03eafdd57a298a8f192cfbc3ca212dfb23cc2c40f5d40d8c360720d43",
+   "tamanho": 6165089,
    "apagar": []
   }
  },
- "signature": "mYNDtJlRIOM-Jqp4cRJUPGWqTf11RCLUeROM2_hq-Do8tmjWHbjmc79IlkkUcfKQqBBImaUTSm_6X492wNshCQ"
+ "signature": "fdMI6roeKsdofGx1cOWovEkBOLa-HFzd9cBFVDrFzYR9EO2p5GBI_JRGH-MRgVSoMP7fAsZj9X8lPlkpHD4-BQ"
 }
