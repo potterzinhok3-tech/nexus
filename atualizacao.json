@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.12",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.12.exe",
-  "sha256": "582c5c505ead6a94ee4a44e73e40d068b31bba43489c10c463068e2ceab03e1a",
-  "tamanho": 92129825,
-  "notas": "Renovacao Geral (Uniao Universal) e Anseio do Advento sem limite de 100 rolagens: rolam ate atingir o alvo ou clicar em Parar. Inclui Manifestacao sem limite (1.9.11) e correcoes do fluxo da Manifestacao (1.9.10).",
-  "publicado": "2026-12-28T16:44:13+00:00",
+  "versao": "1.9.13",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.13.exe",
+  "sha256": "07649c5aa2aa0e6ace6d1a44165d75f9b9b2bcbfea2105f21c88d4187cd2843e",
+  "tamanho": 92141271,
+  "notas": "Novo Desbloquear Advento do Dragao (aba acima do Anseio do Advento): rola com material Lendario (ou Chave do Dragao Divino 2x) ate a aba atingir 10 bolinhas, sem limite de rolagens. Anseio do Advento segue sem limite de 100 rolagens.",
+  "publicado": "2026-12-28T18:29:17+00:00",
   "patch": {
-   "de": "1.9.11",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.11-1.9.12.zip",
-   "sha256": "3aef2203cea3bfbd2da1aae682f0c26bfd2376d2337ea9d61f06c410d70c67ab",
-   "tamanho": 6115649,
+   "de": "1.9.12",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.12-1.9.13.zip",
+   "sha256": "da696a2d708ca0fd483579447cda536644dffbf50e5bf49750f78e2f9c4af1fe",
+   "tamanho": 6192700,
    "apagar": []
   }
  },
- "signature": "n8m3kQA5Hm_0vj9TL_D2RL0fmd4AXGLpJWW4s0KO1cUSXT9g0QsjZvgWtDuPMxjPlQc1ediyDvBP-K6aH4vFAg"
+ "signature": "dwCTs-dzGEBjo3cThAwGXGqoTQeW1GrCYByGgMA3TkwLEeAbcXFbo4aLdpbkBAVBD9kGiieUTiUjNQFD-W2KCg"
 }
