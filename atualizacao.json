@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.4",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.4.exe",
-  "sha256": "303b0f73cc44b719eca183f59fdf9c207240d2c09764496eccc5b0a4484cdff7",
-  "tamanho": 92099539,
-  "notas": "Pedras++/Especial++: refino fecha a janela de resultado antes de cada envio e usa sonda leve (special-poll) para confirmar; acaba o erro intermitente de 'nao foi possivel confirmar o refinamento' mesmo com recursos. Inclui as correcoes da Reciclagem (1.9.3) e do Encantamento (1.9.2).",
-  "publicado": "2026-12-28T01:55:13+00:00",
+  "versao": "1.9.5",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.5.exe",
+  "sha256": "4bae0f10defd95c26532e20966cb42cf160ef5d21e9c93762667cb8fa38ecd1e",
+  "tamanho": 92115337,
+  "notas": "Itens travados com cadeado agora sao protegidos: nao sao refinados em Pedras++/Especial++ (aparecem com cadeado na lista e sao ignorados ao selecionar/iniciar) e nao sao vendidos em Vender marcadas (filtro na leitura, em cada lote e no agente). Inclui as correcoes do refino (1.9.4), Reciclagem (1.9.3) e Encantamento (1.9.2).",
+  "publicado": "2026-12-28T02:12:37+00:00",
   "patch": {
-   "de": "1.9.3",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.3-1.9.4.zip",
-   "sha256": "dc1a630f5042ea03cfbbbd161c07d87fae5043e4789cb680b2a44d3258c32ca3",
-   "tamanho": 6109486,
+   "de": "1.9.4",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.4-1.9.5.zip",
+   "sha256": "e5ab04f844ba8d9a6ba1fe6fe603586027ff75985feaf18e2e99ad74005377fb",
+   "tamanho": 6160543,
    "apagar": []
   }
  },
- "signature": "cC-VddlkVcwthZySo-_PScyt4OVsFU1mPplmWUlraVK8Q3R22BVbrYi0xDwZKGgr4BDOS12QDIVuNaYAtl2SBA"
+ "signature": "MOe7EO7rVdZKMAHlDW_kfdzw1uNcXFpkYytm5Jdg7ab493I-Vg2FvViKeYIkK6vhXfA4jREBXhr88RdMFhTTAg"
 }
