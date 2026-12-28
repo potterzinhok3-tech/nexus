@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.10",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.10.exe",
-  "sha256": "5b1e8bfc7d42235520a78b2ea629dad84d9beb3499ee9eaa414654a90cc000ce",
-  "tamanho": 92118952,
-  "notas": "Manifestacao de Habilidade: fluxo de rolagem/sincronizacao da referencia (limpa pendente antigo, aceita pendente sem exigir uid do popup, manifestSync roll/decide/end, confirmacao do efeito por effect_sig, retries no aplicar/cancelar). Corrige 'A rolagem nao gerou resultado pendente'.",
-  "publicado": "2026-12-28T12:47:40+00:00",
+  "versao": "1.9.11",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.11.exe",
+  "sha256": "45b7229646ff025222e78b941b95bcec4c5ca59c955906a667c596b29084bd8b",
+  "tamanho": 92121423,
+  "notas": "Manifestacao de Habilidade sem limite de 100 rolagens: rola ate atingir o alvo (ou parar no botao Parar). Inclui o fluxo de rolagem/sincronizacao da 1.9.10.",
+  "publicado": "2026-12-28T12:56:13+00:00",
   "patch": {
-   "de": "1.9.9",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.9-1.9.10.zip",
-   "sha256": "27228d584204c111d187f976d6bdab31190247617eadbc5fa8b128c5ff04eb1f",
-   "tamanho": 6115897,
+   "de": "1.9.10",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.10-1.9.11.zip",
+   "sha256": "7d3cc3a565b083987aff663330b77da81d4389c52f5180405a45d09cd26cfa88",
+   "tamanho": 6115848,
    "apagar": []
   }
  },
- "signature": "3h5lTKI71Fh0c0vhtb5QpH6nsHJvCdsJ6s8-53FD_jclF5X7eStCBse7WNAcwcYipWKw86_tsCQEQmRRiB6NDw"
+ "signature": "toSRv-SgTmSQwwnZgRN1XSU8vuQvae4FPRFLKxEN4Ld0QBH6Yqf0oQ9wNXGLBZ9yvyNlzT5MC7lxFcmi9sk9Aw"
 }
