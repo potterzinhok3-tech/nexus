@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.17",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.17.exe",
-  "sha256": "7bbfa4c6f3474bff763bbf3bb6149b2e94f9029b4638c47e3b053e8b3b6db541",
-  "tamanho": 92171874,
-  "notas": "Refino Especial (Pedras ++/Especial ++): depois de uma quebra, fecha o aviso extra de item destruido que o jogo abre (com ESC de reserva) antes do proximo envio, rele o inventario ate a leitura ficar completa e trata item sumido como quebra, evitando o erro de confirmacao/Aco Negro sem gastar recursos.",
-  "publicado": "2026-12-29T00:53:12+00:00",
+  "versao": "1.9.18",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.18.exe",
+  "sha256": "b26c73094bcda1da8408e8623937ebcdbcdd66b9cce1cfee822532c06b959bee",
+  "tamanho": 92165426,
+  "notas": "Corrige o cadeado: o app agora le o campo certo do item (aparece o cadeado na lista, Travadas no rodape, itens travados nao podem ser marcados/refinados/vendidos). No refino, itens travados sao pulados (fim do erro de Aco Negro apos o servidor recusar item bloqueado). Na venda de marcadas, itens travados sao ignorados, a confirmacao espera o lote inteiro e vendas parciais sao informadas corretamente.",
+  "publicado": "2026-12-29T01:35:27+00:00",
   "patch": {
-   "de": "1.9.16",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.16-1.9.17.zip",
-   "sha256": "1fc572dab49dfda252cd89e797df3530417041c303dd43197c7596b96982e4d5",
-   "tamanho": 6220364,
+   "de": "1.9.17",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.17-1.9.18.zip",
+   "sha256": "23ba91948597b3b8c0a2667f0ff3d4b66720c13f7edf04c9d62f8544e27d2215",
+   "tamanho": 6160902,
    "apagar": []
   }
  },
- "signature": "93IXyAbwsECanclRuFAGwf6MunFo5vUs8FRXED0vzm3pQvJxcroL3zkc8sCiW3WgzT6IEDfTC6JUp3ttHomsCA"
+ "signature": "l5cnID93H65ziL37_EDsiWU30Uf51JKQEZcyr2fcuDxlrpXOoFalGnNhy2s_4Xi2xDWaRm8RQW7aYg-V-XEmBw"
 }
