@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.23",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.23.exe",
-  "sha256": "1419c4304e355106a53ddbfb4fbc9368702df88ddcd5dea2a27e25ba8f594cfb",
-  "tamanho": 92166742,
-  "notas": "Codex: o registro nao zera mais as pedras e o saldo na tela; o snapshot devolve bolsa completa e a pagina preserva pedras/materiais em resposta parcial. Corrige o 'sem pedra' em massa depois de registrar um item.",
-  "publicado": "2026-12-29T12:26:24+00:00",
+  "versao": "1.9.24",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.24.exe",
+  "sha256": "34ed6de75e2f709dd7dbd9dedd1daa7680f627a5e851b4010f556dfa3fc8b31b",
+  "tamanho": 92165403,
+  "notas": "Cliente novo de 29/12 (10bc871c): perfis nativos do Codex, registro, fabricacao, composicao e raides remapeados para o build atual; corrige o erro 'Os bytes da funcao carregada diferem do perfil'.",
+  "publicado": "2026-12-29T22:01:47+00:00",
   "patch": {
-   "de": "1.9.22",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.22-1.9.23.zip",
-   "sha256": "926d7c0003c90ee361946b4c0930d3c56061b03e2285225903a78f8446996107",
-   "tamanho": 6167065,
+   "de": "1.9.23",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.23-1.9.24.zip",
+   "sha256": "67d8a17f319a9fd9347904d225cc54540e71d61983844668d78a79ab10e0dbe8",
+   "tamanho": 7121575,
    "apagar": []
   }
  },
- "signature": "8a2qHYxMXiVvdVlHiB6coK87XjFR5Hp4iTVWmLIdze_wRqseOW8Lqb-bOkXnK-uQtbhbEVewOEAr5s_Pj1CzBA"
+ "signature": "EasPsrJbxIFjFo5qzyLGoQNw559AuIfGGXQBoyxn4F8Bz0_XtdYI6rWMSLtRD7wmDYHjKqabPGk79VuwxPtdAg"
 }
