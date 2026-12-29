@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.18",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.18.exe",
-  "sha256": "b26c73094bcda1da8408e8623937ebcdbcdd66b9cce1cfee822532c06b959bee",
-  "tamanho": 92165426,
-  "notas": "Corrige o cadeado: o app agora le o campo certo do item (aparece o cadeado na lista, Travadas no rodape, itens travados nao podem ser marcados/refinados/vendidos). No refino, itens travados sao pulados (fim do erro de Aco Negro apos o servidor recusar item bloqueado). Na venda de marcadas, itens travados sao ignorados, a confirmacao espera o lote inteiro e vendas parciais sao informadas corretamente.",
-  "publicado": "2026-12-29T01:35:27+00:00",
+  "versao": "1.9.19",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.19.exe",
+  "sha256": "d04b46ba6f3ac156e49549087a0dfbf2b0ee1282baa2a401ee439bc53404e979",
+  "tamanho": 92176786,
+  "notas": "Incenso e Promessa sem travamento: o resultado do incense (139) agora fecha fora dos hooks do jogo, e as promessas fecham pelo gerenciador nativo (sem ESC/teclas sinteticas), com espera pela animacao. O cliente nao fica mais preso durante a coleta.",
+  "publicado": "2026-12-29T11:29:50+00:00",
   "patch": {
-   "de": "1.9.17",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.17-1.9.18.zip",
-   "sha256": "23ba91948597b3b8c0a2667f0ff3d4b66720c13f7edf04c9d62f8544e27d2215",
-   "tamanho": 6160902,
+   "de": "1.9.18",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.18-1.9.19.zip",
+   "sha256": "3524007a8d8cd8528607b6bba2286a584b8bb8aba4fb498b38d8c8717fbebcca",
+   "tamanho": 6178866,
    "apagar": []
   }
  },
- "signature": "l5cnID93H65ziL37_EDsiWU30Uf51JKQEZcyr2fcuDxlrpXOoFalGnNhy2s_4Xi2xDWaRm8RQW7aYg-V-XEmBw"
+ "signature": "98LqbOrFBP-ACNi3Qb_LkkF9hHzOkLvLnURoH9kehz0_3lQxq2_ZjZdFUdO6vF6GedxhtmZOjAs3fCoCCUpEAA"
 }
