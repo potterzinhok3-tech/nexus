@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.20",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.20.exe",
-  "sha256": "36e7d89a66fa23259a2679e3954b9e3dc2bc142bff930b5fa8933be96ccaa246",
-  "tamanho": 92169727,
-  "notas": "Codex: corrige o aprimoramento que ficava preso depois de confirmar com a tela de resultado aberta (Aguarde a confirmacao anterior). Agora fecha a tela, libera o pending e aproveita o recibo confirmado para seguir com os aprimoramentos e registros.",
-  "publicado": "2026-12-29T11:40:43+00:00",
+  "versao": "1.9.21",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.21.exe",
+  "sha256": "76024ac637ca3bb3f265ff2e07ea9ea574b6375dc61f769a3b4ed7c9a2fc2523",
+  "tamanho": 92175273,
+  "notas": "Codex: corrige o erro interno NameError MODO_LABEL quando falta a pedra de um modo (ex.: pedra do dragao/mistica); agora marca a tarefa como sem pedra e continua a automacao.",
+  "publicado": "2026-12-29T11:53:15+00:00",
   "patch": {
-   "de": "1.9.19",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.19-1.9.20.zip",
-   "sha256": "26b88bfcb60b9d93311dff3204a7abb26eb07acdbad2c2864893afb82bd3c78d",
-   "tamanho": 6166067,
+   "de": "1.9.20",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.20-1.9.21.zip",
+   "sha256": "a5a765d4f592824cbc46e4a158e6d8d7cba8f175c74bb89673fca5c0edfba86d",
+   "tamanho": 6160490,
    "apagar": []
   }
  },
- "signature": "kIAk6fPs6MMZqWjH8h-TEtpAveIsnDkWs11aC0EyPR5Wt5QDGen8wedUSFEyYTlwxFBuWwpQXe-ToDpY11UXCA"
+ "signature": "m0LXe4PGVUmaytN_IXb_cFAcA1ueB_m1F0lgLbJ4C5LZxRbB193KxtUeCCpcNO7YwlPNFvknjvYdKlE3Wdy7Aw"
 }
