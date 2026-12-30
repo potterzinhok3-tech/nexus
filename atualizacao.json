@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.30",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.30.exe",
-  "sha256": "a62203269e897e63c37d442279721afd7442701fe870c4be9e1e32fe55f4663e",
-  "tamanho": 92201427,
-  "notas": "Codex: detecta a classe do personagem mesmo sem arma equipada (snapshot class_id + fichas vivas) e corrige o planejamento do Codex de Servidor (sem_classe).",
-  "publicado": "2026-12-30T04:39:42+00:00",
+  "versao": "1.9.31",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.31.exe",
+  "sha256": "dd000ee59af8afc37b70de2614ea0ae3ae91995da8d1740460bb8070e508daed",
+  "tamanho": 92203342,
+  "notas": "Codex: ritmo entre operacoes (respiro apos fabricar/aprimorrar/registrar), fim das rajadas de consultas de receita e throttle da sessao nativa para evitar erro critico/desconexao no servidor.",
+  "publicado": "2026-12-30T04:56:26+00:00",
   "patch": {
-   "de": "1.9.29",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.29-1.9.30.zip",
-   "sha256": "ffd89f261d5eb36c7358eff214a87a719ba53494e4714ab640a5a240c00e62b9",
-   "tamanho": 6191684,
+   "de": "1.9.30",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.30-1.9.31.zip",
+   "sha256": "fb6601ee5bca7a243c089bf3132f085353d7d75915f2b5ccbc2844a2cd439593",
+   "tamanho": 6192178,
    "apagar": []
   }
  },
- "signature": "gSOlW3TbZiwOVLlj8xSSIbUhkrlL1vOKrhsjrwI8Q7TKYMNXi5SJvyVphpmcOO7AKzvSqRiWiVV7Jjjgx1ZNCQ"
+ "signature": "Rx1sVBE1yGCn-BiGj9BvxNjUZ7G1vrUyj3xXH1Fx5mw3AJIvX-BQaVhNIaOi2OEvqeYv0ae8nxrMGHFY9ctJBQ"
 }
