@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.31",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.31.exe",
-  "sha256": "dd000ee59af8afc37b70de2614ea0ae3ae91995da8d1740460bb8070e508daed",
-  "tamanho": 92203342,
-  "notas": "Codex: ritmo entre operacoes (respiro apos fabricar/aprimorrar/registrar), fim das rajadas de consultas de receita e throttle da sessao nativa para evitar erro critico/desconexao no servidor.",
-  "publicado": "2026-12-30T04:56:26+00:00",
+  "versao": "1.9.32",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.32.exe",
+  "sha256": "65731116d6bc969546548414919d252f023e2258853aa2b0a47c96a03687a2f8",
+  "tamanho": 92200214,
+  "notas": "Impregnacao: le o resultado pendente no widget 0x9a do cliente 10bc871c (lookup 0x1aa3eb0) e espera as opcoes chegarem apos o consumo da tabuleta.",
+  "publicado": "2026-12-30T13:37:56+00:00",
   "patch": {
-   "de": "1.9.30",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.30-1.9.31.zip",
-   "sha256": "fb6601ee5bca7a243c089bf3132f085353d7d75915f2b5ccbc2844a2cd439593",
-   "tamanho": 6192178,
+   "de": "1.9.31",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.31-1.9.32.zip",
+   "sha256": "2650d865c806b866be991bfc6e7d289c8617f4c47dc1dcd76fc7ae1a6c8314e2",
+   "tamanho": 6244575,
    "apagar": []
   }
  },
- "signature": "Rx1sVBE1yGCn-BiGj9BvxNjUZ7G1vrUyj3xXH1Fx5mw3AJIvX-BQaVhNIaOi2OEvqeYv0ae8nxrMGHFY9ctJBQ"
+ "signature": "SyWevYorbzoOqmiCC--hjx8NjKz4K8wW__ExNhc0U311jAb-hRh3N4cxwNofxDzTz-pyup63iwE-YEdFyaErBg"
 }
