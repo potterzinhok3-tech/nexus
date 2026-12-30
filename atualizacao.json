@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.32",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.32.exe",
-  "sha256": "65731116d6bc969546548414919d252f023e2258853aa2b0a47c96a03687a2f8",
-  "tamanho": 92200214,
-  "notas": "Impregnacao: le o resultado pendente no widget 0x9a do cliente 10bc871c (lookup 0x1aa3eb0) e espera as opcoes chegarem apos o consumo da tabuleta.",
-  "publicado": "2026-12-30T13:37:56+00:00",
+  "versao": "1.9.33",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.33.exe",
+  "sha256": "2f25cc220d70c39eb331f7b479c84ac0f91b8ea4a0dba49dce91f63eef2299b0",
+  "tamanho": 92197662,
+  "notas": "Encantamento: espera o vetor de notas/resultado completar antes do rebuild e refaz o rebuild se as notas chegarem em etapas (corrige o erro intermitente de 'vetor antigo').",
+  "publicado": "2026-12-30T15:27:40+00:00",
   "patch": {
-   "de": "1.9.31",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.31-1.9.32.zip",
-   "sha256": "2650d865c806b866be991bfc6e7d289c8617f4c47dc1dcd76fc7ae1a6c8314e2",
-   "tamanho": 6244575,
+   "de": "1.9.32",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.32-1.9.33.zip",
+   "sha256": "68a16f08ad17e4a33ab768e031d043be5168abfc4478a9a5cccc1fda7b500f04",
+   "tamanho": 6187908,
    "apagar": []
   }
  },
- "signature": "SyWevYorbzoOqmiCC--hjx8NjKz4K8wW__ExNhc0U311jAb-hRh3N4cxwNofxDzTz-pyup63iwE-YEdFyaErBg"
+ "signature": "EKMnavemoy6qyEraeP814ujEZSRs3oE5Uj3BAFjJp6HymYzzjEdZPXHTwh4KMyDL5WYLDu7SZapCMPloELKFCw"
 }
