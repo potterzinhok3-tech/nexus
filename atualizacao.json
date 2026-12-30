@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.35",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.35.exe",
-  "sha256": "b8c90ffe9e06f7d02400f40872ca53c873cefeb95b87077e645f8b440f795bd5",
-  "tamanho": 92207178,
-  "notas": "Encantamento: corrige o NameError _note_ids da espera pos-rebuild e refaz o rebuild enquanto o pendente nao bate com as notas.",
-  "publicado": "2026-12-30T15:55:36+00:00",
+  "versao": "1.9.36",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.36.exe",
+  "sha256": "8deb6fcf6fd41f4813b636050a6580084bef2980918a230a59e6f2b32444ffa8",
+  "tamanho": 92203644,
+  "notas": "Encantamento: rebuild forca o modo de 10 opcoes (independe da aba aberta no jogo) e restaura o estado da tela; corrige o erro de 'vetor antigo' com 4 de 10 opcoes.",
+  "publicado": "2026-12-30T16:10:14+00:00",
   "patch": {
-   "de": "1.9.34",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.34-1.9.35.zip",
-   "sha256": "28b496ac3bf712e008477b08a76960a577ab9daf425d737de32670095ff33564",
-   "tamanho": 6187880,
+   "de": "1.9.35",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.35-1.9.36.zip",
+   "sha256": "6edc1f1d39b31c150a23904f4b7961d1d3be430669ed71a72a5671e86611e6fe",
+   "tamanho": 6246271,
    "apagar": []
   }
  },
- "signature": "BmSbHuzxDozQCSDMHSdvcerU1YEzLqB8N-S8ZCI84egaZPt9S_5X1Li7lZblgY53DRiCrGUqCMvWf4tD6bMZCQ"
+ "signature": "vGYDWHy88zePzwZudgsXt56y797zh3Qw-gjJbXBIfUoGkGzGkObxaCvPSN3O0kdQRr_v7POnYKkY7wlbgK6QBQ"
 }
