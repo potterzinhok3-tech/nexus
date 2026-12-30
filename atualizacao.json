@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.28",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.28.exe",
-  "sha256": "9110566b815e46c910902ea3a0f88a8556890eadb06ea11e0203ea01633d26e9",
-  "tamanho": 92192318,
-  "notas": "Especial++/Pedras++ no cliente novo: Aprimorar e Vender marcadas corrigidos (remapeados os wrappers do cliente 10bc871c).",
-  "publicado": "2026-12-30T02:52:00+00:00",
+  "versao": "1.9.29",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.29.exe",
+  "sha256": "50b7659ba7d6e56f5cc04c29be5eebdc07d23fad8e895e49f98a42f1631dd26a",
+  "tamanho": 92195912,
+  "notas": "Corrige o remapeamento geral de funcoes/perfis para o cliente 10bc871c (raide, tarefas, texas, renascimento, missao principal e codex) e o Codex de Servidor por classe.",
+  "publicado": "2026-12-30T04:23:16+00:00",
   "patch": {
-   "de": "1.9.27",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.27-1.9.28.zip",
-   "sha256": "6ca0772bd77816595810e24d082055a836c45b5b93fce578965e2a54d98881e4",
-   "tamanho": 6239275,
+   "de": "1.9.28",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.28-1.9.29.zip",
+   "sha256": "1821f762b9607f329c7a9101ec60dabaf54678a0d7383b2f9945e5aef358fb5b",
+   "tamanho": 6272797,
    "apagar": []
   }
  },
- "signature": "PIF6eFhOuOcURMletp03Iya2L62Knn8RH-cmEro8kKPS0b0UDSd3ipzyoVM5XGGE4U7UttjpGleudIK75GmDBw"
+ "signature": "ksCILxdF3fAWTO6U2-2iLohrxZsGfVlUKfDAQTvQxvPj59d3ZHnYfZqTb2LrOkA32N7Vy8juccTTuxsjNaDYAw"
 }
