@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.33",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.33.exe",
-  "sha256": "2f25cc220d70c39eb331f7b479c84ac0f91b8ea4a0dba49dce91f63eef2299b0",
-  "tamanho": 92197662,
-  "notas": "Encantamento: espera o vetor de notas/resultado completar antes do rebuild e refaz o rebuild se as notas chegarem em etapas (corrige o erro intermitente de 'vetor antigo').",
-  "publicado": "2026-12-30T15:27:40+00:00",
+  "versao": "1.9.34",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.34.exe",
+  "sha256": "35dbcec067b8ab8d51f1f9d33a33dec52198c8c08a33b268edf2c1e40330bebf",
+  "tamanho": 92205112,
+  "notas": "Selecao de cliente: prioriza o Mir4G com janela principal, marca processos sem janela e evita conectar ao PID fantasma.",
+  "publicado": "2026-12-30T15:46:16+00:00",
   "patch": {
-   "de": "1.9.32",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.32-1.9.33.zip",
-   "sha256": "68a16f08ad17e4a33ab768e031d043be5168abfc4478a9a5cccc1fda7b500f04",
-   "tamanho": 6187908,
+   "de": "1.9.33",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.33-1.9.34.zip",
+   "sha256": "99378a2a593525529ae9afe3039a18ccfade91fe552412bdb85fc9ee3fdfd790",
+   "tamanho": 6188730,
    "apagar": []
   }
  },
- "signature": "EKMnavemoy6qyEraeP814ujEZSRs3oE5Uj3BAFjJp6HymYzzjEdZPXHTwh4KMyDL5WYLDu7SZapCMPloELKFCw"
+ "signature": "9iFNLWp1u0XJA_4-nzcjfKWVRFykdsaMKTlwDQeq5z3zENdmy7S9Nkv3pX-ZB9qtLmqN-O2j-uE_4OWPQouIBA"
 }
