@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.27",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.27.exe",
-  "sha256": "8545c1b34d8a653005544914a5380e3dc523b6dc7baf589362cabfee44c5ba5f",
-  "tamanho": 92200827,
-  "notas": "Encantamento: Bloqueio de status (travar ate 2 status atuais e roletar o resto), ids compactos do Encantar normal e correcoes do cliente novo.",
-  "publicado": "2026-12-30T00:51:18+00:00",
+  "versao": "1.9.28",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.28.exe",
+  "sha256": "9110566b815e46c910902ea3a0f88a8556890eadb06ea11e0203ea01633d26e9",
+  "tamanho": 92192318,
+  "notas": "Especial++/Pedras++ no cliente novo: Aprimorar e Vender marcadas corrigidos (remapeados os wrappers do cliente 10bc871c).",
+  "publicado": "2026-12-30T02:52:00+00:00",
   "patch": {
-   "de": "1.9.26",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.26-1.9.27.zip",
-   "sha256": "44481a34d9b7156fe927ef013de241e89e5165703726b8a1e0702d8bd03667a3",
-   "tamanho": 6240929,
+   "de": "1.9.27",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.27-1.9.28.zip",
+   "sha256": "6ca0772bd77816595810e24d082055a836c45b5b93fce578965e2a54d98881e4",
+   "tamanho": 6239275,
    "apagar": []
   }
  },
- "signature": "Vt8mJn2YmShqAMRfyNK7Jksi1rcoxucInR7kq_jNa3GoT4oUhZVM126P4beiaS35UNPPGV8FQ0_Cf32Wf-Q7BA"
+ "signature": "PIF6eFhOuOcURMletp03Iya2L62Knn8RH-cmEro8kKPS0b0UDSd3ipzyoVM5XGGE4U7UttjpGleudIK75GmDBw"
 }
