@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.48",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.48.exe",
-  "sha256": "bc41e4d5112c0fb92f1983bc56d684ce6f3348799d96beeb3c53d2b954b20a08",
-  "tamanho": 92239551,
-  "notas": "Invocoes: nova opcao 100+10 (100 bilhetes = 110 invocoes em 10 lotes sequenciais de 10+1, como no jogo); com Repetir, ao sobrar menos de 100 bilhetes o app gasta o resto em lotes de 11 e depois de 1 ate acabar.",
-  "publicado": "2026-12-31T19:06:02+00:00",
+  "versao": "1.9.49",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.49.exe",
+  "sha256": "38e0b610eb27fe6d2e8d2fd1d516b6f9529abbe042e4331c2d976b6110b18d69",
+  "tamanho": 92231410,
+  "notas": "Bosses: nova categoria World Boss com os mapas dos world bosses (Krukan, Nerkan, Helbar, Turkan, Utukan e Drakazan) e teleporte direto ja habilitado ao clicar no boss.",
+  "publicado": "2026-12-31T19:21:07+00:00",
   "patch": {
-   "de": "1.9.47",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.47-1.9.48.zip",
-   "sha256": "7fba0873001fc7d77cbd246bafe06bfae5ee789a0434866b0654caa526a8b7f3",
-   "tamanho": 6227544,
+   "de": "1.9.48",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.48-1.9.49.zip",
+   "sha256": "ddc8531e774c903c3b3953f065ff5e06c403c7b106f87c709d643bb04c9481c5",
+   "tamanho": 6219719,
    "apagar": []
   }
  },
- "signature": "PTH2D0XVZVtY9trVlq2w5ExPtofx6DItnZ5ABIVHezz0xCtmhSAjnDIzzPrQBqfIVAtTitVFDzwwtCmQntlyAg"
+ "signature": "7vYJhT6T91hyuEKRhAHDk8oi7sARi5PvUpgxoBWF3iDcoOfJvfcI7WBdLYrJxbxV8ZkRNgdNzsZjLhk6MwshAA"
 }
