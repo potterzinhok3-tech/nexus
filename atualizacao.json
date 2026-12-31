@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.53",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.53.exe",
-  "sha256": "74c1c85c37ad71c6bf616684bff2f231faca4fcebd71c68b58b736b7f0bcdcfd",
-  "tamanho": 92259899,
-  "notas": "Missao Principal: corrige o avanco de dialogos (widgets atuais 582/583 e controlador da conversa capturado no inicio do dialogo + fallback). Cutscenes seguem sendo puladas.",
-  "publicado": "2026-12-31T21:57:46+00:00",
+  "versao": "1.9.54",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.54.exe",
+  "sha256": "cd4ba8fe05073fdf795e2e76d7b1837b04253537a370ce69fde3e444eb211f2a",
+  "tamanho": 92255048,
+  "notas": "Missao Principal: avanca o dialogo com cliques no centro da tela (como o jogador faz), sem chamadas nativas que travavam o cliente. Cutscenes e SmallTalk seguem automaticos.",
+  "publicado": "2026-12-31T22:09:36+00:00",
   "patch": {
-   "de": "1.9.52",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.52-1.9.53.zip",
-   "sha256": "6ad42645a30c7249e2f2c11b88c7beba60b3bc89fc1e6cb066e3e54c8a203c73",
-   "tamanho": 6234602,
+   "de": "1.9.53",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.53-1.9.54.zip",
+   "sha256": "ebb2d2e5ca15acb8d25f11482029d268967673c70684770f6f3c40c36de38a58",
+   "tamanho": 6237506,
    "apagar": []
   }
  },
- "signature": "tgcAy1lOmzuWcLUc0gAcl7rddCf0dLkGAruuoqOL9f3PkLlr0xvQlRlCazjhYMGZMsWa6FdhambQSISmSRoBAQ"
+ "signature": "N_OJxHOK2GBeFGPbIy4A10CdJMu3bEmMV6cTzyN40u5z9fjeTEnTtMo9eDNSjXaSb7TNXpvWfJ1uixjliho5Dg"
 }
