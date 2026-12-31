@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.46",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.46.exe",
-  "sha256": "98db8d190c6077787f983476571129327413b8d630656da418f6c2bae2ee9848",
-  "tamanho": 92232835,
-  "notas": "Bosses: clique no boss (ou duplo clique) e use Teleportar para o mapa do boss; 29 bosses de mundo e 3 do Santuario Secreto ligados ao mapa/ponto do catalogo nativo, com confirmacao antes de teleportar.",
-  "publicado": "2026-12-31T18:17:36+00:00",
+  "versao": "1.9.47",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.47.exe",
+  "sha256": "0b8726f46984e369a5d27876ec42f076db4c95969e6934deb7109ef2288dda49",
+  "tamanho": 92235038,
+  "notas": "Corrige o teleporte da aba Bosses: o warp nao depende mais da leitura completa de loja/doacoes (que falhava com Classe inesperada); confirma mapa e posicao do boss direto.",
+  "publicado": "2026-12-31T18:39:57+00:00",
   "patch": {
-   "de": "1.9.45",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.45-1.9.46.zip",
-   "sha256": "f06722cc0497023ffc96ccfb5ad12816ca92b19d7254467bf4039f85c9c2fb1e",
-   "tamanho": 6227689,
+   "de": "1.9.46",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.46-1.9.47.zip",
+   "sha256": "0db40264d470bde89d32f3bbfd38980da807bddcfbfb3a4f3660a2cdd6645185",
+   "tamanho": 6224344,
    "apagar": []
   }
  },
- "signature": "uq1_t6FpnDxDzwt91lxg9wfzqjuwaOg5CZqt7pPWx0o1H_OjQB727talQ0XDJ7VEQ5_QcQTa5UUupl3msOmUDg"
+ "signature": "HJOQldDJkYtMRO5z2D0owJW3Jdq4BVT80GhVpJgN8THX_vbSqJx-MN0ZALw6cdCEza8LlvA2C35GCOx7LwioAg"
 }
