@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.51",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.51.exe",
-  "sha256": "d3de85b036fae24c7ad72b1b384ca54c89954199c4b3f32833c9935b2ff1b1c5",
-  "tamanho": 92256245,
-  "notas": "Inicio: check para acionar 'Correr' automaticamente durante o deslocamento (tecla T). Correcao do cliente que nao abria (perfil de token standard removido; usa spirit/auto). Bosses World Boss 4F e Missao Principal (HUD 241) seguem separados.",
-  "publicado": "2026-12-31T20:53:05+00:00",
+  "versao": "1.9.52",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.52.exe",
+  "sha256": "48512a91a47a2116aab6c5003a1d75797ea518587be84a9abe673099d377ad7f",
+  "tamanho": 92257108,
+  "notas": "Missao Principal: avanca conversas e pula cutscenes automaticamente (agente nativo atualizado para o cliente atual + check 'Avancar conversas e pular cutscenes' na pagina Missoes Principais).",
+  "publicado": "2026-12-31T21:17:12+00:00",
   "patch": {
-   "de": "1.9.50",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.50-1.9.51.zip",
-   "sha256": "fafeed10c38d859c63fda6527f1c0102620687fd15005a4c33e55bfb40483dec",
-   "tamanho": 6232208,
+   "de": "1.9.51",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.51-1.9.52.zip",
+   "sha256": "c7865f2f20c258c83a4819c256f6db70584c17256f8b6672e46ac655613bb123",
+   "tamanho": 6237234,
    "apagar": []
   }
  },
- "signature": "UNUHIwTcCHR7MypQfmunyVoXCwlHMYrAnTI_M7--UbVJBlgOinv4ytXVRxiNw2TD7SXQxpwS5McvhajUdjFQAw"
+ "signature": "oEyQ6HoL4JEgoJCBD9YZ0KT-7bDhqY6MyJmALKeoR2wR8vGTOKmFuFzDzlGVYEJJd2TweYRq1lgByohlKtD9CQ"
 }
