@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.42",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.42.exe",
-  "sha256": "dcf4eb3bd176482f9983b3b8f37d8865ebe00fbac2475fae3777cd77a0d6b4ce",
-  "tamanho": 92206788,
-  "notas": "Corrige o erro critico do cliente ao transferir artefatos do Dragao Epicos: a checagem de materiais confundia Esfera de Dragao Epica com Coracao de Dragao Epico e chamava a transferencia sem material; agora confere materiais e saldo ao vivo antes de transferir e apenas avisa quando falta.",
-  "publicado": "2026-12-31T16:27:01+00:00",
+  "versao": "1.9.43",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.43.exe",
+  "sha256": "a4810e5a8f238e661d87cba009e3a23ba80bcbf018d179a0e5065b29e62f4ed8",
+  "tamanho": 92230251,
+  "notas": "Nova aba Altar da Sublimacao: monta lotes com 1 item +3 no centro e 2 itens +0 nas laterais (Pedras Magicas, Espectromites e Tesouros de Espirito Lendarios), mostra a chance e os custos em Aco Negro/Aco de Dragao e executa no Altar (Centro Espiritual). Em falha as laterais +0 somem e o +3 do centro volta.",
+  "publicado": "2026-12-31T16:59:43+00:00",
   "patch": {
-   "de": "1.9.41",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.41-1.9.42.zip",
-   "sha256": "f40d799936df3729d7b954522b1e3d6400141f653d57c8ae6d65350baffef64c",
-   "tamanho": 6206622,
+   "de": "1.9.42",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.42-1.9.43.zip",
+   "sha256": "fa9b2ef3fb8e1cb3a7b3a1c4470f49e161b6441716d860fda88781a5d2a2162e",
+   "tamanho": 6225075,
    "apagar": []
   }
  },
- "signature": "lZ6RlloefDJpbFQsxU5mGyDa_FkH8pG_sJ0ZvZ6qJmItVkDCh8WWTa9kc1oPSllr7cvGOANnAlIA4ZQ57T5TDw"
+ "signature": "J5n9Jo3ZvcIHhzpJlqimQ2rfAd_8_rxlZQ1HYpm05VlRo-zQnR_3LLNuoNgcngRQv4YpTxtNbHY2jRrESXzbAA"
 }
