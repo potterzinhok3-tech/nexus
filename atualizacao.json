@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.44",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.44.exe",
-  "sha256": "2d4e79b543f61af6343bd2e0cdd92f85c389306436dcf3c338ac1bcf1267c867",
-  "tamanho": 92247813,
-  "notas": "Auto-reposicao de Aco Negro (DS) e Energia: quando o saldo acaba ou fica insuficiente, o app abre automaticamente Caixa de Aco Negro Epico Embalado / Caixa de Energia Epica Embalada (com fallback) e continua o trabalho em Treino Ermo, Uniao Universal, Potencial, Manifestacao, Renovacao, Mapa Divino, Upgrade de Material, Antiguidade, Transe, Altar da Sublimacao, Codex, Especial++/Pedras++, Aprimoramento++, Reforja e Impregnacao.",
-  "publicado": "2026-12-31T17:40:00+00:00",
+  "versao": "1.9.45",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.45.exe",
+  "sha256": "e6e7d9086bc1f52274431463dedd41661bbca8d47e9110a151dd794a36ba76a2",
+  "tamanho": 92227962,
+  "notas": "Remove a aba Transe da navegacao; Pedras++ e Especial++ continuam.",
+  "publicado": "2026-12-31T18:08:52+00:00",
   "patch": {
-   "de": "1.9.43",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.43-1.9.44.zip",
-   "sha256": "9886501b904461ef424828d7fe641bfad180d89578837dfaacaf8bd6192ee047",
-   "tamanho": 6241255,
+   "de": "1.9.44",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.44-1.9.45.zip",
+   "sha256": "24f9abdedc04ef8241ba17efb21be7e6660706daf3d591a5ed89ed2392469379",
+   "tamanho": 6206966,
    "apagar": []
   }
  },
- "signature": "zSoBqHpKNwS3E-KruUNerVavsFMIvXEQpFP103MM0wYtBI959MaqNa2jaW2JDP99PRgQWEsA2jiH2GhK-x8SAQ"
+ "signature": "FYUx8xq3uPKHvqJ5P0MsLJho90MRcSRZvZAbDax6km90IORNjSsHhaZtFcmixIKswHgOVKyyQ52SLdSPokMECg"
 }
