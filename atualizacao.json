@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.37",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.37.exe",
-  "sha256": "668f309dde5501de9b57a7394b9ffdc632046bf88574f7bf75b4ba1f0c6928f5",
-  "tamanho": 92204258,
-  "notas": "Sessoes nativas: detecta Script is destroyed/cliente reiniciado, encerra a sessao morta com aviso claro e o refresh limpa a sessao de PID que fechou (reconecta ao cliente atual).",
-  "publicado": "2026-12-30T23:14:20+00:00",
+  "versao": "1.9.38",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.38.exe",
+  "sha256": "67465a6c6ab82ae538d36b2fd2562fb871d52f21f0882d756ba2decbcb8bb127",
+  "tamanho": 92206505,
+  "notas": "Especial ++: novo botao 'Selecionar tesouros...' abre um popup com caixinhas (padrao do seletor de Pedras ++) para marcar quais tesouros/pedacos aprimorar, com Marcar todos, Limpar e Fechar.",
+  "publicado": "2026-12-31T14:00:48+00:00",
   "patch": {
-   "de": "1.9.36",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.36-1.9.37.zip",
-   "sha256": "28d7de7b042d14e990199fcc418073d404546cf243459973c4ccf08a8e8d7c3f",
-   "tamanho": 6194276,
+   "de": "1.9.37",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.37-1.9.38.zip",
+   "sha256": "b01e2466703d346b0769eb289865bd52c2e3b3b7bd221f9230d6ac805c8cc396",
+   "tamanho": 6195169,
    "apagar": []
   }
  },
- "signature": "O-lelJ5LX1Am424c7zBERpggaEFlG7hM0iS5pJ-DGqcoBPO8eA2mndFGAjHrrj_Swn7Fq-R4ugNE_PPd71dVDA"
+ "signature": "_qyeF2suqjCySn9PxZshwYbvIqPomKJ_FZMZ6JJpoWG22Le5Hfvt8g-w6a4uO2wR-8ayp-B0OBRgSH-3rHpYBw"
 }
