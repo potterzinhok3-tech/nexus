@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.39",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.39.exe",
-  "sha256": "c029ba0bdf225cc3ac65b0dcc79f10cddc88443204efde45b163781bed4d0242",
-  "tamanho": 92209430,
-  "notas": "Especial ++: seletor de TIPO com nome curto (ex.: Cristal de Destruicao) agrupa Nucleo/Alma e tiers; a lista de baixo mostra todos os itens do tipo escolhido para aprimorar.",
-  "publicado": "2026-12-31T14:13:14+00:00",
+  "versao": "1.9.40",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.40.exe",
+  "sha256": "6b427fb45d2eac03696313caa8eac2b129bd203506a421d0a7d1d739e56a4a34",
+  "tamanho": 92210227,
+  "notas": "Codex: artefatos do Dragao agora entram no plano pela receita composta - fabricar o artefato base, transferir para Negro/Branco, aprimorar ate o nivel do slot e registrar.",
+  "publicado": "2026-12-31T14:28:57+00:00",
   "patch": {
-   "de": "1.9.38",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.38-1.9.39.zip",
-   "sha256": "679fef9460448b3c1691579ad305e85acc364f222f66bb1b29ad537d2f3d634c",
-   "tamanho": 6195787,
+   "de": "1.9.39",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.39-1.9.40.zip",
+   "sha256": "e56b9e850f593f24e6331b202bfd59fcc3961b1990efce839fa12aefc1730c70",
+   "tamanho": 6192815,
    "apagar": []
   }
  },
- "signature": "mX2W_ewuy78pkl158B9pGAjMdscmvWJKj-vChmgZOvhSm82AFDODPjIKt2ARTvl4qquHm35DI4HtTC4A3BVHDQ"
+ "signature": "iy2Rm12_V1g7P1U4wPBXkW4dCx0zUbBGE105Fw6CbeX2LsL7zbZPqNWTmfXNoXwoytp23Kw2qmwBmoI8Fvx4Bw"
 }
