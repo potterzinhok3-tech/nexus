@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.50",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.50.exe",
-  "sha256": "3940f6f50eb6d91f29394cd548870a13cf0069cc818c804a494f7f43f84a31ef",
-  "tamanho": 92240630,
-  "notas": "Bosses: categoria World Boss agora traz os 16 World Bosses de servidor dos 4F (10 labirintos 10:00/20:00 + 6 vales ocultos 12:00/22:00), com mapa e teleporte. Missao Principal: le o rastreador no HUD novo (UI 241) e volta a acompanhar a missao.",
-  "publicado": "2026-12-31T19:53:02+00:00",
+  "versao": "1.9.51",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.51.exe",
+  "sha256": "d3de85b036fae24c7ad72b1b384ca54c89954199c4b3f32833c9935b2ff1b1c5",
+  "tamanho": 92256245,
+  "notas": "Inicio: check para acionar 'Correr' automaticamente durante o deslocamento (tecla T). Correcao do cliente que nao abria (perfil de token standard removido; usa spirit/auto). Bosses World Boss 4F e Missao Principal (HUD 241) seguem separados.",
+  "publicado": "2026-12-31T20:53:05+00:00",
   "patch": {
-   "de": "1.9.49",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.49-1.9.50.zip",
-   "sha256": "ddec0eaa0e53e8fc03e9eb531c3f61f02d2abb3cb07663bcb10983ecd909e43d",
-   "tamanho": 6226318,
+   "de": "1.9.50",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.50-1.9.51.zip",
+   "sha256": "fafeed10c38d859c63fda6527f1c0102620687fd15005a4c33e55bfb40483dec",
+   "tamanho": 6232208,
    "apagar": []
   }
  },
- "signature": "xuVJNCYrh4CxH_uAF4fqtbHwkE1XOHpPdep2i9zk3TyzCHL2JdBk58dBrpj1FgMDEWAyV_HaN3ibU5A8vDfFBg"
+ "signature": "UNUHIwTcCHR7MypQfmunyVoXCwlHMYrAnTI_M7--UbVJBlgOinv4ytXVRxiNw2TD7SXQxpwS5McvhajUdjFQAw"
 }
