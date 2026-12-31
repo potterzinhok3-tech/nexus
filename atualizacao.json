@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.41",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.41.exe",
-  "sha256": "7e400e1a99e8e0902333e6c0c52e172f7c04f30b1065b33e1a3045049bfb8021",
-  "tamanho": 92213356,
-  "notas": "Codex: artefatos do Dragao aprimoram ate o nivel exigido (usa Dragao Divino e, se precisar do Dragao do Caos, aceita a queda de nivel e rele a bolsa antes de repetir). Treino Ermo: le o estado atual do cliente e volta a funcionar.",
-  "publicado": "2026-12-31T14:57:28+00:00",
+  "versao": "1.9.42",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.42.exe",
+  "sha256": "dcf4eb3bd176482f9983b3b8f37d8865ebe00fbac2475fae3777cd77a0d6b4ce",
+  "tamanho": 92206788,
+  "notas": "Corrige o erro critico do cliente ao transferir artefatos do Dragao Epicos: a checagem de materiais confundia Esfera de Dragao Epica com Coracao de Dragao Epico e chamava a transferencia sem material; agora confere materiais e saldo ao vivo antes de transferir e apenas avisa quando falta.",
+  "publicado": "2026-12-31T16:27:01+00:00",
   "patch": {
-   "de": "1.9.40",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.40-1.9.41.zip",
-   "sha256": "0d746d7b3d66ccbf4d997d983ada448583145a98124b3dd913260665e390fd98",
-   "tamanho": 6260988,
+   "de": "1.9.41",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.41-1.9.42.zip",
+   "sha256": "f40d799936df3729d7b954522b1e3d6400141f653d57c8ae6d65350baffef64c",
+   "tamanho": 6206622,
    "apagar": []
   }
  },
- "signature": "sVRpJE1ufjQF1ta5CL94gzRZxE9mi1yS7BWUzRmb9MmWQsSl1FS4UZ1ISYGpSiLD4Ma7Zo91gm9Q5bFTLP7dAw"
+ "signature": "lZ6RlloefDJpbFQsxU5mGyDa_FkH8pG_sJ0ZvZ6qJmItVkDCh8WWTa9kc1oPSllr7cvGOANnAlIA4ZQ57T5TDw"
 }
