@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.43",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.43.exe",
-  "sha256": "a4810e5a8f238e661d87cba009e3a23ba80bcbf018d179a0e5065b29e62f4ed8",
-  "tamanho": 92230251,
-  "notas": "Nova aba Altar da Sublimacao: monta lotes com 1 item +3 no centro e 2 itens +0 nas laterais (Pedras Magicas, Espectromites e Tesouros de Espirito Lendarios), mostra a chance e os custos em Aco Negro/Aco de Dragao e executa no Altar (Centro Espiritual). Em falha as laterais +0 somem e o +3 do centro volta.",
-  "publicado": "2026-12-31T16:59:43+00:00",
+  "versao": "1.9.44",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.44.exe",
+  "sha256": "2d4e79b543f61af6343bd2e0cdd92f85c389306436dcf3c338ac1bcf1267c867",
+  "tamanho": 92247813,
+  "notas": "Auto-reposicao de Aco Negro (DS) e Energia: quando o saldo acaba ou fica insuficiente, o app abre automaticamente Caixa de Aco Negro Epico Embalado / Caixa de Energia Epica Embalada (com fallback) e continua o trabalho em Treino Ermo, Uniao Universal, Potencial, Manifestacao, Renovacao, Mapa Divino, Upgrade de Material, Antiguidade, Transe, Altar da Sublimacao, Codex, Especial++/Pedras++, Aprimoramento++, Reforja e Impregnacao.",
+  "publicado": "2026-12-31T17:40:00+00:00",
   "patch": {
-   "de": "1.9.42",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.42-1.9.43.zip",
-   "sha256": "fa9b2ef3fb8e1cb3a7b3a1c4470f49e161b6441716d860fda88781a5d2a2162e",
-   "tamanho": 6225075,
+   "de": "1.9.43",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.43-1.9.44.zip",
+   "sha256": "9886501b904461ef424828d7fe641bfad180d89578837dfaacaf8bd6192ee047",
+   "tamanho": 6241255,
    "apagar": []
   }
  },
- "signature": "J5n9Jo3ZvcIHhzpJlqimQ2rfAd_8_rxlZQ1HYpm05VlRo-zQnR_3LLNuoNgcngRQv4YpTxtNbHY2jRrESXzbAA"
+ "signature": "zSoBqHpKNwS3E-KruUNerVavsFMIvXEQpFP103MM0wYtBI959MaqNa2jaW2JDP99PRgQWEsA2jiH2GhK-x8SAQ"
 }
