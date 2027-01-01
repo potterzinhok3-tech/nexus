@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.61",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.61.exe",
-  "sha256": "f78e3a8f895844f447ba96db56d8f60a24f2420de902e4b90bccef8ec6ff4e4c",
-  "tamanho": 92281894,
-  "notas": "Licencas (Admin): novo botao Teste 4h gratis gera a chave de teste (plano trial, 4 horas, funcoes do Basico) pela API e copia a chave.",
-  "publicado": "2027-01-01T21:16:35+00:00",
+  "versao": "1.9.62",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.62.exe",
+  "sha256": "88c642b6528b7163bd3cc34b81d72eabbe9f527e7aefa2fd20fe9e0f30a0fb29",
+  "tamanho": 92284870,
+  "notas": "Licencas (Admin): opcao Apagar para excluir chaves (uma ou varias selecionadas), com confirmacao.",
+  "publicado": "2027-01-01T21:41:06+00:00",
   "patch": {
-   "de": "1.9.60",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.60-1.9.61.zip",
-   "sha256": "1b6fc83ba979ecbd89b5b9c93951b7b519cad7e9a6a60006d61b529fdfe07012",
-   "tamanho": 6261587,
+   "de": "1.9.61",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.61-1.9.62.zip",
+   "sha256": "f2c7c4423998f791d9cc5a0e108cab0763255c55761744ab53a9d6d48bf11f43",
+   "tamanho": 6261491,
    "apagar": []
   }
  },
- "signature": "JghfDJeMKp9EmPdYbvI1YNw9hvA-v-tMuNfgTGF9Z9odLtWnsy9yho21PS9tF1IWO_-QePPWUpMUuhpBqgWpDQ"
+ "signature": "i8S-PH63ucA3TO-afhLoe2jb58H2oTiWOxX540zR9SihrbnPq8-cAzON7-EXSf-bmYAM6qiGeAV6N_lC0nWxDQ"
 }
