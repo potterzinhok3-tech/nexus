@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.59",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.59.exe",
-  "sha256": "5fd3b5499db08b80964f2545958ed4d2dc59e6322b32ca11cf6ead3eed31f60c",
-  "tamanho": 92281756,
-  "notas": "Correr: o acionamento automatico do botao Correr nao aparece mais nos logs (avisos de erro e opcao ligar/desligar continuam).",
-  "publicado": "2027-01-01T20:02:55+00:00",
+  "versao": "1.9.60",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.60.exe",
+  "sha256": "6c1db20430b38b228ff1b40ce870fec8905f6970daf7096a70e6b67272da4f03",
+  "tamanho": 92285217,
+  "notas": "Missao Principal em segundo plano: o avanco dos dialogos agora usa clique por mensagem (sem focar/trazer a janela do jogo para frente).",
+  "publicado": "2027-01-01T20:19:02+00:00",
   "patch": {
-   "de": "1.9.58",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.58-1.9.59.zip",
-   "sha256": "b3226f5f041d8e274373b1783dd650db58398876f85aa63b8ddeed19d0f78dad",
-   "tamanho": 6257684,
+   "de": "1.9.59",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.59-1.9.60.zip",
+   "sha256": "a49500890f8aa1f3594a37cf6e8404da9446111bb1a7a1c6d5ce6ca1fa0bb4ec",
+   "tamanho": 6259551,
    "apagar": []
   }
  },
- "signature": "sc_kKcxHgVCBKbpkUnGaicSo_OaHEZcG2n0RyRcwSDFXSLJlK6drLEIVwDrPq7MQXSSfzHq6gOPLy3xAK4DcCQ"
+ "signature": "j6eVIAWFfBP3fKTS3HN3Mg181arOShsMg4QxtqVinYKNAB0Zb9lqDHYgFF_bGWFVagmYzXVHZnAYR6yCxVl7CA"
 }
