@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.62",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.62.exe",
-  "sha256": "88c642b6528b7163bd3cc34b81d72eabbe9f527e7aefa2fd20fe9e0f30a0fb29",
-  "tamanho": 92284870,
-  "notas": "Licencas (Admin): opcao Apagar para excluir chaves (uma ou varias selecionadas), com confirmacao.",
-  "publicado": "2027-01-01T21:41:06+00:00",
+  "versao": "1.9.63",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.63.exe",
+  "sha256": "e94aac8b8713e02fb50befe1782ce0da944bdbb3b236a7676a150637dd4da382",
+  "tamanho": 92289752,
+  "notas": "Licencas (Admin): editar licenca agora aplica o novo plano e recalcula a validade quando os dias mudam (reduzir 365 para 5 deixa 5 dias restantes).",
+  "publicado": "2027-01-01T21:55:56+00:00",
   "patch": {
-   "de": "1.9.61",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.61-1.9.62.zip",
-   "sha256": "f2c7c4423998f791d9cc5a0e108cab0763255c55761744ab53a9d6d48bf11f43",
-   "tamanho": 6261491,
+   "de": "1.9.62",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.62-1.9.63.zip",
+   "sha256": "eabc1d617e9024f7968ee26e40cced3876f1ba8a39010200b2c5b108fc4b9190",
+   "tamanho": 6265106,
    "apagar": []
   }
  },
- "signature": "i8S-PH63ucA3TO-afhLoe2jb58H2oTiWOxX540zR9SihrbnPq8-cAzON7-EXSf-bmYAM6qiGeAV6N_lC0nWxDQ"
+ "signature": "pqve4rk0tl-6xF6nTJFBJbVxXQoxBk5YEA56ASktykctU1QDqcGLHQrnNWc2M8poH8sJiW9GsPn_FEx5KCmRCw"
 }
