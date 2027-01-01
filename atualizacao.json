@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.63",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.63.exe",
-  "sha256": "e94aac8b8713e02fb50befe1782ce0da944bdbb3b236a7676a150637dd4da382",
-  "tamanho": 92289752,
-  "notas": "Licencas (Admin): editar licenca agora aplica o novo plano e recalcula a validade quando os dias mudam (reduzir 365 para 5 deixa 5 dias restantes).",
-  "publicado": "2027-01-01T21:55:56+00:00",
+  "versao": "1.9.64",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.64.exe",
+  "sha256": "b53cc4e871ddd7dd4dfda3deff60d6d2fdb96819a76c8462756ce4cf15671abf",
+  "tamanho": 92281105,
+  "notas": "Manifestacao de Habilidade: le o resultado pendente nos offsets novos do cliente 10bc (corrige 'o resultado pendente nao apareceu') e limpa o pendente corretamente.",
+  "publicado": "2027-01-01T22:29:37+00:00",
   "patch": {
-   "de": "1.9.62",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.62-1.9.63.zip",
-   "sha256": "eabc1d617e9024f7968ee26e40cced3876f1ba8a39010200b2c5b108fc4b9190",
-   "tamanho": 6265106,
+   "de": "1.9.63",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.63-1.9.64.zip",
+   "sha256": "d25dcf77d135ebaa5ca75c12b4ab9e2f5d780b9c2ac3761e2fdae06929e0477a",
+   "tamanho": 6324355,
    "apagar": []
   }
  },
- "signature": "pqve4rk0tl-6xF6nTJFBJbVxXQoxBk5YEA56ASktykctU1QDqcGLHQrnNWc2M8poH8sJiW9GsPn_FEx5KCmRCw"
+ "signature": "i-n9yKDFqTi7lv0cBoxzb2MmXREKgDjTYuFuUBuuBzy-tJrXetSuhSmGN0uMtk-RCr54zT-ef2ntGUzx9YqTCA"
 }
