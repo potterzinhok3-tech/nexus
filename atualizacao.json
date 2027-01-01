@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.58",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.58.exe",
-  "sha256": "f5991a4673b65ddf0a1c30876ec18ad12190605ebbd015747194b00f04f13f21",
-  "tamanho": 92283879,
-  "notas": "Missao Principal: viagem rapida restaurada - o personagem volta a teleportar direto para o objetivo da missao (corrige bloqueio da HUD 241, janela de confirmacao UI 238 e custo da viagem).",
-  "publicado": "2027-01-01T19:35:33+00:00",
+  "versao": "1.9.59",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.59.exe",
+  "sha256": "5fd3b5499db08b80964f2545958ed4d2dc59e6322b32ca11cf6ead3eed31f60c",
+  "tamanho": 92281756,
+  "notas": "Correr: o acionamento automatico do botao Correr nao aparece mais nos logs (avisos de erro e opcao ligar/desligar continuam).",
+  "publicado": "2027-01-01T20:02:55+00:00",
   "patch": {
-   "de": "1.9.57",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.57-1.9.58.zip",
-   "sha256": "1050d9bebe77492f564d249f8ae8a4d2f9262d27d91c338b960fe35b27dbb3dd",
-   "tamanho": 6265857,
+   "de": "1.9.58",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.58-1.9.59.zip",
+   "sha256": "b3226f5f041d8e274373b1783dd650db58398876f85aa63b8ddeed19d0f78dad",
+   "tamanho": 6257684,
    "apagar": []
   }
  },
- "signature": "XqCXOAzVoex3Tz1btQJmLBm_jxMk1qUsBuvKiKs3iAgqNHTIHh67vDvlRJtoEHiqGwF9hW3VLFZMVFLnOm7JCw"
+ "signature": "sc_kKcxHgVCBKbpkUnGaicSo_OaHEZcG2n0RyRcwSDFXSLJlK6drLEIVwDrPq7MQXSSfzHq6gOPLy3xAK4DcCQ"
 }
