@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.56",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.56.exe",
-  "sha256": "0ff6224f24e794fce17222b0baf1d24dc6254f293bda176ea672ed36a4c2f91e",
-  "tamanho": 92281347,
-  "notas": "Planos Basico / Pro / Premium / ADMIN: cada plano libera suas abas (Basico: Inicio, Contas, Tarefas, Missoes, Raides, Codex, Combinar, Invocacoes; Pro: + Aprimoramento++, Pedras++, Especial++, Reforja, Encantamento nativo, Roletar Bolinha; Premium: todo o resto menos Bosses; ADMIN: tudo + Bosses + painel de licencas). Teste 4h = Basico.",
-  "publicado": "2027-01-01T17:24:59+00:00",
+  "versao": "1.9.57",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.57.exe",
+  "sha256": "e610db0ce077bd6484d3b577570e0171fa88d8541f6868781637eb261eda160a",
+  "tamanho": 92280634,
+  "notas": "Licencas: painel ADMIN agora mostra a coluna Restantes (dias/horas restantes) e detalhe da licenca; aba Licenca mostra 'sem validade' quando a licenca nao expira; pilula do topo mostra os dias restantes.",
+  "publicado": "2027-01-01T18:37:46+00:00",
   "patch": {
-   "de": "1.9.55",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.55-1.9.56.zip",
-   "sha256": "ef433332886b716d9f024fad4cedcfbe5ec1b323ddeb3a341df9c3b0c71deb1d",
-   "tamanho": 6258879,
+   "de": "1.9.56",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.56-1.9.57.zip",
+   "sha256": "7e0bbf6cd2c0e6c11bd742a0ee369f687869d9377892ca1f0a73450295a93b1f",
+   "tamanho": 6259704,
    "apagar": []
   }
  },
- "signature": "fmAb_vSbYT2F6lHAHwIaiRkRzHmSAOmpgRTMc1f1KV1d3N7mH1JzfvMNxDKJlSb6x1zUmtpy28crXhXA111OAw"
+ "signature": "2heaV_aWq3UUdxHG_d3DZHz0NufCgcsMAR4SKUlIYouOxVbstF86Gwjoms2L1G2Nw7ji9XFJ92RxlHmJwO4WCw"
 }
