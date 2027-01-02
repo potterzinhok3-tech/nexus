@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.64",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.64.exe",
-  "sha256": "b53cc4e871ddd7dd4dfda3deff60d6d2fdb96819a76c8462756ce4cf15671abf",
-  "tamanho": 92281105,
-  "notas": "Manifestacao de Habilidade: le o resultado pendente nos offsets novos do cliente 10bc (corrige 'o resultado pendente nao apareceu') e limpa o pendente corretamente.",
-  "publicado": "2027-01-01T22:29:37+00:00",
+  "versao": "1.9.65",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.65.exe",
+  "sha256": "023e96fd6a80bdb7a0fc7e3e271430eb2bd83eb93c1eae690329b4fad79f451c",
+  "tamanho": 92287501,
+  "notas": "Combinar: a tela de resultado da combinacao nao aparece mais na tela do jogo (UI 138 no cliente 10bc; Queimador 140).",
+  "publicado": "2027-01-02T02:33:31+00:00",
   "patch": {
-   "de": "1.9.63",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.63-1.9.64.zip",
-   "sha256": "d25dcf77d135ebaa5ca75c12b4ab9e2f5d780b9c2ac3761e2fdae06929e0477a",
-   "tamanho": 6324355,
+   "de": "1.9.64",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.64-1.9.65.zip",
+   "sha256": "fce2a27ef52b0207bced69cfa49db989bbd5cc89da10b2493b09e1cf084f2fd3",
+   "tamanho": 6274132,
    "apagar": []
   }
  },
- "signature": "i-n9yKDFqTi7lv0cBoxzb2MmXREKgDjTYuFuUBuuBzy-tJrXetSuhSmGN0uMtk-RCr54zT-ef2ntGUzx9YqTCA"
+ "signature": "EDvOTv21m3ITC2m3bAGGVfJ9o5Mp_ZyfkNHU7ZX1iAyFUImpIBHnS4IGAQlcQ90pDJlnYJvvH9rbxCaLDqv8Aw"
 }
