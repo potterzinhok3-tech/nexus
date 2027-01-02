@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.67",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.67.exe",
-  "sha256": "95d789162292c74cc2324dc2e4d2b14f7d900c2ba11d3f2b6f95d27d9a6bc606",
-  "tamanho": 92284836,
-  "notas": "Missao Principal: dialogos e cenas de historia (widget 582) agora avancam sozinhos, inclusive as conversas controladas por ACinematicDialogue; o botao Avancar das cutscenes (UI 606) segue sendo pulado.",
-  "publicado": "2027-01-02T04:07:06+00:00",
+  "versao": "1.9.68",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.68.exe",
+  "sha256": "810f62d5cf539a7a063ea1fb61ae09a7e6bbb39c3c1d414de23f0b66978fcb6a",
+  "tamanho": 92310028,
+  "notas": "Novo Painel no Inicio: totais por status, problemas com acao, lista de instancias com busca/filtro, tempo no status, ultima atividade e acoes rapidas; configuracoes de abertura em secao recolhivel; status com cores/icones proprios e marca azul.",
+  "publicado": "2027-01-02T14:08:59+00:00",
   "patch": {
-   "de": "1.9.66",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.66-1.9.67.zip",
-   "sha256": "507e071d9e051fcebb03f47ddc11c35cbe15f410fea290a342284eb69f7f3694",
-   "tamanho": 6268384,
+   "de": "1.9.67",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.67-1.9.68.zip",
+   "sha256": "01962dc768dd576ebb1961eb417865c982b56d119ef50888a231417e23ef9ff0",
+   "tamanho": 6287613,
    "apagar": []
   }
  },
- "signature": "RN_78hV66DuFippGsyndBPBls9wiYBgANu-kZfNXTQKA_ls2yyaFq7rHejDSZLFRR9JN8gIyrzfARzDzcUZdAw"
+ "signature": "MJpPV74gj83B0iKWQZ_h5uCqljW7ny8DKVsm5KdXMSwI3Nph9lZFNX8lsJTylX_snuFWBzy3HEC4jFVXgZjwCQ"
 }
