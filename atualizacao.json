@@ -1,19 +1,19 @@
 {
  "payload": {
   "v": 1,
-  "versao": "1.9.65",
-  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.65.exe",
-  "sha256": "023e96fd6a80bdb7a0fc7e3e271430eb2bd83eb93c1eae690329b4fad79f451c",
-  "tamanho": 92287501,
-  "notas": "Combinar: a tela de resultado da combinacao nao aparece mais na tela do jogo (UI 138 no cliente 10bc; Queimador 140).",
-  "publicado": "2027-01-02T02:33:31+00:00",
+  "versao": "1.9.66",
+  "url": "https://potterzinhok3-tech.github.io/nexus/downloads/NexusMIR4-1.9.66.exe",
+  "sha256": "8fb5fbb40183c4500df7d60fb2af41891beec7409fae689a9a8f5d252832155a",
+  "tamanho": 92288399,
+  "notas": "Missao Principal: cutscenes e o botao Avancar voltam a ser pulados automaticamente (SequenceSkipWidget agora e a UI 606 no cliente atual; mapas de UI atualizados).",
+  "publicado": "2027-01-02T03:17:21+00:00",
   "patch": {
-   "de": "1.9.64",
-   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.64-1.9.65.zip",
-   "sha256": "fce2a27ef52b0207bced69cfa49db989bbd5cc89da10b2493b09e1cf084f2fd3",
-   "tamanho": 6274132,
+   "de": "1.9.65",
+   "url": "https://potterzinhok3-tech.github.io/nexus/downloads/patch-1.9.65-1.9.66.zip",
+   "sha256": "1e93ac21031b3fbe5fd3513167529da78612e05b5bfc05ba1a32f388427f92ef",
+   "tamanho": 6270396,
    "apagar": []
   }
  },
- "signature": "EDvOTv21m3ITC2m3bAGGVfJ9o5Mp_ZyfkNHU7ZX1iAyFUImpIBHnS4IGAQlcQ90pDJlnYJvvH9rbxCaLDqv8Aw"
+ "signature": "kBW30_ZY6jaw_E66qalruJLMwEWyhlpisO2Vi8FNRkwDv8k6wM77t77g054KsIJJ7T01YxKK2kN1GhpoiCtzAw"
 }
